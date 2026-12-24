@@ -610,3 +610,28 @@ machine. Read the change between the columns; the scores do not compare with the
   that mention it are filed under other themes. The other two search for the same Norwegian words as before, so
   only their concept vectors changed, now averaged over more languages. Nothing was changed for it.
 - Chinese, Arabic, Korean and the other languages added in December are not in the test.
+
+## Results, 34 languages and new sources, official model (2026-12-24)
+
+Run 51608903872 on `main` (commit 9f9e442) against the November run 43472868372. The workflow hit its
+180-minute limit, so there is no artifact: the scores are from its log. The records test and the EU directives
+with INSPIRE names are complete; without them, Slovak, Slovenian and Swedish are missing.
+
+| Test (hybrid; R@10, themes P@10) | November | Now | BGE-M3 now |
+|---|---:|---:|---:|
+| INSPIRE concepts, mean of 12 EU languages | 0.52 | 0.52 | 0.60 |
+| EU directives, mean of 12 EU languages | 0.70 | 0.71 | 0.90 |
+| Bokmål records | 0.88 (208) | 0.88 (180) | 0.92 |
+| Icelandic records | 1.00 (13) | 0.93 (207) | 0.93 |
+| Norwegian themes (18) | 0.59 | 0.59 | 0.56 |
+| Icelandic themes (3) | 0.28 | 0.11 | 0.06 |
+
+- The additions neither help nor hurt the tested languages. The stand-in run above showed gains of about 0.02
+  that the official model does not confirm.
+- EU directives: Polish +0.04, Italian +0.02; French and Slovenian −0.02. Italian passes the mark and French
+  falls just under it (0.77, ratio 0.85 after rounding). Spanish stays usable.
+- *Weather and climate* falls from 0.4 to 0.2 here too; *Agriculture* and *Crisis management* rise by 0.1.
+- The Icelandic records changed (13 with an English title in November, 207 now), so those rows do not compare.
+  Its three themes have 10, 6 and 2 records: one or a few records move the score a lot.
+- The lexicon has twice as many terms, so concept vectors take longer; the workflow now runs its
+  three tests as parallel jobs.

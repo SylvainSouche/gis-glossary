@@ -2,7 +2,7 @@
 
 Answers one question: can an English search find GIS records written in another language,
 well enough for the QGIS search plugins? Run it from the Actions tab (**Search acceptance
-test**); it takes about an hour on a GitHub runner.
+test**): three jobs run in parallel, 90 minutes or less each.
 
 | File | Content |
 |---|---|
