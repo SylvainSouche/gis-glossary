@@ -1,11 +1,16 @@
 name: Extract INSPIRE regulation (EU languages)
 
-# Downloads the consolidated Regulation (EU) No 1089/2010 in the 13 EU target languages through
-# the Publications Office Cellar API (about 35 MB) and extracts the names keyed by technical name.
+# Downloads the consolidated Regulation (EU) No 1089/2010 in the EU target languages through
+# the Publications Office Cellar API (about 3 MB per language) and extracts the names keyed by technical name.
 # The result is attached to the run; copy it to published/inspire-regulation/.
 
 on:
   workflow_dispatch:
+    inputs:
+      languages:
+        description: Language codes separated by spaces; empty for all
+        default: fi cs nl et hu lv lt mt pt
+        required: false
 
 permissions:
   contents: read
@@ -19,7 +24,9 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: python tools/extract_inspire_reg.py cellar
+      - env:
+          LANGUAGES: ${{ inputs.languages }}
+        run: python tools/extract_inspire_reg.py cellar $LANGUAGES
       - uses: actions/upload-artifact@v4
         with:
           name: inspire-regulation

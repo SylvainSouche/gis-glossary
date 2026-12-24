@@ -20,11 +20,16 @@ sources, with the origin and licence of every term recorded.
 | 1 | English, French, Spanish, German, Italian |
 | 2 | Norwegian (Bokmål and Nynorsk, held separately), Icelandic, Danish, Polish, Slovenian |
 | 3 | Greek, Romanian, Bulgarian, Slovak, Swedish |
+| 4 | Finnish, Czech, Croatian, Dutch, Estonian, Hungarian, Irish, Latvian, Lithuanian, Maltese, Portuguese |
+| 5 | Russian, Japanese, Chinese (Simplified, Traditional, Hong Kong), Korean, Arabic, Turkish, Catalan |
+
+These are the 34 languages of [langid-32](https://huggingface.co/datasets/SylvainSouche/langid-32).
+Tiers 4 and 5 are loaded but **not tested**: the search test covers tiers 1 to 3 only.
 
 ## Where it stands
 
-- **Sources:** 84 sources audited ([registry](registry/sources.csv)); twelve loaded into the
-  public glossary build (thirteen with LÍSA), which links them into about 48,500 concepts by
+- **Sources:** 85 sources audited ([registry](registry/sources.csv)); fourteen loaded into the
+  public glossary build, which links them into about 50,200 concepts by
   English term, by Icelandic term for the Icelandic dictionaries, and by code where a source
   has one ([data model](docs/data-model.md)).
 - **Search test:** an [acceptance test](tests/acceptance/README.md) asks whether an English
@@ -43,17 +48,24 @@ has an `ATTRIBUTION.md`.
 | Source | Languages | Licence |
 |---|---|---|
 | SNORRE word list, Standard Norge (Språkbanken) | nb, nn, en, fr, de | CC BY 4.0 |
-| INSPIRE Regulation (EU) 1089/2010, official names | 13 EU languages, nb, is | EU legal text, reuse with acknowledgement |
-| OpenStreetMap tagging schema (iD presets and fields) | all 16 | ISC |
-| GEMET, European Environment Agency | 15 of the 16 (no Nynorsk) | CC BY 4.0 |
-| IATE, European Union (GIS selection) | EU languages | reuse allowed, with acknowledgement |
+| INSPIRE Regulation (EU) 1089/2010, official names | 14 EU languages, nb, is | EU legal text, reuse with acknowledgement |
+| INSPIRE registry, European Commission | 23 EU languages, all but Irish | CC BY 4.0 |
+| EuroVoc, Publications Office of the EU (terms shared with another source) | 24 EU languages | reuse allowed, with acknowledgement |
+| CGI geoscience vocabularies, IUGS | en, de, es, fi, it, fr, sv, zh-Hans, ja, ko; a few nl | CC BY 4.0 |
+| Icelandic-English geoscience glossary, US Geological Survey | is, en | public domain in the United States |
+| Spatial Information Glossary, National Geographic Information Institute (Korea), through K-term | ko, en | KOGL Type 1 |
+| Cadastral glossary, Korea Land and Geospatial Informatix Corporation (terms shared with another source) | ko, en | no restriction on use |
+| OpenStreetMap tagging schema (iD presets and fields) | all but Maltese | ISC |
+| GEMET, European Environment Agency | all but Nynorsk, Japanese and Korean | CC BY 4.0 |
+| AGROVOC, FAO (terms shared with another source) | all but Icelandic; thin in the Baltic languages, Maltese, Irish and Croatian | CC BY 3.0 IGO |
+| IATE, European Union (GIS and sister fields) | EU languages | reuse allowed, with acknowledgement |
 | CORINE Land Cover nomenclature, NIBIO | nb, en | NLOD 1.0 (dataset legend) |
 | **ISO/TC 211 Multi-Lingual Glossary of Terms** | en and 6 others | **permission asked of ISO/TC 211; data held pending their answer, see [published/iso-mlgt/](published/iso-mlgt/README.md)** |
 | ISLEX, Icelandic-French and Icelandic-Polish dictionaries, Árni Magnússon Institute | is, da, nb, nn, sv, fo, fi, fr, pl | CC BY-SA 4.0 |
 | English-Icelandic glossary 21.09, Árni Magnússon Institute | en, is | CC BY 4.0 |
 | Geonorge metadata code lists and application strings, Kartverket | nb, en | code lists: to confirm; strings: MIT |
 | QGIS interface labels | 12 languages | GPL-2.0 |
-| **LÍSA word list (Orðalisti LÍSU)** | is, en | **held back: licence asked, see [published/lisa/](published/lisa/README.md)** |
+| LÍSA word list (Orðalisti LÍSU) | is, en | open to everyone, per LÍSA; see [published/lisa/](published/lisa/README.md) |
 
 What shipping the glossary in another product requires is set out in
 [docs/licensing.md](docs/licensing.md).

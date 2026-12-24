@@ -32,7 +32,9 @@ PDFS = ROOT / "sources" / "restricted" / "inspire-reg"
 OUT = ROOT / "published" / "inspire-regulation"
 CONSOLIDATED = "02010R1089-20231119"
 EU_LANGUAGES = {"en": "eng", "fr": "fra", "es": "spa", "de": "deu", "it": "ita", "da": "dan", "pl": "pol",
-                "sl": "slv", "el": "ell", "ro": "ron", "bg": "bul", "sk": "slk", "sv": "swe"}
+                "sl": "slv", "el": "ell", "ro": "ron", "bg": "bul", "sk": "slk", "sv": "swe",
+                "fi": "fin", "cs": "ces", "hr": "hrv", "nl": "nld", "et": "est", "hu": "hun",
+                "lv": "lav", "lt": "lit", "mt": "mlt", "pt": "por"}
 HEADING = re.compile(r"^(\d+(?:\.\d+)+)\.?\s+(.+?)\s*\(([A-Z][A-Za-z0-9]+)\)\s*$")
 START = re.compile(r"^(\d+(?:\.\d+)+)\.?\s+\S")
 

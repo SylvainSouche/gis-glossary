@@ -1,8 +1,7 @@
-# LÍSA word list (held back)
+# LÍSA word list
 
-The term pairs extracted from this resource are **not published here** while we ask its
-authors about availability and licence. The extractor, `tools/extract_lisa.py`, is in the
-repository; the generated `lisa_terms.csv` is kept out of git.
+`lisa_terms.csv` holds the term pairs extracted from this resource by `tools/extract_lisa.py`.
+Credit and source are in [ATTRIBUTION.md](ATTRIBUTION.md).
 
 ## The resource
 
@@ -30,17 +29,17 @@ they give Icelandic terms to GIS concepts and act as the bridge from English to 
 [search acceptance test](../../docs/evaluations/embedding-tests.md), English searches found
 Icelandic metadata records only when these terms were included.
 
-## Licence question
+## Licence
 
-No licence or terms of use are stated on the site or in the PDFs. We have written to LÍSA
-(lisa@landupplysingar.is) to ask:
+No licence is stated on the site or in the PDFs, so we asked LÍSA whether the term pairs may be
+redistributed in an open glossary, suggesting CC BY 4.0 or CC BY-SA 4.0. They answered in
+December 2026:
 
-1. under what terms the list may be used, and whether the term pairs may be redistributed
-   in an open glossary with credit to Orðanefnd LÍSU (CC BY 4.0 or CC BY-SA 4.0 would suit);
-2. whether the 2015 edition is the latest;
-3. whether a machine-readable version exists;
-4. whether the terms are maintained in the Icelandic Term Bank, and under which terms;
-5. how the committee wishes to be credited.
+- **Terms of use:** "The list is open to everyone." They named no formal licence. This project
+  treats the list as compatible with CC BY-SA 4.0.
+- **Edition:** 2015 is the latest.
+- **Format:** LÍSA only has it as a PDF.
+- **Icelandic Term Bank:** "It's open."
+- **Credit:** LÍSA, organisation for geographical information in Iceland.
 
-Until there is an answer, a build from this repository runs without LÍSA. See
-[docs/licensing.md](../../docs/licensing.md).
+See [docs/licensing.md](../../docs/licensing.md).

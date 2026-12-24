@@ -1,0 +1,585 @@
+icelandic,english,status,page
+afflæði,regression,preferred,9
+afrétt,highland pasture,preferred,9
+afréttur,highland pasture,preferred,9
+akur,field,preferred,9
+almenn jarðfræði,general geology,preferred,9
+almenn jarðfræði,physical geology,admitted,9
+andhverfa,anticline,preferred,9
+andhverfuás,anticlinal axis,preferred,9
+apalhraun,aa lava,preferred,9
+apalhraun,blocky lava,admitted,9
+aska,tephra,preferred,9
+aska,volcanic ash,admitted,9
+askja,caldera,preferred,9
+aur,mud,preferred,9
+aurar,sandur,preferred,9
+aurkeila,alluvial fan,preferred,9
+austur,east,preferred,9
+á,river,preferred,9
+á,stream,admitted,9
+áflæði,transgression,preferred,9
+áraurar,fluvial sediments,preferred,9
+árbugða,meander,preferred,9
+árset,fluvial deposit,preferred,9
+basalthraun,basaltic lava flow,preferred,9
+berg,rock,preferred,9
+bergásýnd,facies,preferred,9
+bergfræði,petrology,preferred,10
+berggangur,dike,preferred,10
+berggeitill,laccolith,preferred,10
+berggrunnur,bedrock,preferred,10
+berghlaup,rockslide,preferred,10
+berghleifur,batholith,preferred,10
+bergkvika,magma,preferred,10
+bergskriða,rockslide,preferred,10
+bergsprunga,tectonic fracture,preferred,10
+bergtegundafræði,petrology,preferred,10
+bergæð,vein,preferred,10
+bjarg,cliff,preferred,10
+bjarg,crag,admitted,10
+borg,rocky hill,preferred,10
+borg,city,admitted,10
+borg,fortification,admitted,10
+borg,castle,admitted,10
+borhola,borehole,preferred,10
+bólstraberg,pillow lava,preferred,10
+brekka,slope,preferred,10
+breksía,breccia,preferred,10
+brennisteinn,sulphur,preferred,10
+brennisteinshver,solfatara,preferred,10
+brotaberg,breccia,preferred,10
+brotakerfi,fracture system,preferred,10
+brunnur,well,preferred,10
+brú,bridge,preferred,10
+brún,edge,preferred,10
+brún,border,admitted,10
+brúnkol,lignite,preferred,10
+bunga,rounded hill,preferred,10
+byggð,inhabited district,preferred,10
+bær,farm,preferred,10
+bær,town,admitted,10
+bær,farmhouse,admitted,10
+bær,borough,admitted,10
+daljökull,valley glacier,preferred,11
+dalur,valley,preferred,11
+dalur,dale,admitted,11
+dasít,dacite,preferred,11
+díabas,dolerite,preferred,11
+dílótt storkuberg,porphyritic igneous rock,preferred,11
+djúpberg,plutonic rock,preferred,11
+dólerít,dolerite,preferred,11
+dragá,direct run-off river,preferred,11
+dyngja,shield volcano,preferred,11
+dyngja,lava shield,admitted,11
+dyngjuröð,lava shield row,preferred,11
+eldborg,lava ring,preferred,11
+eldborg,lava cone,admitted,11
+eldborgaröð,lava cone row,preferred,11
+eldfjall,volcano,preferred,11
+eldgjá,lava fissure,preferred,11
+eldgos,volcanic eruption,preferred,11
+eldkeila,stratovolcano,preferred,11
+eldkeila,composite cone,admitted,11
+eldstöð,volcano,preferred,11
+eldur,fire,preferred,11
+eldvirkni,volcanism,preferred,11
+eldvirkni,volcanic activity,admitted,11
+engi,meadow,preferred,11
+engi,grassland,admitted,11
+ey,island,preferred,11
+ey,isle,admitted,11
+eyri,sandspit,preferred,11
+eyri,gravel bank,admitted,11
+falljökull,ice fall,preferred,12
+fasajafnvægi,phase equilibria,preferred,12
+felling,fold,preferred,12
+fjall,mountain,preferred,12
+fjallgarður,mountain range,preferred,12
+fjalljökull,mountain glacier,preferred,12
+fjara,beach,preferred,12
+fjara,ebb,admitted,12
+fjara,ebb-tide,admitted,12
+fjara,low water,admitted,12
+fjarkönnun,remote sensing,preferred,12
+fjörður,fjord,preferred,12
+flikruberg,ignimbrite,preferred,12
+flikruberg,welded ash-flow tuff,admitted,12
+flöguberg,shale,preferred,12
+flóð,flood,preferred,12
+fljót,large river,preferred,12
+flói,large bay,preferred,12
+flói,marsh,admitted,12
+fokjarðvegur,loess,preferred,12
+foksandur,eolian sand,preferred,12
+fornlífsöld,Paleozoic Era,preferred,12
+fornsegulmagn,paleomagnetism,preferred,12
+foss,waterfall,preferred,12
+framskrið,glacier advance,preferred,12
+frumlífsöld,Proterozoic Era,preferred,12
+gabbró,gabbro,preferred,12
+gangur,dike,preferred,12
+garður,garden,preferred,12
+garður,yard,admitted,12
+geislasamsæta,radioisotope,preferred,12
+geislasteinn,zeolite,preferred,12
+gervigígur,pseudocrater,preferred,12
+gervigígur,rootless cone,admitted,12
+gil,ravine,preferred,12
+gil,gorge,admitted,12
+gil,gully,admitted,12
+gígur,crater,preferred,12
+gjall,scoria,preferred,12
+gjall,cinder,admitted,12
+gjallgígur,scoria cone,preferred,12
+gjallgígaröð,scoria cone row,preferred,12
+gjá,tectonic fissure,preferred,13
+gjá,chasm,admitted,13
+gjá,cleft,admitted,13
+gjóska,tephra,preferred,13
+gjóska,pyroclastics,admitted,13
+gjóskuberg,tuff,preferred,13
+gljúfur,rocky ravine,preferred,13
+gljúfur,canyon,admitted,13
+gljúfur,gorge,admitted,13
+gnípa,pinnacle,preferred,13
+gnípa,peak,admitted,13
+gnípa,mountain summit,admitted,13
+gnúpur,peak,preferred,13
+gnúpur,steep mountain,admitted,13
+gosaska,volcanic ash,preferred,13
+gosaska,tephra,admitted,13
+gosbelti,volcanic zone,preferred,13
+gosberg,extrusive rock,preferred,13
+gosberg,volcanic rock,admitted,13
+goshver,geyser,preferred,13
+gosketill,caldera,preferred,13
+gosmöl,tephra,preferred,13
+gossprunga,eruptive fissure,preferred,13
+grágrýti,dolerite,preferred,13
+granít,granite,preferred,13
+granófýr,granophyre,preferred,13
+grettistak,glacial erratic,preferred,13
+grop,porosity,preferred,13
+grunn,shoal,preferred,13
+grunn,shallows,admitted,13
+grunnvatn,ground water,preferred,13
+grunnvatnsborð,groundwater table,preferred,13
+grunnvatnsskil,groundwater divide,preferred,13
+gufa,steam,preferred,14
+gufa,vapor,admitted,14
+gufuhver,fumarole,preferred,14
+haf,sea,preferred,14
+haf,ocean,admitted,14
+hafís,sea ice,preferred,14
+hagi,pasture,preferred,14
+háhitasvæði,high-temperature geothermal area,preferred,14
+hálendi,highlands,preferred,14
+halli,geologic dip,preferred,14
+háls,ridge,preferred,14
+hamar,crag,preferred,14
+hamar,cliff,admitted,14
+hamar,precipice,admitted,14
+haugur,hummock,preferred,14
+heiði,heath,preferred,14
+hellir,cave,preferred,14
+hellir,cavern,admitted,14
+helluhraun,pahoehoe lava,preferred,14
+helluhraun,smooth lava,admitted,14
+hérað,region,preferred,14
+hérað,district,admitted,14
+hérað,locality,admitted,14
+hitaveita,district-heat distribution system,preferred,14
+hjalli,terrace,preferred,14
+hjarn,firn,preferred,14
+hlíð,slope,preferred,14
+hlíð,mountainside,admitted,14
+hljóðbrot,seismic refraction,preferred,14
+hljóðhraðamæling,exploration seismology,preferred,14
+hljóðhraðamæling,seismic survey,admitted,14
+hljóðspeglun,seismic reflection,preferred,14
+hlýskeið,interglacial,preferred,14
+hnjúkur,peak,preferred,14
+hnullungur,cobble,preferred,14
+hnullungur,boulder,admitted,14
+hnyðlingur,xenolith,preferred,14
+holt,hill,preferred,14
+hop,glacier retreat,preferred,14
+hop,glacier recession,admitted,14
+hóll,rounded hill,preferred,14
+hóll,hillock,admitted,14
+hóll,knoll,admitted,14
+hólmur,islet,preferred,14
+hrafntinna,obsidian,preferred,14
+hraun,lava,preferred,14
+hraun,lava flow,admitted,14
+hraundrýli,hornito,preferred,14
+hraunhellir,lava tube,preferred,15
+hreppur,rural community,preferred,15
+hringrás vatnsins,hydrologic cycle,preferred,15
+hrunskriða,talus,preferred,15
+hryggur,ridge,preferred,15
+hús,house,preferred,15
+hús,building,admitted,15
+hvalbak,roche moutonnée,preferred,15
+hvammur,grassy hollow,preferred,15
+hvammur,dell,admitted,15
+hvarfleir,glacial varve,preferred,15
+hver,hot spring,preferred,15
+hverahrúður,hot-spring deposit,preferred,15
+hverfjall,tephra ring,preferred,15
+hyrna,mountain peak,preferred,15
+hæð,height,preferred,15
+hæð,hill,admitted,15
+höfði,promontory,preferred,15
+höfði,cape,admitted,15
+höfði,point,admitted,15
+höfði,headland,admitted,15
+höfn,harbor,preferred,15
+höfn,port,admitted,15
+innskotsberg,intrusion,preferred,15
+innskotslag,sill,preferred,15
+ís,ice,preferred,15
+ísöld,Pleistocene Epoch,preferred,15
+ísrák,glacial stria,preferred,15
+jafnskjálftalína,isoseism,preferred,15
+jarðeðlisfræði,geophysics,preferred,15
+jarðefnafræði,geochemistry,preferred,15
+jarðeldasvæði,volcanic zone,preferred,15
+jarðfræði,geology,preferred,15
+jarðfræði,geosciences,admitted,15
+jarðfræðikort,geologic map,preferred,15
+jarðgas,natural gas,preferred,15
+jarðgrunnskort,surficial geologic map,preferred,16
+jarðgrunnur,surficial deposits,preferred,16
+jarðhitaleit,geothermal exploration,preferred,16
+jarðhiti,geothermal heat,preferred,16
+jarðhiti,geothermal activity,admitted,16
+jarðlag,geologic stratum,preferred,16
+jarðlagafræði,stratigraphy,preferred,16
+jarðlagahalli,geologic dip,preferred,16
+jarðlagastrik,geologic strike,preferred,16
+jarðmyndun,geologic formation,preferred,16
+jarðolía,petroleum,preferred,16
+jarðsaga,historical geology,preferred,16
+jarðskjálftafræði,seismology,preferred,16
+jarðskjálftamælir,seismograph,preferred,16
+jarðskjálfti,earthquake,preferred,16
+jarðskorpuhreyfing,tectonics,preferred,16
+jarðskorpa,lithosphere,preferred,16
+jarðskorpa,crust,admitted,16
+jarðskrið,solifluction,preferred,16
+jarðtrog,geosyncline,preferred,16
+jarðvatn,subsurface water,preferred,16
+jarðvegur,soil,preferred,16
+jöklabreytingar,glacier variation,preferred,16
+jökulá,glacier river,preferred,16
+jökulsá,glacier river,preferred,16
+jökulalda,terminal moraine,preferred,16
+jökulalda,drumlin,admitted,16
+jökulárset,fluvioglacial deposit,preferred,16
+jökulberg,tillite,preferred,16
+jökulbreiða,ice sheet,preferred,16
+jökulbreytingar,glacier variation,preferred,16
+jökuleyðing,deglaciation,preferred,16
+jökulgap,bergschrund,preferred,16
+jökulgarður,terminal moraine,preferred,16
+jökulhetta,ice cap,preferred,16
+jökulhlaup,glacier outburst flood,preferred,16
+jökulkemba,fluted moraine,preferred,16
+jökulker,ice kettle,preferred,16
+jökulker,ice cauldron,admitted,16
+jökull,glacier,preferred,16
+jökulrák,glacial stria,preferred,16
+jökulruðningur,glacial till,preferred,17
+jökulruðningur,ground moraine,admitted,17
+jökulruðningur,glacial drift,admitted,17
+jökulrönd,glacier margin,preferred,17
+jökulröst,ice stream,preferred,17
+jökulskál,cirque,preferred,17
+jökulskeið,glacial epoch,preferred,17
+jökulsker,nunatak,preferred,17
+jökulsprunga,glacier crevasse,preferred,17
+jökulsvarf,glacial abrasion,preferred,17
+jökulsvörfun,glacial erosion,preferred,17
+jökultunga,glacier tongue,preferred,17
+jökulurð,moraine,preferred,17
+jörð,earth,preferred,17
+jörð,Earth,admitted,17
+jörð,soil,admitted,17
+jörð,farm,admitted,17
+kauptún,village,preferred,17
+keilugangur,inclined sheet,preferred,17
+keilugangur,cone sheet,admitted,17
+ker,maar,preferred,17
+kirkja,church,preferred,17
+kísilgúr,diatomite,preferred,17
+klepragígur,spatter cone,preferred,17
+klepragígaröð,spatter cone row,preferred,17
+klettur,cliff,preferred,17
+klettur,crag,admitted,17
+klettur,rock,admitted,17
+klif,mountain pass,preferred,18
+kol,coal,preferred,18
+kornastærð,grain size,preferred,18
+kort,map,preferred,18
+kubbaberg,cube-jointed basalt,preferred,18
+kvarter,Quaternary Period,preferred,18
+kviksyndi,quagmire,preferred,18
+kvikuþró,magma chamber,preferred,18
+kvísl,river,preferred,18
+kvísl,tributary,admitted,18
+lag,layer,preferred,18
+lag,stratum,admitted,18
+lagskipting,stratification,preferred,18
+lághitasvæði,low-temperature geothermal area,preferred,18
+land,land,preferred,18
+land,area,admitted,18
+landabréf,map,preferred,18
+landabréfabók,atlas,preferred,18
+landafræði,geography,preferred,18
+landkort,map,preferred,18
+landmæling,geodetic surveying,preferred,18
+landmótunarfræði,geomorphology,preferred,18
+landrek,continental drift,preferred,18
+landrek,plate tectonics,admitted,18
+landskjálfti,earthquake,preferred,18
+laug,warm spring,preferred,18
+leir,clay,preferred,18
+leirhver,mudpot,preferred,18
+leirhver,boiling mudpot,admitted,18
+leirsteinn,mudstone,preferred,18
+leirsteinn,siltstone,admitted,18
+lekt,permeability,preferred,18
+leysing,ablation,preferred,19
+leysingarvatn,meltwater,preferred,19
+lind,spring,preferred,19
+lindá,spring-fed river,preferred,19
+lindakalk,travertine,preferred,19
+líparít,rhyolite,preferred,19
+ljósgrýti,rhyolite,preferred,19
+ljósgrýtistúff,rhyolitic tuff,preferred,19
+loftslag,climate,preferred,19
+loftsteinn,meteorite,preferred,19
+lón,lagoon,preferred,19
+lón,inlet,admitted,19
+lækur,brook,preferred,19
+malarás,esker,preferred,19
+málmgrýti,ore,preferred,19
+megineldstöð,central volcano,preferred,19
+melur,gravel,preferred,19
+miðlífsöld,Mesozoic Era,preferred,19
+misgengi,fault,preferred,19
+misgengisstallur,fault scarp,preferred,19
+mislægi,unconformity,preferred,19
+móberg,tuff,preferred,19
+móberg,hyaloclastite,admitted,19
+móberg,palagonite,admitted,19
+móbergsbreksíur,hyaloclastite breccia,preferred,19
+móbergshryggur,hyaloclastite ridge,preferred,19
+móbergshryggur,palagonite ridge,admitted,19
+móbergsmyndun,palagonite formation,preferred,19
+móbergsset,tuffaceous sediment,preferred,19
+móbergsstapi,table mountain,preferred,19
+móbergsþursi,palagonitic breccia,preferred,19
+myndbreyting,metamorphism,preferred,19
+myndbreytt berg,metamorphic rock,preferred,19
+myndun,geologic formation,preferred,19
+mynni,mouth,preferred,19
+mynni,outlet,admitted,19
+mýri,bog,preferred,19
+mýri,mire,admitted,19
+mælikvarði,scale,preferred,19
+möl,gravel,preferred,19
+möl,pebble,admitted,19
+náma,quarry,preferred,20
+náma,pit,admitted,20
+náma,mine,admitted,20
+náttúrlegt umhverfi,natural environment,preferred,20
+nes,peninsula,preferred,20
+nes,headland,admitted,20
+nes,point,admitted,20
+nes,cape,admitted,20
+norður,north,preferred,20
+núpur,peak,preferred,20
+nútími,Holocene,preferred,20
+nútími,Recent Epoch,admitted,20
+nýlífsöld,Cenozoic Era,preferred,20
+oddi,promontory,preferred,20
+oddi,point,admitted,20
+oddi,tongue of land,admitted,20
+ós,river mouth,preferred,20
+ós,estuary,admitted,20
+óseyri,delta,preferred,20
+perlusteinn,perlite,preferred,20
+rafsegulmæling,electromagnetic survey,preferred,20
+rekbelti,rift zone,preferred,20
+rétt segulmögnun,normal polarity,preferred,20
+reykur,smoke,preferred,20
+reykur,steam,admitted,20
+rif,reef,preferred,20
+rif,bank,admitted,20
+rishryggur,horst,preferred,20
+rof,denudation,preferred,20
+rúst,palsa,preferred,20
+rúst,ruin,admitted,20
+rönd á skriðjökli,medial moraine,preferred,20
+röst,tidal current,preferred,20
+samhverfa,syncline,preferred,20
+samhverfuás,synclinal axis,preferred,20
+samsætuhlutfall,isotopic ratio,preferred,20
+sandalda,dune,preferred,20
+sandsteinn,sandstone,preferred,20
+sandur,sand,preferred,21
+sandur,glacial outwash plain,admitted,21
+segulmagn,magnetic polarity,preferred,21
+segulmæling,geomagnetic survey,preferred,21
+set,sediment,preferred,21
+setberg,sedimentary rock,preferred,21
+setlag,sedimentary deposit,preferred,21
+setlag,clastic sediment,admitted,21
+setmyndun,sedimentation,preferred,21
+sífreri,permafrost,preferred,21
+sigdalur,graben,preferred,21
+sigdæld,graben,preferred,21
+siggengi,normal fault,preferred,21
+sjávarrof,wave abrasion,preferred,21
+sjávarrof,wave erosion,admitted,21
+sjór,sea,preferred,21
+sjór,ocean,admitted,21
+sjór,seawater,admitted,21
+skagi,peninsula,preferred,21
+skagi,headland,admitted,21
+skagi,cape,admitted,21
+skarð,mountain pass,preferred,21
+skálarjökull,cirque glacier,preferred,21
+sker,skerry,preferred,21
+skil,geologic contact,preferred,21
+skjálftamiðja,epicenter,preferred,21
+skjálftaupptök,hypocenter,preferred,21
+skjálftavirkni,seismicity,preferred,21
+skógur,wood,preferred,21
+skógur,forest,admitted,21
+skriðjökull,outlet glacier,preferred,21
+skriðjökull,valley glacier,admitted,21
+skriðuhlaup,rock avalanche,preferred,21
+skriða,talus,preferred,21
+skriðukeila,alluvial cone,preferred,21
+slétta,plain,preferred,21
+slétta,field,admitted,21
+snefilefni útbreiðsla,trace element distribution,preferred,21
+sniðgengi,strike-slip fault,preferred,21
+snjóflóð,snow avalanche,preferred,21
+snjór,snow,preferred,21
+snjór,snowfall,admitted,21
+snjóskriða,snow avalanche,preferred,21
+snælína,snow line,preferred,21
+snær,snow,preferred,21
+sprengigígaröð,tephra ring row,preferred,22
+sprengigígur,maar,preferred,22
+sprengigjá,explosion fissure,preferred,22
+sprunga,fissure,preferred,22
+sprunga,crack,admitted,22
+sprunga,fracture,admitted,22
+staður,place,preferred,22
+staður,spot,admitted,22
+stapi,table mountain,preferred,22
+stapi,bluff,admitted,22
+steinafræði,mineralogy,preferred,22
+steingervingafræði,paleontology,preferred,22
+steingervingur,fossil,preferred,22
+steinn,stone,preferred,22
+steinn,rock,admitted,22
+steind,mineral,preferred,22
+steintegund,rock type,preferred,22
+stórgrýti,boulder,preferred,22
+storkuberg,igneous rock,preferred,22
+strandlína,coastline,preferred,22
+strandlína,raised beach,admitted,22
+strik,geologic strike,preferred,22
+strönd,coast,preferred,22
+strönd,shore,admitted,22
+strönd,beach,admitted,22
+strönd,strand,admitted,22
+stöð,station,preferred,22
+stöðug samsæta,stable isotope,preferred,22
+suður,south,preferred,22
+surtarbrandur,lignite,preferred,22
+sveit,countryside,preferred,22
+sveit,rural district,admitted,22
+svæði,area,preferred,22
+svæði,place,admitted,22
+svæði,region,admitted,22
+svörfun,erosion,preferred,22
+sýsla,county,preferred,22
+sæluhús,hut,preferred,22
+sæluhús,emergency hut,admitted,22
+tangi,promontory,preferred,23
+tertíer,Tertiary Period,preferred,23
+tímabil,period,preferred,23
+tindur,pinnacle,preferred,23
+tindur,summit,admitted,23
+tjörn,pond,preferred,23
+tjörn,small lake,admitted,23
+tjörn,pool,admitted,23
+tjörn,tarn,admitted,23
+tunga,tongue of land,preferred,23
+uppblástur,wind erosion,preferred,23
+uppblástur,denudation,admitted,23
+uppdráttur,map,preferred,23
+upphafsöld,Archeozoic Era,preferred,23
+vað,ford,preferred,23
+varða,cairn,preferred,23
+vatn,lake,preferred,23
+vatn,water,admitted,23
+vatnafræði,hydrology,preferred,23
+vatnaset,alluvium,preferred,23
+vatnaskil,water divide,preferred,23
+vatnasvið,drainage basin,preferred,23
+vatnsgildi snævar,water equivalent of snow,preferred,23
+vatnshver,hot spring,preferred,23
+veðrun,weathering,preferred,23
+veður,weather,preferred,23
+vegur,road,preferred,23
+vegur,path,admitted,23
+vegur,way,admitted,23
+vegur,route,admitted,23
+ver,highland bog,preferred,23
+vestur,west,preferred,23
+viðnámsmæling,electrical resistance survey,preferred,23
+viðnámsmæling,electrical resistance measurement,admitted,23
+vikur,pumice,preferred,24
+vikur,lapilli,admitted,24
+vík,bay,preferred,24
+vík,cove,admitted,24
+vík,creek,admitted,24
+vindrof,deflation,preferred,24
+viti,lighthouse,preferred,24
+vogur,inlet,preferred,24
+vogur,cove,admitted,24
+vogur,creek,admitted,24
+volgra,lukewarm spring,preferred,24
+völlur,field,preferred,24
+völlur,plain,admitted,24
+völuberg,conglomerate,preferred,24
+yfirborðslag,surficial layer,preferred,24
+yfirborðsvatn,surface water,preferred,24
+þelaurð,rock glacier,preferred,24
+þing,parliament,preferred,24
+þing,meeting,admitted,24
+þorp,village,preferred,24
+þúfa,frost mound,preferred,24
+þúfa,mound,admitted,24
+þúfa,small hillock,admitted,24
+þursaberg,breccia,preferred,24
+þyngdarafl jarðar,gravity,preferred,24
+þyngdarmæling,gravity survey,preferred,24
+öfugt segulmagn,reverse polarity,preferred,24
+ölkelda,carbon dioxide spring,preferred,24
+öræfi,wasteland,preferred,24
+öræfi,desert,admitted,24
+öræfi,wilderness,admitted,24
+öskufall,tephra fall,preferred,24
+öskugígaröð,tephra ring row,preferred,24
+öskulagatímatal,tephrochronology,preferred,24
+öskugígur,tephra ring,preferred,24

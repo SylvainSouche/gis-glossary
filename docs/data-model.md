@@ -42,24 +42,83 @@ Counts from the build of 2026-11-12.
 | Source | Licence | Entries | Concepts reached | Linked by |
 |---|---|---:|---:|---|
 | ISO/TC 211 MLGT, **local builds only** (held back) | none stated | 1,633 | 1,248 | English |
-| IATE (GIS selection) | not copyright protected; credit | 533 | 488 | English |
+| IATE (GIS and sister fields)¹ | not copyright protected; credit | 3,595 | 3,417 | English |
 | SNORRE (Standard Norge) | CC BY 4.0; credit Standard Norge | 50,616 | 39,292 | English |
-| LÍSA glossary | none stated; term pairs only | 7,365 | 7,004 | English |
+| LÍSA glossary | open to everyone, per LÍSA; credit; term pairs only | 7,365 | 7,004 | English |
 | Geonorge metadata code lists | none stated; names and codes only | 272 | 259 | English |
 | INSPIRE regulation 1089/2010, official names | EU legal text; EEA translations | 737 | 717 | English; keyed by technical name |
 | OpenStreetMap tagging schema | ISC | 5,090 | 1,090 | English; keyed by OSM tag; non-geographic tags attach-only |
 | INT 1 national editions (Kartverket, Geodatastyrelsen, IHM), **local builds only** | all rights reserved; not redistributed | 846 | 608 | English; keyed by INT 1 code; long descriptions stored as phrases |
 | GEMET (EEA) | CC BY 4.0 | 5,609 | 5,570 | English; Icelandic pivot |
+| AGROVOC (FAO)² | CC BY 3.0 IGO | 8,027 | 3,866 | English, attach-only |
+| INSPIRE registry³ | CC BY 4.0 | 1,788 | 1,784 | English; keyed by registry id |
+| CGI geoscience vocabularies³ | CC BY 4.0 | 485 | 484 | English; preferred labels only |
+| USGS Icelandic-English glossary³ | public domain in the United States | 499 | 496 | English |
+| EuroVoc³ | reuse with acknowledgement | 1,617 | 1,127 | English, attach-only |
+| NGII Spatial Information Glossary (Korea)⁴ | KOGL Type 1 | 1,781 | 1,774 | English |
+| LX cadastral glossary (Korea)⁴ | no restriction | 596 | 520 | English, attach-only |
+| ASPRS glossary, Arabic translation⁵ | none stated; credit; vetted term pairs only | 187 | 186 | English, attach-only |
 | CORINE Land Cover nomenclature (NIBIO) | NLOD 1.0 (dataset legend) | 64 | 63 | English; keyed by CLC code |
 | ISLEX (is → da nb nn sv fo fi) | CC BY-SA 4.0 | 80,489 | 910 | Icelandic |
 | Icelandic-French dictionary | CC BY-SA 4.0 | 51,094 | 916 | Icelandic |
 | Icelandic-Polish dictionary | CC BY-SA 4.0 | 57,876 | 1,036 | Icelandic |
 | English-Icelandic glossary 21.09 | CC BY 4.0 | 113,566 | 11,205 | English, attach-only |
 
-Totals (public build of 2026-11-13): 48,491 concepts, of which 6,293 ambiguous. A local build with LÍSA and INT 1 has 49,012. Most dictionary entries reach no concept:
+¹ Build of 2026-12-07, after the selection was widened to the sister fields of GIS
+(`dec-iate-sister-fields`); the GIS selection alone gave 533 entries and 488 concepts.
+895 of the 3,417 concepts are shared with another source. Finnish was added to the IATE
+languages the same day.
+
+² Only concepts whose English preferred label is already a term of another source; AGROVOC writes
+countable nouns in the plural, so the singular is tried too and kept as the matching form.
+
+³ Added 2026-12-16 (`dec-add-open-correspondences`). A source may file one concept in several
+lists; those become one entry when their names agree. INSPIRE code list values are loaded for the
+36 lists whose values name things, not for qualifiers such as *final* or *estimated*.
+
+⁴ Added 2026-12-17 (`dec-add-korean-glossaries`). One entry per English term, so that synonyms of one
+Korean term merge no concepts. LX joins concepts only: its file runs some English terms together.
+Both have Korean and English only, so a homonym cannot be detected (*cell*: 셀 of a raster,
+세포 of an organism).
+
+⁵ Added 2026-12-24 (`dec-add-asprs-arabic`). Only pairs whose Arabic was found in Arabic technical texts in
+the right context and meaning are loaded, as unreviewed candidates; no specialist has checked them. Terms
+whose English name mainly has another sense here (*meter*, *track*) are left out.
+
+### The 34 languages
+
+Since 2026-12-16 the glossary and the search lexicon cover the 34 languages of langid-32
+(`registry/languages.csv`). Concepts with at least one lexicon term, in a local build:
+
+| Language | Concepts | Language | Concepts | Language | Concepts |
+|---|---:|---|---:|---|---:|
+| Portuguese | 11,266 | Chinese, Simplified | 8,508 | Croatian | 8,055 |
+| Finnish | 10,420 | Lithuanian | 8,324 | Maltese | 7,920 |
+| Czech | 10,145 | Russian | 8,241 | Irish | 7,507 |
+| Hungarian | 9,784 | Turkish | 8,233 | Catalan | 6,077 |
+| Dutch | 9,468 | Latvian | 8,196 | Japanese | 3,798 |
+| Estonian | 8,920 | Arabic | 8,298 | Korean | 5,279 |
+
+Traditional Chinese: 1,127 concepts. Since 2026-12-24 (`dec-split-chinese-variants`) Chinese has two codes,
+`zh-Hans` (Simplified, mainland vocabulary) and `zh-Hant` (Traditional, mostly Taiwanese vocabulary), because the
+words differ as well as the script: *resolution* is 分辨率 or 解析度. langid-32 has one code, `zh`, for both.
+Hong Kong vocabulary has its own code, `zh-Hant-HK` (1,040 concepts, OpenStreetMap only, `dec-add-hong-kong-chinese`):
+*cable car* is 纜車 there and 大車廂纜車 in the Taiwanese file. Cantonese is not included.
+OpenStreetMap supplies almost all the Traditional terms. Terms are never converted between the two.
+
+IATE has no terms in the seven non-EU languages, and GEMET none in Japanese or Korean. None of
+these 18 languages is in the acceptance test yet. The INSPIRE regulation is loaded in Croatian
+only; nine more languages wait for a run of `extract-inspire-reg.yml`, and it has no Irish
+version. The INSPIRE registry gives the feature type names in those nine.
+
+Totals (public build of 2026-12-17): 52,672 concepts, of which 6,322 ambiguous. Most dictionary entries reach no concept:
 they are general vocabulary, kept for later linking.
 
 ## Linking
+
+A concept is also marked ambiguous when an INSPIRE registry, CGI or EuroVoc entry can be compared
+with the other sources in two or more languages and agrees in none (*canopy*: of a roof, of a
+forest).
 
 Two automatic methods, both recorded in `concept_entry.method`; both give candidates.
 
@@ -88,6 +147,12 @@ such as OpenStreetMap's *ice* and *snow* for *glacier*. They are kept but never 
 and the lexicon export leaves them out.
 
 Ambiguous concepts serve keyword search (all their terms are tried) but not concept vectors.
+
+**Keyword search across scripts** uses `tools/keywords.py`: Chinese and Japanese text is matched
+by pairs of characters, Korean compounds on their inside, Arabic without its article and vowel
+marks, Turkish ı as i, and Traditional Chinese characters as their Simplified forms. Known gaps:
+Irish initial mutations (*contae*, *gcontae*), mainland against Taiwanese words where a source gives
+only one, and short inflected words (*река*, *реки*).
 
 ## How a translation uses it
 

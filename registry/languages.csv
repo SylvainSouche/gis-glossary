@@ -15,3 +15,23 @@ tier,code,language,note
 3,bg,Bulgarian,
 3,sk,Slovak,
 3,sv,Swedish,
+4,fi,Finnish,Added 2026-12-07
+4,cs,Czech,Added 2026-12-16 to align with langid-32
+4,hr,Croatian,Added 2026-12-16 to align with langid-32
+4,nl,Dutch,Added 2026-12-16 to align with langid-32
+4,et,Estonian,Added 2026-12-16 to align with langid-32
+4,hu,Hungarian,Added 2026-12-16 to align with langid-32
+4,ga,Irish,Added 2026-12-16 to align with langid-32
+4,lv,Latvian,Added 2026-12-16 to align with langid-32
+4,lt,Lithuanian,Added 2026-12-16 to align with langid-32
+4,mt,Maltese,Added 2026-12-16 to align with langid-32
+4,pt,Portuguese,Added 2026-12-16 to align with langid-32
+5,ru,Russian,Added 2026-12-16 to align with langid-32
+5,ja,Japanese,Added 2026-12-16 to align with langid-32
+5,zh-Hans,Chinese (Simplified),"Mainland vocabulary; zh in langid-32; split from zh on 2026-12-24"
+5,zh-Hant,Chinese (Traditional),"Mostly Taiwanese vocabulary; zh in langid-32; split from zh on 2026-12-24"
+5,zh-Hant-HK,Chinese (Hong Kong),"Traditional script, Hong Kong vocabulary; not Cantonese; zh in langid-32; added 2026-12-24"
+5,ko,Korean,Added 2026-12-16 to align with langid-32
+5,ar,Arabic,Added 2026-12-16 to align with langid-32
+5,tr,Turkish,Added 2026-12-16 to align with langid-32
+5,ca,Catalan,Added 2026-12-16 to align with langid-32

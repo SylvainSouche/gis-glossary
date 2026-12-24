@@ -21,7 +21,7 @@ ROOT = Path(__file__).resolve().parent.parent
 DATABASE = ROOT / "build" / "glossary.sqlite"
 SCHEMA = ROOT / "schema" / "glossary.sql"
 MLGT = ROOT / "published" / "iso-mlgt" / "mlgt_terms.csv"
-IATE = ROOT / "published" / "iate" / "iate_gis_terms.csv"
+IATE = ROOT / "published" / "iate" / "iate_terms.csv"
 GUI = ROOT / "published" / "qgis-gui"
 
 TERM_TYPES = {
@@ -99,15 +99,15 @@ LISA = ROOT / "published" / "lisa" / "lisa_terms.csv"
 def load_lisa(db):
     """Load the LÍSA Icelandic-English pairs as one entry per headword.
 
-    The pairs are not in the public repository until LÍSA confirms the licence
-    (published/lisa/README.md); without the file the build goes on without LÍSA.
+    LÍSA confirmed the list is open to everyone (published/lisa/README.md); without the file
+    the build goes on without LÍSA.
     """
     if not LISA.exists():
         print("LÍSA term pairs not found; building without LÍSA (see published/lisa/README.md)")
         return
     db.execute("INSERT INTO source VALUES (?,?,?,?,?)", (
-        "lisa-glossary", "Orðalisti LÍSU, Orðanefnd LÍSU",
-        "https://landupplysingar.is/index.php/ordalistar/", "No licence stated; terms only", "2026-11-10"))
+        "lisa-glossary", "Orðalisti LÍSU; LÍSA, organisation for geographical information in Iceland",
+        "https://landupplysingar.is/index.php/ordalistar/", "Open to everyone per LÍSA; treated as compatible with CC BY-SA 4.0; terms only", "2026-11-10"))
     entries = {}
     for row in read(LISA):
         if row["entry"] not in entries:
@@ -178,6 +178,252 @@ def load_gemet(db):
                     ("gemet", row["id"], row["kind"])).lastrowid
             db.execute("INSERT INTO term (entry_id, language, text, normalized, status) VALUES (?,?,?,?,?)",
                        (entries[row["id"]], row["language"], row["label"], normalize(row["label"]), row["status"]))
+
+
+AGROVOC = ROOT / "published" / "agrovoc" / "agrovoc_labels.csv.xz"
+
+
+def singular(text):
+    """Singular of the last English word of a term, by spelling."""
+    for ending, replacement in (("ies", "y"), ("sses", "ss"), ("shes", "sh"), ("ches", "ch"), ("xes", "x"), ("s", "")):
+        if len(text) > len(ending) + 2 and text.endswith(ending) and not text.endswith(("ss", "us", "is")):
+            return text[:-len(ending)] + replacement
+    return text
+
+
+LATER_SOURCES = {"inspire-registry", "cgi-vocabularies", "usgs-is-en", "ngii-glossary"}
+
+
+def load_agrovoc(db):
+    """Load the AGROVOC concepts whose English preferred label is a term of another source.
+
+    AGROVOC writes countable nouns in the plural (rivers). When only the singular is known, the
+    singular goes in `normalized`, the matching form, and the label stays as printed. English
+    alternative labels are left out: one entry with several English terms would merge concepts.
+    A term known only from LATER_SOURCES, which hold some plurals of their own (fires), is tried last.
+    AGROVOC is attach-only, so it is loaded after the sources that start concepts.
+    """
+    known, later = set(), set()
+    for text, source in db.execute(
+            "SELECT DISTINCT t.normalized, e.source_id FROM term t JOIN entry e ON e.id = t.entry_id"
+            " WHERE t.language = 'en' AND t.term_type = 'term' AND t.status NOT IN ('deprecated', 'superseded')"):
+        (later if source in LATER_SOURCES else known).add(text)
+    with lzma.open(AGROVOC, "rt", encoding="utf8", newline="") as f:
+        rows = list(csv.DictReader(f))
+    matched = {}
+    for row in rows:
+        if row["language"] == "en" and row["status"] == "preferred":
+            text = normalize(row["label"])
+            form = next((f for terms in (known, later) for f in (text, singular(text)) if f in terms), None)
+            if form:
+                matched[row["id"]] = form
+    db.execute("INSERT INTO source VALUES (?,?,?,?,?)", (
+        "agrovoc", "AGROVOC, multilingual thesaurus of the FAO", "https://www.fao.org/agrovoc/",
+        "CC BY 3.0 IGO; credit the FAO", "2026-11-26"))
+    entries = {}
+    for row in rows:
+        if row["id"] not in matched or row["language"] == "en" and row["status"] != "preferred":
+            continue
+        if row["id"] not in entries:
+            entries[row["id"]] = db.execute("INSERT INTO entry (source_id, source_key) VALUES ('agrovoc', ?)",
+                                            (row["id"],)).lastrowid
+        form = matched[row["id"]] if row["language"] == "en" else normalize(row["label"])
+        db.execute("INSERT INTO term (entry_id, language, text, normalized, status) VALUES (?,?,?,?,?)",
+                   (entries[row["id"]], row["language"], row["label"], form, row["status"]))
+
+
+def load_concepts(db, source_id, subjects, labels):
+    """Load {key: {language: [(text, status)]}}, one entry per concept.
+
+    A source may file one concept in several lists (evaporite as a commodity and as a rock). Keys
+    with the same preferred English label and the same names in at least half of their common
+    languages become one entry; the others stay apart, and linking marks them ambiguous.
+    """
+    groups = defaultdict(list)
+    for key in sorted(labels):
+        terms = {language: list(items) for language, items in labels[key].items()}
+        names = {language: {normalize(text) for text, _ in items} for language, items in terms.items()}
+        for other_names, other_terms, _ in groups[min(names["en"])]:
+            shared = [l for l in names if l != "en" and l in other_names]
+            if 2 * sum(bool(names[l] & other_names[l]) for l in shared) >= len(shared):
+                for language, items in terms.items():
+                    if language not in other_terms:
+                        other_terms[language], other_names[language] = items, names[language]
+                break
+        else:
+            groups[min(names["en"])].append((names, terms, key))
+    for group in groups.values():
+        for _, terms, key in group:
+            entry = db.execute("INSERT INTO entry (source_id, source_key, subject) VALUES (?,?,?)",
+                               (source_id, key, subjects.get(key))).lastrowid
+            db.executemany("INSERT INTO term (entry_id, language, text, normalized, status) VALUES (?,?,?,?,?)",
+                           [(entry, language, text, normalize(text), status)
+                            for language in sorted(terms) for text, status in terms[language]])
+
+
+INSPIRE_REGISTRY = ROOT / "published" / "inspire-registry" / "inspire_registry.csv.xz"
+# Code lists whose values name things. The other lists hold qualifiers (final, estimated, unknown)
+# or leave the field (causes of death); their values stay in the published file only.
+INSPIRE_VALUE_LISTS = set("""
+    AirspaceAreaTypeValue AnthropogenicGeomorphologicFeatureTypeValue AquiferTypeValue BoreholePurposeValue
+    BuildingNatureValue CollectionTypeValue ElectricityAppurtenanceTypeValue EndusePotentialValue
+    EventEnvironmentValue EventProcessValue ExplorationActivityTypeValue FaultTypeValue FoldProfileTypeValue
+    FossilFuelValue GeologicUnitTypeValue HILUCSValue InterpolationMethodValue MappingFrameValue
+    MaritimeZoneTypeValue MineralOccurrenceTypeValue MiningActivityTypeValue NaturalGeomorphologicFeatureTypeValue
+    NaturalHazardCategoryValue NaturalObjectTypeValue LithologyValue OilGasChemicalsAppurtenanceTypeValue
+    ProcessingActivityTypeValue RenewableAndWasteValue ServiceTypeValue SewerAppurtenanceTypeValue
+    SoilDerivedObjectParameterNameValue StationTypeValue SurveyTypeValue WaterAppurtenanceTypeValue
+    WaterSalinityValue ZoneTypeCode""".split())
+
+
+def load_inspire_registry(db):
+    """Load INSPIRE registry names: feature concepts, code lists, and values of the lists above."""
+    db.execute("INSERT INTO source VALUES (?,?,?,?,?)", (
+        "inspire-registry", "INSPIRE registry, European Commission", "https://inspire.ec.europa.eu/registry",
+        "CC BY 4.0; credit the European Commission", "2026-11-28"))
+    labels, subjects = defaultdict(lambda: defaultdict(list)), {}
+    with lzma.open(INSPIRE_REGISTRY, "rt", encoding="utf8", newline="") as f:
+        for row in csv.DictReader(f):
+            if row["kind"] == "value" and (row["id"].split("/")[1] not in INSPIRE_VALUE_LISTS
+                                           or row["id"].endswith("/other")):
+                continue
+            labels[row["id"]][row["language"]].append((row["label"], "preferred"))
+            subjects[row["id"]] = row["kind"]
+    load_concepts(db, "inspire-registry", subjects, labels)
+
+
+CGI = ROOT / "published" / "cgi-vocabularies" / "cgi_labels.csv"
+
+
+def load_cgi(db):
+    """Load CGI geoscience concepts, preferred labels only.
+
+    The alternative labels are weaker: some name a related thing (Chinese 沙, sand, under sandstone).
+    """
+    db.execute("INSERT INTO source VALUES (?,?,?,?,?)", (
+        "cgi-vocabularies", "CGI geoscience vocabularies, IUGS Commission for Geoscience Information",
+        "https://github.com/GeoscienceAustralia/cgi-vocabs", "CC BY 4.0; credit CGI-IUGS", "2026-12-16"))
+    labels, subjects = defaultdict(lambda: defaultdict(list)), {}
+    for row in read(CGI):
+        if row["status"] == "preferred":
+            labels[row["id"]][row["language"]].append((row["label"], "preferred"))
+            subjects[row["id"]] = row["id"].split("/")[0]
+    load_concepts(db, "cgi-vocabularies", subjects, labels)
+
+
+USGS_IS = ROOT / "published" / "usgs-is-en" / "usgs_is_en.csv"
+
+
+def load_usgs_is(db):
+    """Load the USGS Icelandic-English geoscience pairs as one entry per English term, like LÍSA."""
+    db.execute("INSERT INTO source VALUES (?,?,?,?,?)", (
+        "usgs-is-en", "Icelandic-English glossary of selected geoscience terms, USGS Open-File Report 95-807",
+        "https://pubs.usgs.gov/publication/ofr95807", "Public domain in the United States (work of the US government); credit the USGS", "2026-12-16"))
+    entries = {}
+    for row in read(USGS_IS):
+        english = row["english"]
+        if english not in entries:
+            entries[english] = db.execute("INSERT INTO entry (source_id, source_key) VALUES ('usgs-is-en', ?)",
+                                          (english,)).lastrowid
+            db.execute("INSERT INTO term (entry_id, language, text, normalized, status) VALUES (?,?,?,?,?)",
+                       (entries[english], "en", english, normalize(english), "preferred"))
+        db.execute("INSERT INTO term (entry_id, language, text, normalized, status) VALUES (?,?,?,?,?)",
+                   (entries[english], "is", row["icelandic"], normalize(row["icelandic"]), row["status"]))
+
+
+NGII = ROOT / "published" / "ngii-glossary" / "ngii_terms.csv"
+LX = ROOT / "published" / "lx-cadastral" / "lx_terms.csv"
+ASPRS_AR = ROOT / "published" / "asprs-arabic" / "asprs_ar_terms.csv"
+
+
+def load_pairs(db, source_id, pairs, language="ko"):
+    """Load (English, other language) pairs as one entry per English term, so that synonyms merge no concepts."""
+    entries, terms = {}, set()
+    for english, other in pairs:
+        key = normalize(english)
+        if key not in entries:
+            entries[key] = db.execute("INSERT INTO entry (source_id, source_key) VALUES (?,?)",
+                                      (source_id, english)).lastrowid
+            db.execute("INSERT INTO term (entry_id, language, text, normalized, status) VALUES (?,?,?,?,?)",
+                       (entries[key], "en", english, key, "preferred"))
+        if (key, other) not in terms:
+            terms.add((key, other))
+            db.execute("INSERT INTO term (entry_id, language, text, normalized) VALUES (?,?,?,?)",
+                       (entries[key], language, other, normalize(other)))
+    return entries
+
+
+def load_ngii(db):
+    """Load the NGII Spatial Information Glossary; abbreviations join the entry of their full form."""
+    db.execute("INSERT INTO source VALUES (?,?,?,?,?)", (
+        "ngii-glossary", "Spatial Information Glossary, National Geographic Information Institute (Korea)",
+        "https://kli.korean.go.kr/term/", "KOGL Type 1; credit NGII and the National Institute of Korean Language",
+        "2026-12-17"))
+    rows = read(NGII)
+    entries = load_pairs(db, "ngii-glossary", [
+        (row["english"], row["korean"]) for row in rows if row["english_type"] == "term"])
+    full_forms = defaultdict(list)
+    for row in rows:
+        if row["english_type"] == "term":
+            full_forms[row["id"]].append(normalize(row["english"]))
+    done = set()
+    for row in rows:
+        if row["english_type"] == "abbreviation" and full_forms[row["id"]]:
+            link = (full_forms[row["id"]][0], row["english"])
+            if link not in done:
+                done.add(link)
+                db.execute("INSERT INTO term (entry_id, language, text, normalized, term_type) VALUES (?,?,?,?,?)",
+                           (entries[link[0]], "en", link[1], normalize(link[1]), "abbreviation"))
+
+
+def load_lx(db):
+    """Load the LX cadastral pairs whose English is a term of another source (attach-only).
+
+    The file runs some English synonyms together (plumbing arm plumbing fork); those never match.
+    """
+    known = {row[0] for row in db.execute(
+        "SELECT DISTINCT normalized FROM term WHERE language = 'en' AND term_type = 'term'"
+        " AND status NOT IN ('deprecated', 'superseded')")}
+    db.execute("INSERT INTO source VALUES (?,?,?,?,?)", (
+        "lx-cadastral", "Cadastral glossary, Korea Land and Geospatial Informatix Corporation (LX)",
+        "https://www.data.go.kr/data/3049576/fileData.do", "No restriction on use (data.go.kr); credit LX",
+        "2026-12-17"))
+    load_pairs(db, "lx-cadastral", [
+        (row["english"], row["korean"]) for row in read(LX) if normalize(row["english"]) in known])
+
+
+def load_asprs_ar(db):
+    """Load the vetted Arabic terms of the ASPRS glossary for concepts of other sources (attach-only)."""
+    known = {row[0] for row in db.execute(
+        "SELECT DISTINCT normalized FROM term WHERE language = 'en' AND term_type = 'term'"
+        " AND status NOT IN ('deprecated', 'superseded')")}
+    db.execute("INSERT INTO source VALUES (?,?,?,?,?)", (
+        "asprs-arabic", "Glossary of the Mapping Sciences, Arabic translation by M. A. Tarabzouni (ASPRS)",
+        "https://my.asprs.org/common/Uploaded%20files/Public/Glossary_of_the_Mapping_Sciences_Arabic.pdf",
+        "No licence stated; term pairs only, credit M. A. Tarabzouni and ASPRS", "2026-12-16"))
+    load_pairs(db, "asprs-arabic", [
+        (row["english"], row["arabic"]) for row in read(ASPRS_AR) if normalize(row["english"]) in known], "ar")
+
+
+EUROVOC = ROOT / "published" / "eurovoc" / "eurovoc_terms.csv.xz"
+
+
+def load_eurovoc(db):
+    """Load the EuroVoc concepts whose English term is already a term of another source (attach-only)."""
+    known = {row[0] for row in db.execute(
+        "SELECT DISTINCT normalized FROM term WHERE language = 'en' AND term_type = 'term'"
+        " AND status NOT IN ('deprecated', 'superseded')")}
+    labels, subjects = defaultdict(lambda: defaultdict(list)), {}
+    with lzma.open(EUROVOC, "rt", encoding="utf8", newline="") as f:
+        for row in csv.DictReader(f):
+            labels[row["id"]][row["language"]].append((row["term"], "preferred"))
+            subjects[row["id"]] = f"microthesaurus {row['microthesaurus']}"
+    db.execute("INSERT INTO source VALUES (?,?,?,?,?)", (
+        "eurovoc", "EuroVoc, Publications Office of the European Union",
+        "https://op.europa.eu/en/web/eu-vocabularies/eurovoc",
+        "Reuse with acknowledgement (Decision 2011/833/EU)", "2026-09-01"))
+    load_concepts(db, "eurovoc", subjects,
+                  {key: terms for key, terms in labels.items() if normalize(terms["en"][0][0]) in known})
 
 
 INSPIRE_REG = ROOT / "published" / "inspire-regulation"
@@ -462,7 +708,7 @@ def load(db, source_id, name, address, licence, retrieved, rows, key, subject, s
         )
 
 
-ATTACH_ONLY = {"arnastofnun-en-is-glossary"}
+ATTACH_ONLY = {"arnastofnun-en-is-glossary", "agrovoc", "eurovoc", "lx-cadastral", "asprs-arabic"}
 
 
 def link_exact_english(db):
@@ -511,6 +757,38 @@ def link_exact_english(db):
         )
 
 
+CHECKED_SENSES = ("inspire-registry", "cgi-vocabularies", "eurovoc")
+
+
+def mark_homonyms(db):
+    """Mark ambiguous the concepts where a source shares the English term and nothing else.
+
+    An entry of CHECKED_SENSES that can be compared with the other sources of its concept in two or
+    more languages, and agrees in none, is probably another sense: canopy, of a roof or of a forest.
+    """
+    concepts = defaultdict(lambda: defaultdict(lambda: defaultdict(set)))
+    for concept, entry, source, language, text in db.execute(
+            "SELECT ce.concept_id, e.id, e.source_id, t.language, t.normalized FROM concept_entry ce"
+            " JOIN entry e ON e.id = ce.entry_id JOIN term t ON t.entry_id = e.id"
+            " WHERE t.language != 'en' AND t.term_type != 'search'"):
+        concepts[concept][(source, entry)][language].add(text)
+    marked = set()
+    for concept, entries in concepts.items():
+        for (source, entry), names in entries.items():
+            if source not in CHECKED_SENSES:
+                continue
+            others = defaultdict(set)
+            for (other, _), terms in entries.items():
+                if other != source:
+                    for language, texts in terms.items():
+                        others[language] |= texts
+            shared = [language for language in names if language in others]
+            if len(shared) > 1 and not any(names[l] & others[l] for l in shared):
+                marked.add(concept)
+    db.executemany("UPDATE concept SET ambiguous = 1 WHERE id = ?", [(c,) for c in marked])
+    return len(marked)
+
+
 def main():
     DATABASE.parent.mkdir(exist_ok=True)
     DATABASE.unlink(missing_ok=True)
@@ -540,9 +818,18 @@ def main():
     load_osm_schema(db)
     load_int1(db)
     load_en_is_glossary(db)
+    load_inspire_registry(db)
+    load_cgi(db)
+    load_usgs_is(db)
+    load_ngii(db)
+    load_agrovoc(db)
+    load_eurovoc(db)
+    load_lx(db)
+    load_asprs_ar(db)
     link_exact_english(db)
     loaded = load_arnastofnun(db)
     print("icelandic pivot: links, concepts, ambiguous", link_icelandic_pivot(db, loaded))
+    print("same English, no other name in common", mark_homonyms(db))
     load_gui_labels(db)
     load_geonorge_resources(db)
     db.commit()

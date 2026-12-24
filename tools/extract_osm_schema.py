@@ -5,17 +5,19 @@ extract_osm_schema.py - publish OpenStreetMap tagging-schema names for the targe
     python3 tools/extract_osm_schema.py [COMMIT]
 
 Reads dist/translations/<lang>.min.json of github.com/openstreetmap/id-tagging-schema (ISC) at a
-pinned commit, about 5 MB for the 16 languages. Keeps, keyed by OSM tag:
+pinned commit, about 3 MB compressed for the 33 languages (the Maltese file is empty). Keeps, keyed by OSM tag:
 - preset names (kind preset) and their search terms (kind search, loose associations such as
   glacier: ice, snow): key "natural=glacier" (preset id natural/glacier);
   deeper preset ids keep their path ("amenity=place_of_worship/christian");
 - field labels: key "field:surface";
 - field option labels: key "surface=asphalt" (the field id stands for the OSM key, which is
   the case for most fields).
-Bokmål comes from both `no` (most of it) and `nb`. Crowd translations: terms are marked
+Bokmål comes from both `no` (most of it) and `nb`; Chinese zh-CN is written as zh-Hans,
+zh-TW as zh-Hant and zh-HK as zh-Hant-HK; Cantonese (yue) is left out; Portuguese is the European file, not pt-BR. Crowd translations: terms are marked
 admitted, except the English source names. Writes published/osm-tagging-schema/.
 """
 import csv
+import gzip
 import json
 import lzma
 import sys
@@ -27,12 +29,18 @@ OUT = ROOT / "published" / "osm-tagging-schema"
 REPO = "openstreetmap/id-tagging-schema"
 FILES = {"en": ["en"], "fr": ["fr"], "es": ["es"], "de": ["de"], "it": ["it"], "nb": ["no", "nb"], "nn": ["nn"],
          "is": ["is"], "da": ["da"], "pl": ["pl"], "sl": ["sl"], "el": ["el"], "ro": ["ro"], "bg": ["bg"],
-         "sk": ["sk"], "sv": ["sv"]}
+         "sk": ["sk"], "sv": ["sv"], "fi": ["fi"], "cs": ["cs"], "hr": ["hr"], "nl": ["nl"], "et": ["et"],
+         "hu": ["hu"], "ga": ["ga"], "lv": ["lv"], "lt": ["lt"], "pt": ["pt"], "ru": ["ru"], "ja": ["ja"],
+         "zh-Hans": ["zh-CN"], "zh-Hant": ["zh-TW"],
+         "zh-Hant-HK": ["zh-HK"], "ko": ["ko"], "ar": ["ar"], "tr": ["tr"], "ca": ["ca"]}
 HEADERS = {"User-Agent": "gis-glossary/0.1 (terminology research)"}
 
 
 def fetch(url):
-    return urllib.request.urlopen(urllib.request.Request(url, headers=HEADERS), timeout=120).read()
+    request = urllib.request.Request(url, headers={**HEADERS, "Accept-Encoding": "gzip"})
+    with urllib.request.urlopen(request, timeout=120) as response:
+        data = response.read()
+        return gzip.decompress(data) if response.headers.get("Content-Encoding") == "gzip" else data
 
 
 def preset_key(preset_id):
@@ -86,11 +94,11 @@ def main():
 - **Address:** <https://github.com/{REPO}>
 - **Licence:** ISC; the licence text is in `LICENSE-ISC.md`
 - **Commit:** `{commit}` (also in `commit.txt`)
-- **Retrieved:** 2026-11-13
+- **Retrieved:** 2026-11-13; 17 more languages on 2026-12-16, same commit
 - **Changes:** preset names and search terms, field labels and field option labels for the
   target languages, keyed by OSM tag (`natural=glacier`, `field:surface`, `surface=asphalt`),
   extracted from `dist/translations/*.min.json` by `tools/extract_osm_schema.py`. Bokmål merges
-  the `no` and `nb` files. Translations are crowdsourced and marked admitted.
+  the `no` and `nb` files; Chinese `zh-CN` is written as `zh-Hans`, `zh-TW` as `zh-Hant` and `zh-HK` (added 2026-12-24) as `zh-Hant-HK`. Maltese has no translations. Translations are crowdsourced and marked admitted.
 """, encoding="utf8")
     print(f"{len(rows)} rows at {commit}", file=sys.stderr)
 

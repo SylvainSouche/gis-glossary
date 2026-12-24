@@ -26,15 +26,18 @@ import json
 import lzma
 import os
 import random
-import re
+import sys
 import time
-import unicodedata
 import urllib.request
 from concurrent.futures import ThreadPoolExecutor
+from pathlib import Path
 
 import numpy as np
 from model2vec import StaticModel
 from sentence_transformers import SentenceTransformer
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "tools"))
+from keywords import IS_CJK, index_words, matches, stem, words  # noqa: E402
 
 START = time.time()
 UA = {"User-Agent": "gis-glossary/0.1 (search acceptance test)"}
@@ -62,11 +65,6 @@ def get(url, body=None, headers=None, tries=2, timeout=30):
         except Exception:
             time.sleep(2 * (attempt + 1))
     return None
-
-
-def words(text):
-    text = "".join(c for c in unicodedata.normalize("NFD", text) if unicodedata.category(c) != "Mn")
-    return re.findall(r"\w+", text.lower())
 
 
 def unit(m):
@@ -198,7 +196,8 @@ def spans(text, language, longest=6, tokens=None, tables=None):
     tokens, out, i = tokens if tokens is not None else words(text), [], 0
     table = (tables or lookup).get(language, {})
     while i < len(tokens):
-        for size in range(min(longest, len(tokens) - i), 0, -1):
+        reach = 2 * longest if IS_CJK.match(tokens[i]) else longest
+        for size in range(min(reach, len(tokens) - i), 0, -1):
             chunk = tokens[i:i + size]
             hit = table.get(" ".join(chunk))
             if not hit and language == "en":
@@ -228,18 +227,13 @@ STOP = set("the and for from with into onto that this these those are was were h
            "to by at or as an a its data dataset map maps".split())
 
 
-def stem(word):
-    """A forgiving prefix for inflected and compound languages."""
-    return word if len(word) <= 4 else word[:max(4, len(word) - 2)]
-
-
 class KeywordIndex:
     def __init__(self, items):
         self.fields = []
         for weight, field in ((TITLE_WEIGHT, 1), (BODY_WEIGHT, 2)):
             postings = collections.defaultdict(set)
             for i, record in enumerate(items):
-                for w in words(record[field]):
+                for w in index_words(words(record[field])):
                     postings[w].add(i)
             self.fields.append((weight, postings, sorted(postings)))
         self.size, self.cache = len(items), {}
@@ -251,13 +245,13 @@ class KeywordIndex:
             s = stem(word)
             hits = set()
             for w in vocabulary:
-                if w.startswith(s) or (len(s) >= 6 and s in w):
+                if matches(s, w):
                     hits |= postings[w]
             self.cache[key] = hits
         return self.cache[key]
 
     def phrase(self, field, form):
-        sets = [self.docs(field, w) for w in form.split() if w not in STOP]
+        sets = [self.docs(field, w) for w in index_words(form.split(), query=True) if w not in STOP]
         return set.intersection(*sets) if sets else set()
 
     def boosts(self, query, language):

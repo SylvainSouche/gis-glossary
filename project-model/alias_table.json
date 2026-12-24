@@ -17,9 +17,33 @@
     "status": "proposed",
     "type": "ai"
   },
+  "ai-corpus-single-database": {
+    "active": true,
+    "id": "0f87-6b23-cfc5-232f",
+    "status": "proposed",
+    "type": "ai"
+  },
+  "ai-document-level": {
+    "active": true,
+    "id": "0f87-6b23-cfc5-5f57",
+    "status": "proposed",
+    "type": "ai"
+  },
   "ai-glossary-schema-v1": {
     "active": true,
     "id": "0f87-6af1-f704-dd0e",
+    "status": "proposed",
+    "type": "ai"
+  },
+  "ai-no-training-on-vetted-pairs": {
+    "active": true,
+    "id": "0f87-6b23-cfc5-0323",
+    "status": "proposed",
+    "type": "ai"
+  },
+  "ai-quotation-publication": {
+    "active": true,
+    "id": "0f87-6b23-cfc5-d777",
     "status": "proposed",
     "type": "ai"
   },
@@ -29,9 +53,33 @@
     "status": "proposed",
     "type": "ai"
   },
+  "ai-vetting-verdicts": {
+    "active": true,
+    "id": "0f87-6b23-cfc5-73ac",
+    "status": "proposed",
+    "type": "ai"
+  },
   "cand-9b-for-reading-into-english": {
     "active": true,
     "id": "0f87-6af2-5766-b3d3",
+    "status": "open",
+    "type": "cand"
+  },
+  "cand-attestations": {
+    "active": true,
+    "id": "0f87-6b23-cfc5-e4fc",
+    "status": "open",
+    "type": "cand"
+  },
+  "cand-corpus-embeddings": {
+    "active": true,
+    "id": "0f87-6b23-cfc5-9c17",
+    "status": "open",
+    "type": "cand"
+  },
+  "cand-corpus-language-id": {
+    "active": true,
+    "id": "0f87-6b23-cfc5-6bf2",
     "status": "open",
     "type": "cand"
   },
@@ -53,15 +101,63 @@
     "status": "accepted",
     "type": "cand"
   },
+  "cand-online-vetting": {
+    "active": true,
+    "id": "0f87-6b23-cfc5-df41",
+    "status": "open",
+    "type": "cand"
+  },
   "cand-real-world-gis-benchmark": {
     "active": true,
     "id": "0f87-6afa-c301-5ee0",
     "status": "open",
     "type": "cand"
   },
+  "cand-term-vetting": {
+    "active": true,
+    "id": "0f87-6b23-cfc5-d548",
+    "status": "open",
+    "type": "cand"
+  },
+  "cand-text-corpus": {
+    "active": true,
+    "id": "0f87-6b23-cfc5-4426",
+    "status": "open",
+    "type": "cand"
+  },
   "dec-acceptance-two-verdicts": {
     "active": true,
     "id": "0f87-6af3-25d6-fb14",
+    "status": "recorded",
+    "type": "dec"
+  },
+  "dec-add-asprs-arabic": {
+    "active": true,
+    "id": "0f87-6b2c-ed45-8307",
+    "status": "recorded",
+    "type": "dec"
+  },
+  "dec-add-hong-kong-chinese": {
+    "active": true,
+    "id": "0f87-6b2c-f3b3-6798",
+    "status": "recorded",
+    "type": "dec"
+  },
+  "dec-add-korean-glossaries": {
+    "active": true,
+    "id": "0f87-6b23-95d2-5f84",
+    "status": "recorded",
+    "type": "dec"
+  },
+  "dec-add-open-correspondences": {
+    "active": true,
+    "id": "0f87-6b22-e612-0fa7",
+    "status": "recorded",
+    "type": "dec"
+  },
+  "dec-align-langid-32-languages": {
+    "active": true,
+    "id": "0f87-6b22-a6fc-3277",
     "status": "recorded",
     "type": "dec"
   },
@@ -89,6 +185,12 @@
     "status": "recorded",
     "type": "dec"
   },
+  "dec-iate-sister-fields": {
+    "active": true,
+    "id": "0f87-6b16-65a2-0d13",
+    "status": "recorded",
+    "type": "dec"
+  },
   "dec-inspire-regulation-holdout": {
     "active": true,
     "id": "0f87-6af7-1e4e-0fa2",
@@ -98,6 +200,18 @@
   "dec-language-tiers": {
     "active": true,
     "id": "0f87-6af1-7e2b-9fe9",
+    "status": "recorded",
+    "type": "dec"
+  },
+  "dec-lexicon-finnish": {
+    "active": true,
+    "id": "0f87-6b16-b929-832a",
+    "status": "recorded",
+    "type": "dec"
+  },
+  "dec-lisa-cleared": {
+    "active": true,
+    "id": "0f87-6b22-4310-4a67",
     "status": "recorded",
     "type": "dec"
   },
@@ -158,6 +272,12 @@
   "dec-snorre-licence-cleared": {
     "active": true,
     "id": "0f87-6af5-d3c8-7864",
+    "status": "recorded",
+    "type": "dec"
+  },
+  "dec-split-chinese-variants": {
+    "active": true,
+    "id": "0f87-6b2c-f276-034f",
     "status": "recorded",
     "type": "dec"
   },
@@ -227,6 +347,12 @@
     "status": "recorded",
     "type": "obs"
   },
+  "obs-arabic-50-term-check": {
+    "active": true,
+    "id": "0f87-6b23-cfc5-ff56",
+    "status": "recorded",
+    "type": "obs"
+  },
   "obs-arnastofnun-dictionaries": {
     "active": true,
     "id": "0f87-6af5-d9e2-2e47",
@@ -236,6 +362,12 @@
   "obs-arnastofnun-extracted": {
     "active": true,
     "id": "0f87-6af5-db26-04a2",
+    "status": "recorded",
+    "type": "obs"
+  },
+  "obs-asprs-arabic-vetting": {
+    "active": true,
+    "id": "0f87-6b2c-ed45-a6e7",
     "status": "recorded",
     "type": "obs"
   },

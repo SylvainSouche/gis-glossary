@@ -1,0 +1,2173 @@
+id,korean,english,english_type
+221900008,가구 확정 측량,confirmation surveying for block,term
+221900009,가로망 체계,street network system,term
+221900012,가로 중심점,street center mark,term
+221900014,가법 혼색,additive mixture of colors theory,term
+221900015,가산 수치,add numerical,term
+221900016,가상 기준점,virtual reference station,term
+221900016,가상 기준점,VRS,abbreviation
+221900017,가상 기지국,virtual reference station,term
+221900017,가상 기지국,VRS,abbreviation
+221900019,가상 지도,virtual map,term
+221900020,가상 현실,virtual reality,term
+221900022,가상 현실 모델링 언어,virtual reality modeling language,term
+221900022,가상 현실 모델링 언어,VRML,abbreviation
+221900023,가시광선,visible ray,term
+221900024,가시 구역,viewshed,term
+221900025,가시권,angular field of view,term
+221900027,가우스 곡선,gauss curve,term
+221900029,각거리,angular distance,term
+221900031,각 규약,angle's rule,term
+221900034,각지,corner lot,term
+221900035,간,gan,term
+221900036,간격,interval,term
+221900040,간곡선,half interval contour line,term
+221900041,간석지,tideland,term
+221900043,간섭 기법,interferometry,term
+221900045,간조,low water,term
+221900045,간조,low tide,term
+221900046,간조면,low water lever,term
+221900047,간출암,rocky dry,term
+221900048,간출지,low tide elevation,term
+221900049,갈릴레오,Galileo,term
+221900051,감광 유제,emulsion,term
+221900052,감독 분류,supervised class- ification,term
+221900053,감마선,gamma ray,term
+221900054,감법 혼색,subtractive mixture of colors,term
+221900055,감쇠,attenuation,term
+221900056,강도 보간,intensity interpolation,term
+221900057,강조,highlight,term
+221900058,개념,concept,term
+221900059,개념 모델링,conceptual modeling,term
+221900060,개념 모형,conceptual model,term
+221900061,개념 설계,conceptional design,term
+221900066,개방형 공간 정보 컨소시엄,open geospatial consortium,term
+221900066,개방형 공간 정보 컨소시엄,OGC,abbreviation
+221900068,개방형 데이터베이스 연결,open database connectivity,term
+221900068,개방형 데이터베이스 연결,ODBC,abbreviation
+221900069,개방형 지리 자료 상호 운용성 사양,open geodata interoperability specification,term
+221900069,개방형 지리 자료 상호 운용성 사양,OGIS,abbreviation
+221900071,개방형 지아이에스 컴포넌트,open GIS component,term
+221900072,개방형 지아이에스 협회,open GIS consortium,term
+221900073,개인 오차,personal error,term
+221900075,개체 관계,entity relationship,term
+221900077,개체 유형,entity type,term
+221900079,객체,object,term
+221900078,객체,object,term
+221900081,객체 관리 구조,object management architecture,term
+221900081,객체 관리 구조,OMA,abbreviation
+221900082,객체 점,object point,term
+221900083,객체 지향,object-oriented,term
+221900085,객체 지향 영상 분할,object- oriented image segmentation,term
+221900087,객체 지향 프로그래밍,object- oriented programming,term
+221900087,객체 지향 프로그래밍,OOP,abbreviation
+221900088,객체 지향형 데이터베이스 관리 시스템,object-oriented database management system,term
+221900088,객체 지향형 데이터베이스 관리 시스템,OODBMS,abbreviation
+221900089,거리 측량,distance surveying,term
+221900091,거리표,distance mark,term
+221900090,거리표,distance mark,term
+221900092,거칠기,roughness,term
+221900093,검기선,check baseline,term
+221900094,검색,retrieval,term
+221900094,검색,search,term
+221900094,검색,browse,term
+221900097,검정 곡선,calibration curve,term
+221900098,검정 초점 거리,calibrated focal length,term
+221900099,검조,tidal observation,term
+221900101,검조기,tide gauge,term
+221900101,검조기,marigraph,term
+221900100,검조소,tidal station,term
+221900102,검증,verification,term
+221900103,겉보기 거리,apparent distance,term
+221900106,격자,grid,term
+221900106,격자,mesh,term
+221900106,격자,lattice,term
+221900105,격자,grid,term
+221900105,격자,mesh,term
+221900105,격자,lattice,term
+221900107,격자망,grid network,term
+221900108,격자법,grid method,term
+221900110,격자점,grid point,term
+221900109,격자점,grid point,term
+221900111,격자 좌표계,grid coordinate system,term
+221900112,격자 크기,grid size,term
+221900113,격자화,rasterization,term
+221900114,결합 트래버스,connected traverse,term
+221900115,경거,departure,term
+221900116,경계,boundary,term
+221900117,경계면,boundary face,term
+221900118,경계 복원 측량,boundary relocation surveying,term
+221900119,경계선,boundary line,term
+221900120,경계점,boundary point,term
+221900121,경계 정합,edge matching,term
+221900122,경계 추출,edge detection,term
+221900123,경계 측량,boundary surveying,term
+221900124,경계 표석,boundary stone marker,term
+221900125,경관 측량,landscape surveying,term
+221900126,경도,longitude,term
+221900129,경로,route,term
+221900129,경로,path,term
+221900128,경로,route,term
+221900128,경로,path,term
+221900127,경로,route,term
+221900127,경로,path,term
+221900130,경로 분석,routing analysis,term
+221900132,경사,tilt,term
+221900132,경사,slope,term
+221900133,경사 거리,inclined distance,term
+221900133,경사 거리,oblique distance,term
+221900133,경사 거리,slant range,term
+221900133,경사 거리,slope distance,term
+221900134,경사도,slope,term
+221900134,경사도,gradient,term
+221900135,경사면,slant plane,term
+221900136,경사 사진,oblique photographs,term
+221900138,경위도 좌표계,longitude and latitude coordinate system,term
+221900140,경위의 측량,theodolite surveying,term
+221900141,경향 분석,trend analysis,term
+221900142,계곡선,index contour line,term
+221900144,계층적 자료 구조,hierarchical data structure,term
+221900145,계층형 데이터베이스,hierarchical database,term
+221900146,계획도,plan map,term
+221900147,고도,altitude,term
+221900148,고도계,altimeter,term
+221900149,고도 보정,free-air reduction,term
+221900150,고분해능 복사계,advanced very-high-resolution radiometer,term
+221900151,고속 푸리에 변환,fast fourier transform,term
+221900152,고스,geostationary operational environmental satellite,term
+221900154,고유 벡터,eigen vector,term
+221900155,고주파 필터,high pass filter,term
+221900155,고주파 필터,HPF,abbreviation
+221900156,고차 수준 측량,differential leveling,term
+221900157,고차식,differential or two column system,term
+221900158,고해상도,high resolution,term
+221900159,고해상도 영상 레이더,synthetic aperture radar,term
+221900159,고해상도 영상 레이더,SAR,abbreviation
+221900160,곡률 오차,curvature error,term
+221900161,곡선 설치,curve setting,term
+221900162,골조 측량,skeleton surveying,term
+221900163,공간 단위,spatial unit,term
+221900165,공간 데이터 마이닝,spatial data mining,term
+221900164,공간 데이터베이스 엔진,spatial database engine,term
+221900164,공간 데이터베이스 엔진,SDE,abbreviation
+221900166,공간 분석,spatial analysis,term
+221900167,공간 색인,spatial indexing,term
+221900168,공간 속성,spatial attribute,term
+221900169,공간 스키마,spatial schema,term
+221900170,공간 식별자,spatial identification,term
+221900171,공간 연산,spatial operation,term
+221900172,공간 영상,spatial image,term
+221900174,공간 위치,spatial position,term
+221900175,공간 위치 정보,geolocation information,term
+221900176,공간 자기 상관성,spatial autocorrelation,term
+221900177,공간 자료,spatial data,term
+221900178,공간 자료 교환 표준,spatial data transfer standard,term
+221900178,공간 자료 교환 표준,SDTS,abbreviation
+221900180,공간 자료 모형,spatial data model,term
+221900181,공간 정보,spatial information,term
+221900182,공간 정보 공학,geo-informatics,term
+221900183,공간 정보 데이터베이스,spatial information database,term
+221900184,공간 정보 산업,spatial information industry,term
+221900185,공간 정보 산업 협회,"Korean association of spatial information, surveying & mapping",term
+221900185,공간 정보 산업 협회,KASM,abbreviation
+221900186,공간 정보 오픈 플랫폼,spatial information open platform,term
+221900188,공간 정보 인프라,geospatial infrastructure,term
+221900187,공간 정보 인프라,geospatial infrastructure,term
+221900190,공간 정보 체계,spatial information system,term
+221900191,공간 질의,spatial query,term
+221900192,공간 통계학,geostatistics,term
+221900193,공간 필터,spatial filter,term
+221900194,공간 해상도,spatial resolution,term
+221900195,공개 소스,open source,term
+221900196,공개 소프트웨어,open software,term
+221900197,공공 측량,public surveying,term
+221900199,공백값,null value,term
+221900200,공분산,covariance,term
+221900201,공사 측량,construction surveying,term
+221900202,공선 조건,collinearity condition,term
+221900203,공선 조건식,collinearity equation,term
+221900204,공액점,conjugate point,term
+221900205,공일차 보간법,bilinear interpolation,term
+221900206,과고감,vertical exaggeration,term
+221900207,과오,blunders,term
+221900208,관계 연산자,relational operators,term
+221900209,관계형 데이터베이스,relational database,term
+221900210,관계형 데이터베이스 관리 체계,relational database management system,term
+221900210,관계형 데이터베이스 관리 체계,RDBMS,abbreviation
+221900212,관망 분석,network analysis,term
+221900216,관성 관측 장치,inertial measurement unit,term
+221900216,관성 관측 장치,IMU,abbreviation
+221900217,관성 항법 장치,inertial navigation system,term
+221900217,관성 항법 장치,INS,abbreviation
+221900218,관심 지역,area of interest,term
+221900218,관심 지역,AOI,abbreviation
+221900219,관찰 각,look angle,term
+221900220,관측값 처리,observed value processing,term
+221900221,관측망,observation network,term
+221900222,관측 오차,observation error,term
+221900223,관측 장비,observation device,term
+221900224,관측 프로토콜,observation protocol,term
+221900225,광각,wide angle,term
+221900226,광각 렌즈,wide-angle lens,term
+221900227,광도,luminous intensity,term
+221900228,광속,luminous flux,term
+221900229,광속 조정법,bundle block adjustment,term
+221900230,광역 보정 위성 항법 체계,wide area DGPS,term
+221900230,광역 보정 위성 항법 체계,WADGPS,abbreviation
+221900231,광자,photon,term
+221900232,광축,optical axis,term
+221900233,광파 거리 측량기,electro-optical distance meter,term
+221900233,광파 거리 측량기,EDM,abbreviation
+221900234,광파기,electro-optical distance meter,term
+221900234,광파기,EDM,abbreviation
+221900235,광파기 측량,electro-optical distance meter surveying,term
+221900236,광파 조준의,self-reducing alidade,term
+221900238,교각,intersection angle,term
+221900238,교각,IA,abbreviation
+221900237,교각,intersection angle,term
+221900237,교각,IA,abbreviation
+221900239,교각법,intersection angle method,term
+221900241,교점,intersection point,term
+221900241,교점,IP,abbreviation
+221900240,교점,intersection point,term
+221900240,교점,IP,abbreviation
+221900242,교점 다각망,intersection point traverse network,term
+221900243,교차,discrepancy,term
+221900244,교차 매핑,cross-mapping,term
+221900245,교통 정보 체계,transportation information system,term
+221900245,교통 정보 체계,TIS,abbreviation
+221900246,교호 수준 측량,reciprocal leveling,term
+221900247,교회망,intersection network,term
+221900248,교회법,method of intersection,term
+221900249,구거,ditch,term
+221900250,구과량,spherical excess,term
+221900251,구글 어스,Google earth,term
+221900252,구드 도법,Goode's projection,term
+221900253,구면각,spherical angle,term
+221900254,구면 삼각법,spherical trigonometry,term
+221900255,구면 삼각형,spherical triangle,term
+223907855,구면 수차,spherical aberration,term
+221900256,구면 수차,spherical aberration,term
+221900258,구면 좌표계,spherical coordinate system,term
+221900259,구 소삼각 원점,old small triangulation datum point,term
+221900261,구심기,plumbing arm,term
+221900262,구적기,planimeter,term
+221900265,구차,error due to earth's curvature,term
+221900266,구획,block,term
+221900267,국가 공간 정보 인프라,national spatial data infrastructure,term
+221900268,국가 공간 정보 통합 체계,national spatial data integrated system,term
+221900269,국가 관심 지점 정보,national interesting point information,term
+221900270,국가 기본도,national base map,term
+221900271,국가 기준계,national reference system,term
+221900272,국가 기준점,national control points,term
+221900273,국가 인터넷 지도,national internet map,term
+221900274,국가 지리 정보 체계,national geographic information system,term
+221900276,국가 타원체,national ellipsoid,term
+221900277,국가 토지 정보,national land information,term
+221900278,국가 해양 기본도,basic map of the sea,term
+221900279,국립 해양 조사원,Korea hydrographic and oceanographic agency,term
+221900279,국립 해양 조사원,KHOA,abbreviation
+221900282,국제 도량형 총회,conference generale des poids et mesures,term
+221900282,국제 도량형 총회,CGPM,abbreviation
+221900284,국제 수로 기구,international hydrographic organization,term
+221900284,국제 수로 기구,IHO,abbreviation
+221900286,국제 측량사 연맹,international federation of surveyors,term
+221900286,국제 측량사 연맹,FIG,abbreviation
+221900287,국제 측지 지구 물리 연맹,international union of geodesy and geophysics,term
+221900287,국제 측지 지구 물리 연맹,IUGG,abbreviation
+221900288,국제 측지학 협회,international association of geodesy,term
+221900288,국제 측지학 협회,IAG,abbreviation
+221900291,국지 좌표계,local coordinate system,term
+221900292,국토 정보 시스템,land information system,term
+221900292,국토 정보 시스템,LIS,abbreviation
+221900293,국토 조사,national land survey,term
+221900294,국토 지리 정보원,national geographic information institute,term
+221900294,국토 지리 정보원,NGII,abbreviation
+221900295,군집화,aggregation,term
+221900295,군집화,clustering,term
+221900297,굴곡점,curve point,term
+221900298,굴절,refraction,term
+221900299,굴절 오차,refraction error,term
+221900300,궤도력,ephemeris,term
+221900301,궤도면,orbital plane,term
+221900302,궤도 요소,orbital element,term
+221900303,궤적,trajectory,term
+221900304,귀무가설,null hypothesis,term
+221900307,규칙 기반 체계,rule-based system,term
+221900308,그래픽 사용자 인터페이스,graphical user interface,term
+221900308,그래픽 사용자 인터페이스,GUI,abbreviation
+221900309,그레이드,grade,term
+221900310,그리니치 자오선,Greenwich meridian,term
+221900311,그리니치 천문대,Greenwich observatory,term
+221900312,그리니치 항성시,Greenwich sidereal time,term
+221900313,그리드,grid,term
+221900315,그리드 데이터,gridded data,term
+221900317,극궤도,polar orbit,term
+221900318,극궤도 위성,polar-orbiting satellite,term
+221900319,극좌표계,polar coordinate system,term
+221900320,근거리 사진 측량,close range photogrammetry,term
+221900321,근린 분석,neighborhood analysis,term
+221900322,근적외선,near-infrared ray,term
+221900322,근적외선,NIR,abbreviation
+221900323,근접성,proximity,term
+221900324,근접성 분석,proximity analysis,term
+221900325,글로나스,global navigation satellite system,term
+221900325,글로나스,GLONASS,abbreviation
+221900327,기계고,height of instrument,term
+221900328,기계 오차,instrumental error,term
+221900329,기계 학습,machine learning,term
+221900331,기복,relief,term
+221900332,기복도,relief map,term
+221900333,기복 변위,relief displacement,term
+221900335,기본 공간 정보,national frame work data,term
+221900336,기본 단위,international units,term
+221900336,기본 단위,SI,abbreviation
+221900337,기본 수준면,datum level,term
+221900338,기본 수준점,tidal bench mark,term
+221900338,기본 수준점,TBM,abbreviation
+221900339,기본 측량,foundation surveying,term
+221900340,기상 보정,atmospheric correction,term
+221900341,기상 위성,meteorological satellite,term
+221900342,기선,baseline,term
+221900344,기선 벡터,baseline vector,term
+221900346,기선 측량,baseline measurement,term
+221900347,기선 해석,baseline analysis,term
+221900348,기울기,gradient,term
+221900349,기준계,datum,term
+221900350,기준국,reference station,term
+221900350,기준국,RS,abbreviation
+221900352,기준면,reference surface,term
+221900352,기준면,datum,term
+221900354,기준 영상,reference image,term
+221900355,기준점 측량,control point surveying,term
+221900356,기준 좌표계,reference coordinate system,term
+221900357,기준 타원체,reference ellipsoid,term
+221900359,기준 해수면,sea level datum,term
+221900360,기지각,known angle,term
+221900362,기지점,known point,term
+221900363,기차,error due to refraction,term
+221900364,기하 객체,geometric object,term
+221900367,기하 보정,geometric correction,term
+221900368,기하 왜곡,geometric distortion,term
+221900370,기호,symbol,term
+221900371,기호 구성 요소,symbol component,term
+221900372,기호 정의,symbol definition,term
+221900375,기호화,symbolization,term
+221900376,길이,length,term
+221900378,난외주기,extra annotations,term
+221900380,내부 표정,interior orientation,term
+221900381,내부 표정 요소,interior orientation parameters,term
+221900381,내부 표정 요소,IOP,abbreviation
+221900384,네트워크,network,term
+221900382,네트워크,network,term
+221900388,네트워크 컴퓨팅,network computing,term
+221900391,노드,node,term
+221900392,노선 측량,route surveying,term
+221900393,노아,national oceanic and atmospheric administration,term
+221900394,노이즈,noise,term
+221900395,노출 시간,exposure time,term
+221900396,논리 구조,logical structure,term
+221900397,논리 연산,logical operation,term
+221900399,농도,concentration,term
+221900401,농지 측량,farm surveying,term
+221900402,누가 거리,cumulated distance,term
+221900403,누락 오차,omission error,term
+221900404,능동형 센서,active sensor,term
+221900406,능선,ridge,term
+221900407,다각망,traverse network,term
+221900410,다각 측량,traversing,term
+221900412,다목적 실용 위성,Korea multi-purpose satellite,term
+221900412,다목적 실용 위성,KOMPSAT,abbreviation
+221900413,다목적 지적,multipurpose cadastre,term
+221900414,다원추 도법,polyconic projection,term
+221900415,다중 경로 오차,multipath error,term
+221900418,다중 축척,multi-scale,term
+221900421,단계 구분도,choropleth map,term
+221900423,단면도,cross section,term
+221900425,단면 측량,section surveying,term
+221900427,단사진,single photograph,term
+221900432,단일 차분,single difference,term
+221900434,대공 표지,air photo signal,term
+221900435,대기,atmosphere,term
+221900436,대기 보정,atmospheric correction,term
+221900437,대기창,atmospheric window,term
+221900438,대륙붕,continental shelf,term
+221900439,대변 측량,opposite side surveying,term
+221900443,대삼각 측량,large triangulation surveying,term
+221900447,대역,bandwidth,term
+221900448,대역폭,bandwidth,term
+221900449,대지 측량,large area surveying,term
+221900450,대축척,large-scale,term
+221900451,대축척 지도,large-scale map,term
+221900453,대한민국 수준 원점,Korean vertical origin point,term
+221900464,데이터 마이닝,data mining,term
+221900467,데이터베이스,database,term
+221900466,데이터베이스,database,term
+221900465,데이터베이스,database,term
+221900468,데이터베이스 관리 체계,database management system,term
+221900469,데이터베이스 스키마,database schema,term
+221900471,데이터 압축,data compression,term
+221900472,데이터 웨어하우스,data warehouse,term
+221900475,델파이 기법,Delphi method,term
+221900477,도곽,map boundary,term
+221900478,도곽선 수치,neat line numerical value,term
+221900480,도근점,topographic control point,term
+221900481,도근점 측량,topographic control point surveying,term
+221900482,도근 측량,topographic control point surveying,term
+221900483,도로 측량,highway surveying,term
+221900483,도로 측량,road surveying,term
+221900485,도메인,domain,term
+221900486,도메인 개념,domain concept,term
+221900489,도면 신축,drawing stretching/shrinkage,term
+221900493,도시 계획,urban planning,term
+221900494,도시 계획도,urban planning map,term
+221900495,도시 정보 체계,urban information system,term
+221900495,도시 정보 체계,UIS,abbreviation
+221900497,도엽,map sheet,term
+221900498,도엽명,map sheet name,term
+221900499,도엽 번호,map sheet number,term
+221900501,도자 각,grid magnetic angle,term
+221900503,도편 각,grid convergence,term
+221900505,도플러 편이,Doppler shift,term
+221900506,도해 세부 측량,graphical detail surveying,term
+221900507,도해 지적,graphical cadastre,term
+221900508,도해 측량,graphical surveying,term
+221900509,도형 자료,feature data,term
+221900510,도형 조건,figure condition,term
+221900513,도화 원도,plotting original form,term
+221900520,동경 원점,origin point of Tokyo,term
+221900521,동경 측지계,Tokyo datum,term
+221900522,동부 원점,east origin of TM projection,term
+221900523,동해 원점,east sea origin of Korea plane coordinate system,term
+221900525,드론,drone,term
+221900530,등고선,contour,term
+221900531,등고선 간격,contour interval,term
+221900532,등록 전환,registration conversion,term
+221900533,등록 전환 측량,registration conversion surveying,term
+221900535,등심선,depth contour,term
+221900537,등치선도,isopleth map,term
+221900537,등치선도,isarithmic map,term
+221900540,디지타이저,digitizer,term
+221900541,디지타이징,digitizing,term
+221900542,디지털 도화,digital restitution,term
+221900543,디지털 도화기,digital photogrammetry plotter,term
+221900544,디지털 레벨,digital level,term
+221900545,디지털 사진 측량,digital photogrammetry,term
+221900547,디지털 수치,digital number,term
+221900548,디지털 영상,digital image,term
+221900549,디지털 영상 자료,digital image data,term
+221900550,디지털 영상 처리,digital image processing,term
+221900552,디지털 정사 영상,digital orthoimage,term
+221900553,디지털 지도,digital map,term
+221900554,디지털 지형도,digital topographic map,term
+221900555,디지털카메라,digital camera,term
+221900556,디지털 항공 사진,digital aerial photograph,term
+221900559,라디안,radian,term
+221900562,라우팅,routing,term
+221900561,라우팅,routing,term
+221900560,라우팅,routing,term
+221900563,라이넥스 형식,receiver independent exchange format,term
+221900563,라이넥스 형식,RINEX,abbreviation
+221900564,라이다,light detection and ranging,term
+221900564,라이다,LiDAR,abbreviation
+221900565,라플라시안 오브 가우시안,Laplacian-of -Gaussian,term
+221900565,라플라시안 오브 가우시안,LoG,abbreviation
+221900566,람베르트 도법,Lambert's projection,term
+221900568,래스터,raster,term
+221900569,래스터 객체,raster object,term
+221900570,래스터 모형,raster model,term
+221900571,래스터 벡터 변환,raster-to-vector conversion,term
+221900572,래스터 영상,raster image,term
+221900573,래스터 자료 구조,raster data structure,term
+221900574,래스터 자료 모형,raster data model,term
+221900575,래스터 형식,raster format,term
+221900576,랜드샛,LANDSAT,abbreviation
+221900577,런 렝스 인코딩,run length encoding,term
+221900578,레벨,level,term
+221900579,레이더,radio detection and ranging,term
+221900579,레이더,RADAR,abbreviation
+221900580,레이더 샛,radar satellite,term
+221900580,레이더 샛,RADARSAT,abbreviation
+221900581,레이어,layer,term
+221900582,레이저,Laser,term
+221900582,레이저,light amplification by stimulated emission of radiation,term
+221900583,레이저 스캐너,laser scanner,term
+221900584,레일리 산란,Rayleigh scattering,term
+221900588,레코드,record,term
+221900587,레코드,record,term
+221900586,레코드,record,term
+221900585,레코드,record,term
+221900589,렌더,render,term
+221900590,렌즈,lens,term
+221900592,렌즈 수차,lens aberration,term
+221900591,렌즈 왜곡,lens distortion,term
+221900593,로란 해도,Loran chart,term
+221900594,롤,roll,term
+221900595,리파지토리,repository,term
+221900596,리프,leaf,term
+221900596,리프,one parameter set of geometries,term
+221900597,마이,mie,term
+221900598,마이크로파,microwave,term
+221900599,만물 인터넷,internet of everything,term
+221900600,망도,network map,term
+221900601,매개 변수,parameter,term
+221900602,매개 변수형 데이터,parametric data,term
+221900603,매개 변수형 좌표계,parametric coordinate system,term
+221900604,매설,grounding,term
+221900605,매설표,grounding marker,term
+221900606,매설 표지,grounding marker,term
+221900607,매시업,mashup,term
+221900610,머리핀 곡선,hair pin curve,term
+221900611,멀티빔 소나,multibeam SONAR,term
+221900612,메르카토르 도법,Mercator's projection,term
+221900613,메타데이터,metadata,term
+221900614,메타 품질,meta quality,term
+221900615,면 기호,area symbol,term
+221900616,면 수준 측량,areal leveling,term
+221900617,면적,area,term
+221900618,면적 보정 계수,area correction factor,term
+221900619,면적 산정,computation of area,term
+221900620,면적 지정 분할,prescribed area partition,term
+221900621,면적 측량,computation of area,term
+221900622,명도,brightness,term
+221900623,명목 척도,nominal scale,term
+221900624,명암,light and darkness,term
+221900625,명암 대비,contrast,term
+221900626,명칭값,nominal value,term
+221900627,모니터링,monitoring,term
+221900629,모델,model,term
+221900628,모델,model,term
+221900630,모듈,module,term
+221900631,모디스,moderate resolution imaging spectroradiometer,term
+221900631,모디스,MODIS,abbreviation
+221900632,모바일 웹,mobile web,term
+221900634,모자이크,mosaic,term
+221900635,모자이크 영상,mosaic image,term
+221900636,모자이킹,mosaicking,term
+221900637,모집단,population,term
+221900639,모형,model,term
+221900638,모형,model,term
+221900640,모형화,modeling,term
+221900641,모호 정수,integer ambiguity,term
+221900642,몰바이데 도법,Mollweide projection,term
+221900643,무감독 분류,unsupervised classification,term
+221900644,무결성,integrity,term
+221900645,무료 개방 소스 소프트웨어,free and open source software,term
+221900646,무인 항공기,unmanned aerial vehicle,term
+221900646,무인 항공기,UAV,abbreviation
+221900647,물리적 센서 모형,physical sensor model,term
+221900648,미국 연방 지리 정보 위원회,federal geographic data committee,term
+221900648,미국 연방 지리 정보 위원회,FGDC,abbreviation
+221900649,미동 레벨,tilting level,term
+221900650,미지점,unknown point,term
+221900651,민감도,sensitivity,term
+221900652,밀,mil,term
+221900653,밉스,microprocessor without interlocked pipeline stages,term
+221900653,밉스,MIPS,abbreviation
+221900655,바코드 레벨,bar code level,term
+221900656,바코드 표척,bar code staff,term
+221900657,반사,reflection,term
+221900659,반사경,reflector,term
+221900658,반사경,reflector,term
+221900660,반사율,reflectance,term
+221900661,반송파,carrier wave,term
+221900662,반수,opposite number,term
+221900663,반위,reverse position,term
+221900664,반응 모형,response model,term
+221900665,반향 곡선,reverse curve,term
+221900666,발산,divergence,term
+221900667,밝기,brightness,term
+221900669,방사도,emittance,term
+221900670,방사법,radial-line method,term
+221900671,방사 보정,radiometric correction,term
+221900672,방사 왜곡,radial distortion,term
+221900673,방사 조도,irradiance,term
+221900674,방사 해상도,radiometric resolution,term
+221900676,방위,bearing,term
+221900677,방위각,azimuth,term
+221900678,방위 각법,azimuth method,term
+221900679,방위 도법,azimuthal projection,term
+221900680,방위표,bearing stone,term
+221900681,방위 표정,bearing orientation,term
+221900682,방위 해상도,azimuth resolution,term
+221900683,방출,emission,term
+221900684,방출도,emittance,term
+221900685,방향각,assumed azimuth,term
+221900686,방향각법,method of direction angle,term
+221900687,방향 필터,directional filter,term
+221900688,배각법,repetition method of angle observation,term
+221900689,배각차,double angle difference,term
+221900690,배점 밀도,density of point arrangement,term
+221900691,배타적 경제 수역,exclusive economic zone,term
+221900691,배타적 경제 수역,EEZ,abbreviation
+221900692,배향 곡선,hair pin curve,term
+221900693,배횡거,double meridian distance,term
+221900694,밴드,band,term
+221900695,밴드 치환,band replacement,term
+221900696,버퍼,buffer,term
+221900698,버퍼링,buffering,term
+221900697,버퍼링,buffering,term
+221900699,버퍼 분석,buffer analysis,term
+221900700,범례,legend,term
+221900701,범위,range,term
+221900702,범위 방향,range direction,term
+221900703,범위 해상도,range resolution,term
+221900704,범주형 자료,categorical data,term
+221900705,범지구 위치 결정 체계,global positioning system,term
+221900705,범지구 위치 결정 체계,GPS,abbreviation
+221900706,범지구 항법 위성 체계,global navigation satellite system,term
+221900706,범지구 항법 위성 체계,GNSS,abbreviation
+221900707,법선 측량,planning line surveying,term
+221900708,법정 계획도,map official,term
+221900709,베리오그램,variogram,term
+221900710,베셀 타원체,Bessel ellipsoid,term
+221900711,베이더우,Beidou,term
+221900711,베이더우,Compass,term
+221900715,벡터,vector,term
+221900714,벡터,vector,term
+221900713,벡터,vector,term
+221900712,벡터,vector,term
+221900716,벡터 데이터,vector data,term
+221900717,벡터 데이터 구조,vector data structures,term
+221900719,벡터화,vectorization,term
+221900720,변 규약,sides rule,term
+221900721,변장 반수,Inverse number of distance,term
+221900722,변조,modulation,term
+221900724,변화 탐지,change detection,term
+221900726,변환,transform,term
+221900726,변환,conversion,term
+221900725,변환,transform,term
+221900725,변환,conversion,term
+221900728,병렬 처리,parallel processing,term
+221900729,병합,merge,term
+221900731,보간법,interpolation,term
+221900732,보점,supplementary station,term
+221900733,보정,correction,term
+221900734,보조 기준점,minor control point,term
+221900735,보조 자료,ephemeral data,term
+221900736,보통 수위표,manual stage gauge,term
+221900737,복각,magnetic dip,term
+221900739,복사,radiance,term
+221900740,복사계,radiometer,term
+221900742,본초 자오선,prime meridian,term
+221900743,부각,depression angle,term
+221900744,부게 보정,Bouguer reduction,term
+221900745,부게 이상,Bouguer anomaly,term
+221900747,부동산 종합 공부 시스템,Korea real estate administration intelligence system,term
+221900747,부동산 종합 공부 시스템,KRAS,abbreviation
+221900749,부자,float,term
+221900750,부정 오차,random error,term
+221900751,부표,buoy,term
+221900752,부피,volume,term
+221900753,부호도,code map,term
+221900755,부호화,encoding,term
+221900754,부호화,encoding,term
+221900756,북향 거리,northing,term
+221900757,분광,spectrum,term
+221900758,분광 감도,spectral responsivity,term
+221900759,분광계,spectrometer,term
+221900760,분광 반사율,spectral reflectance,term
+221900761,분광 복사계,spectroradiometer,term
+221900762,분광 해상도,spectral resolution,term
+221900763,분류,classification,term
+221900764,분류자,classifier,term
+221900765,분류 체계,classification system,term
+221900767,분산,variance,term
+221900767,분산,dispersion,term
+221900766,분산,variance,term
+221900766,분산,dispersion,term
+221900768,분산 공분산 행렬,variance covariance matrix,term
+221900769,분산 데이터 관리 시스템,distributed data management system,term
+221900771,분산 데이터베이스,distributed database,term
+221900770,분산 데이터베이스,distributed database,term
+221900773,분산 처리,decentralized processing,term
+221900773,분산 처리,distributed processing,term
+221900772,분산 처리,decentralized processing,term
+221900772,분산 처리,distributed processing,term
+221900774,분산 파일 시스템,distributed file system,term
+221900776,분포도,distribution map,term
+221900777,분할,division,term
+221900778,분할 측량,partition surveying,term
+221900779,분합,division and merger,term
+221900780,불규칙 삼각망,triangulated irregular network,term
+221900780,불규칙 삼각망,TIN,abbreviation
+221900781,불연속선,breakline,term
+221900783,브이월드,Vworld,term
+221900784,블록,block,term
+221900785,블록 조정,block adjustment,term
+221900786,블루투스,bluetooth,term
+221900787,비공간 자료,non-spatial data,term
+221900787,비공간 자료,aspatial data,term
+221900790,비선형,nonlinear,term
+221900794,비엠피,microsoft windows device independent bitmap,term
+221900794,비엠피,BMP,abbreviation
+221900795,비율 영상,ratio image,term
+221900799,비콘,beacon,term
+221900798,비콘,beacon,term
+221900797,비콘,beacon,term
+221900796,비콘,beacon,term
+221900800,비트,binary digit,term
+221900801,비트맵,bitmap,term
+221900802,비행 고도,flight altitude,term
+221900803,비행시간,flight time,term
+221900804,비행 코스,course of flight,term
+221900805,빅 데이터,big data,term
+221900806,빈,bin,term
+221900807,빌딩 정보 모델,building information modeling,term
+221900807,빌딩 정보 모델,BIM,abbreviation
+221900808,빔 폭,beam width,term
+221900809,빛 강도,rays intensity,term
+221900810,사각망,quadrangular network,term
+221900811,사물 인터넷,internet of things,term
+221900811,사물 인터넷,IoT,abbreviation
+221900812,사변망,quadrilateral network,term
+221900814,사용자 부문,user segment,term
+221900815,사용자 정확도,accuracy of user,term
+221900816,사이드 스캔 소나,sidescan SONAR,term
+221900817,사진,photograph,term
+221900818,사진 매수,number of photographs,term
+221900819,사진 좌표계,photo coordinate system,term
+221900820,사진 주점,principal point,term
+221900821,사진 중심,fiducial centre,term
+221900822,사진 지도,photographic map,term
+221900823,사진 지표,fiducial mark,term
+221900824,사진 촬영,shooting,term
+221900825,사진 축척,picture scale,term
+221900826,사진 측량,photogrammetry,term
+221900827,사진 판독,photographic interpretation,term
+221900828,산란,scattering,term
+221900829,산란계,scatterometer,term
+221900830,삼각망,triangulation network,term
+221900831,삼각쇄,linear triangulation network,term
+221900833,삼변 측량,trilateration,term
+221900834,삼원색,three primary colors,term
+221900836,삼점법,tripartite method,term
+221900835,삼점법,tripartite method,term
+221900837,삽입망,insertion network,term
+221900838,상관 계수,correlation,term
+221900838,상관 계수,coefficient,term
+221900839,상관성,correlation,term
+221900840,상대 오차,relative error,term
+221900841,상대 위치 결정,relative positioning,term
+221900843,상대 좌표,relative coordinate,term
+221900846,상호 표정,relative orientation,term
+221900847,상황 인식,context awareness,term
+221900848,상황 인식 서비스,context aware service,term
+221900848,상황 인식 서비스,CAS,abbreviation
+221900850,색도,chroma,term
+221900849,색도,chroma,term
+221900851,색상,color,term
+221900851,색상,hue,term
+221900852,색 수차,chromatic aberration,term
+221900855,색인,index,term
+221900854,색인,index,term
+221900853,색인,index,term
+221900856,색인도,index diagram,term
+221900857,색조,tone,term
+221900858,생산자 정확도,accuracy of provider,term
+221900859,서부 원점,west origin of Korea plane coordinate system,term
+221900861,선,line,term
+221900862,선 기호,line symbol,term
+221900863,선 단순화,line simplification,term
+221900864,선명화,sharpening,term
+221900865,선분,line segment,term
+221900867,선점,selection of station,term
+221900868,선 추적화,vectorizing,term
+221900870,선 커버리지,line coverage,term
+221900869,선 커버리지,line coverage,term
+221900871,선 평활화,line smoothing,term
+221900872,선험적 분류,a priori classification,term
+221900873,선형 보간법,linear interpolation,term
+221900874,선형상,line features,term
+221900875,선형 요소,linear element,term
+221900876,선형 참조,linear referencing,term
+221900877,선형화,linearization,term
+221900878,섬,island,term
+221900879,성과 검사,surveying result inspection,term
+221900880,성능 검사,ability performance test,term
+221900881,세계 측지계,world geodetic system,term
+221900881,세계 측지계,WGS,abbreviation
+221900882,세밀도,level of detail,term
+221900882,세밀도,LOD,abbreviation
+221900883,세부 도화,compilation,term
+221900884,세부 측량,detail surveying,term
+221900885,세선화,thinning,term
+221900886,세오돌라이트,theodolite,term
+221900887,세차 운동,precession motion,term
+221900888,센서,sensor,term
+221900889,센서 네트워크,sensor network,term
+221900890,센서 노드,sensor node,term
+221900891,센서 웹,sensor web,term
+221900893,셀,cell,term
+221900892,셀,cell,term
+221900894,셔터,shutter,term
+221900895,셰어웨어,shareware,term
+221900967,셰이프 파일,shape file,term
+221900896,소구점,finding point,term
+221900897,소벨 연산자,Sobel operator,term
+221900898,소삼각점,small triangulation point,term
+221900899,소지 측량,small area surveying,term
+221900900,소축척 도화,small scale mapping,term
+221900901,소축척 지도,small scale map,term
+221900902,소프트 카피,soft copy,term
+221900903,소해 측량,wire drag surveying,term
+221900904,속성,attribute,term
+221900905,속성값,attribute value,term
+221900906,속성 데이터베이스,attribute database,term
+221900907,속성 유형,property type,term
+221900908,속성 자료,attribute data,term
+221900910,송신기,transmitter,term
+221900911,쇄선,chain line,term
+221900912,쇼란,short range navigation,term
+221900912,쇼란,SHORAN,abbreviation
+221900914,수계도,river system map,term
+221900915,수동 소나,passive SONAR,term
+221900916,수동형 마이크로파,passive microwave,term
+221900917,수동형 센서,passive sensor,term
+221900918,수동형 원격 탐측,passive remote sensing,term
+221900919,수렴,converge,term
+221900920,수로 기준점,hydrographic control point,term
+221900921,수로 도서지,nautical chart and publications,term
+221900922,수로도지,nautical chart,term
+221900923,수로서지,nautical publications,term
+221900924,수로 조사,channel investigation,term
+221900925,수로 측량,hydrographic surveying,term
+221900926,수선장,perpendicular width,term
+221900928,수심 기준면,datum level,term
+221900929,수심 측량,bathymetric surveying,term
+221900929,수심 측량,sounding,term
+221900930,수애선,waterside line,term
+221900931,수용 방식,expropriation system,term
+221900932,수위표,water gauge,term
+221900933,수준 기표 측량,benchmark leveling,term
+221900934,수준 노선,leveling line,term
+221900935,수준망,leveling network,term
+221900936,수준망도,leveling network map,term
+221900938,수준면,level surface,term
+221900937,수준선,level line,term
+221900939,수준 원점,original bench mark,term
+221900939,수준 원점,vertical datum point,term
+221900940,수준점,benchmark,term
+221900941,수준 측량,leveling,term
+221900942,수준환,leveling circuit,term
+221900943,수중 음파 탐지기,sound navigation and ranging,term
+221900943,수중 음파 탐지기,SONAR,abbreviation
+221900944,수직 각,vertical angle,term
+221900945,수직 기준면,vertical datum,term
+221900946,수직 위치,vertical position,term
+221900947,수직 위치 정밀도 저하율,vertical dilution of precision,term
+221900947,수직 위치 정밀도 저하율,VDOP,abbreviation
+221900948,수차,aberration,term
+221900954,수치 높이 모형,digital height model,term
+221900954,수치 높이 모형,DHM,abbreviation
+221900949,수치 세부 측량,digital detail surveying,term
+221900950,수치 자료,digital data,term
+221900953,수치 지적,numerical cadastre,term
+221900956,수치 지형 모형,digital terrain model,term
+221900956,수치 지형 모형,DTM,abbreviation
+221900955,수치 지형 모형,digital terrain model,term
+221900955,수치 지형 모형,DTM,abbreviation
+221900957,수치 표고 모형,digital elevation model,term
+221900957,수치 표고 모형,DEM,abbreviation
+221900958,수치 표면 모형,digital surface model,term
+221900958,수치 표면 모형,DSM,abbreviation
+221900960,수치화,digitizing,term
+221900959,수치화,digitizing,term
+221900961,수평관,horizontal pipe,term
+221900962,수평면,horizontal plane,term
+221900963,수평선,horizontal line,term
+221900964,수평 위치,planimetric position,term
+221900965,수평축 오차,horizontal axis error,term
+221900966,순간 시야각,instantaneous field of view,term
+221900968,스냅,snap,term
+221900969,스냅 거리,snap distance,term
+221900973,스마트 그리드,smart grid,term
+221900974,스마트 도시,smart city,term
+221900976,스캐너,scanner,term
+221900977,스캐닝,scanning,term
+221900978,스캔,scan,term
+221900979,스캔 각도,scan angle,term
+221900980,스캔 모드,scan mode,term
+221900982,스키마,schema,term
+221900981,스키마,schema,term
+221900983,스타디아 측량,stadia surveying,term
+221900984,스탑 앤 고,stop and go,term
+221900985,스테라디안,steradian,term
+221900986,스트립,strip,term
+221900987,스파게티 모형,spaghetti model,term
+221900988,스파게티 자료,spaghetti data,term
+221900989,스폿,SPOT,abbreviation
+221900990,스플라인 보간,spline interpolation,term
+221900991,슬리버,sliver,term
+221900992,시각 중심,perspective centre,term
+221900994,시간 해상도,temporal resolution,term
+221900995,시거 측량,stadia surveying,term
+221900996,시계열 분석,time series analysis,term
+221900998,시공간 지아이에스,spatial temporal GIS,term
+221900998,시공간 지아이에스,spatio-temporal GIS,term
+221900999,시공기면,formation level,term
+221901000,시뉴소이드 도법,sinusoidal projection,term
+221901001,시맨틱 검색,semantic search,term
+221901002,시맨틱 센서 웹,semantic sensor web,term
+221901002,시맨틱 센서 웹,SSW,abbreviation
+221901003,시맨틱 웹,semantic web,term
+221901004,시샛,Seasat,term
+221901005,시설물도,facility map,term
+221901006,시설물 현황 측량,reconnaissance surveying of facility,term
+221901007,시야각,field of view,term
+221901008,시오 삼각형,triangle of error,term
+221901009,시윕스,Sea WiFS,term
+221901009,시윕스,sea viewing wide field of view sensor,term
+221901010,시준공,collimating hole,term
+221901011,시준사,collimating yarn,term
+221901011,시준사,collimating thread,term
+221901012,시준 오차,error in sighting,term
+221901013,시준축,collimation axis,term
+221901014,시준축 오차,collimation axis error,term
+221901016,시차,parallax,term
+221901015,시차,parallax,term
+221901017,식별,identification,term
+221901017,식별,ID,abbreviation
+221901018,식별자,identifier,term
+221901018,식별자,ID,abbreviation
+221901021,식생,vegetation,term
+221901022,식생도,vegetation map,term
+221901023,식생지수,vegetation index,term
+221901024,신경망,neural network,term
+221901025,신구 대조도,new and old comparison map,term
+221901026,신규 등록,new registration,term
+221901027,신규 등록 측량,new registration surveying,term
+221901029,신호,signal,term
+221901030,신호 대 노이즈비,signal to noise ratio,term
+221901031,실내 지아이에스,indoor GIS,term
+221901032,실상,real image,term
+221901033,실시간 이동 측량,realtime kinematic surveying,term
+221901033,실시간 이동 측량,RTK,abbreviation
+221901034,실시간 지아이에스,real-time GIS,term
+221901037,실측도,surveyed map,term
+221901038,심도,depth,term
+221901039,심사 도법,gnomonic projection,term
+221901040,싱글빔 소나,single beam SONAR,term
+221901043,아날로그 영상,analogue image,term
+221901044,아날로그 항공 사진,analog aerial photograph,term
+221901045,아리랑 위성,Korea multi-purpose satellite,term
+221901045,아리랑 위성,KOMPSAT,abbreviation
+221901046,아사,american standards association,term
+221901046,아사,ASA,abbreviation
+221901048,아이알에스,Indian remote sensing,term
+221901048,아이알에스,IRS,abbreviation
+221901049,아이에이치에스,intensity hue saturation,term
+221901049,아이에이치에스,IHS,abbreviation
+221901050,아이이알에스,international earth rotation and reference systems service,term
+221901050,아이이알에스,IERS,abbreviation
+221901051,아이코노스,IKONOS,abbreviation
+221901052,아이티알에프,international terrestrial reference frame,term
+221901052,아이티알에프,ITRF,abbreviation
+221901054,아이피 주소,internet protocol address,term
+221901055,아크,arc,term
+221901056,아크 노드,arc node,term
+221901060,아크 노드 모형,arc node model,term
+221901062,아틀라스,advanced thermal and land applications sensor,term
+221901062,아틀라스,ATLAS,abbreviation
+221901066,알고리즘,algorithm,term
+221901067,알베도,albedo,term
+221901068,알에프아이디,radio-frequency identification,term
+221901068,알에프아이디,RFID,abbreviation
+221901069,알엘이 형식,run length encoding format,term
+221901070,알지비,red green blue,term
+221901070,알지비,RGB,abbreviation
+221901072,알트리,R tree,term
+221901073,암초,reef,term
+221901074,압축,compression,term
+221901075,앙각,angle of elevation,term
+221901076,애드혹 네트워크,ad-hoc network,term
+221901077,애드혹 모드,ad-hoc mode,term
+221901078,애스터,advanced spaceborne thermal emission and reflection radiometer,term
+221901078,애스터,ASTER,abbreviation
+221901080,액티브 소나,active SONAR,term
+221901081,앨리데이드,alidade,term
+221901083,앱,App,term
+221901082,앱,App,term
+221901084,약최고 고조면,approximate highest high water level,term
+221901084,약최고 고조면,App. HHW,abbreviation
+221901085,약최저 저조면,approximate lowest low water level,term
+221901085,약최저 저조면,App. LLW,abbreviation
+221901086,양 단면 평균법,method of average end areas,term
+221901087,양방향 반사도 분포 함수,bidirectional reflectance distribution function,term
+221901087,양방향 반사도 분포 함수,BRDF,abbreviation
+221901088,양수표,graduated staff gauge,term
+221901090,양화,positive picture,term
+221901091,양화 필름,positive film,term
+221901092,언더슈트,under shoot,term
+221901093,언어 식별자,language identifier,term
+221901094,에스알티엠,shuttle radar topography mission,term
+221901094,에스알티엠,SRTM,abbreviation
+221901095,에스에이엠,spectral angle mapper,term
+221901095,에스에이엠,SAM,abbreviation
+221901096,에스큐엘,structured query language,term
+221901096,에스큐엘,SQL,abbreviation
+221901097,에스큐엘 질의,SQL query,term
+221901098,에이로스,advanced land observation satellite,term
+221901098,에이로스,ALOS,abbreviation
+221901100,에이브이에이치알알,advanced very high resolution radiometer,term
+221901100,에이브이에이치알알,AVHRR,abbreviation
+221901099,에이비리스,airborne visible infrared imaging spectrometer,term
+221901099,에이비리스,AVIRIS,abbreviation
+221901104,에이치덥,horizontal dilution of precision,term
+221901104,에이치덥,HDOP,abbreviation
+221901105,에이치알브이,high resolution visible,term
+221901105,에이치알브이,HRV,abbreviation
+221901108,에이파,active phased array radar,term
+221901108,에이파,APAR,abbreviation
+221901109,에케르트 도법,Eckert's projection,term
+221901110,에포크,epoch,term
+221901111,엑스엠엘,extensible markup language,term
+221901111,엑스엠엘,XML,abbreviation
+221901112,엔디비아이,normalized difference built-up index,term
+221901112,엔디비아이,NDBI,abbreviation
+221901113,엔에이피피,national aerial photography program,term
+221901113,엔에이피피,NAPP,abbreviation
+221901114,엔터프라이즈 지아이에스,enterprise GIS,term
+221901116,엠아이에스알,multi-angle imaging spectro radiometer,term
+221901116,엠아이에스알,MISR,abbreviation
+221901117,엠에스에스,multispectral scanners,term
+221901117,엠에스에스,MSS,abbreviation
+221901118,엠오에스,marine observation satellite,term
+221901118,엠오에스,MOS,abbreviation
+221901120,여색 입체시,anaglyph,term
+221901121,역거리 가중치법,inverse distance weighting method,term
+221901121,역거리 가중치법,IDW,abbreviation
+221901122,역방위각,reverse azimuth,term
+221901123,역변환,inverse transformation,term
+221901124,역행렬,inverse matrix,term
+221901127,연결성,connectivity,term
+221901131,연산,operation,term
+221901130,연산,operation,term
+221901132,연산자,operator,term
+221901133,연속선,polyline,term
+221901134,연속성,continuity,term
+221901135,연속 수치 지도,seamless digital map,term
+221901136,연속 지적도,serial cadastral map,term
+221901137,연안,coast,term
+221901138,연안 육역,coastal landward area,term
+221901140,연안 측량,coastal surveying,term
+221901139,연안 측량,coastal surveying,term
+221901141,연안 해역,coastal waters area,term
+221901142,연안 해역 조사,coastal area survey,term
+221901143,연접,juncture,term
+221901144,연직각,vertical angle,term
+221901145,연직선 편차,deflection of the vertical,term
+221901147,연직축,vertical axis,term
+221901149,열 적외선,termal infrared,term
+221901149,열 적외선,TIR,abbreviation
+221901150,엽면적 지수,leaf area index,term
+221901151,영구 표지,permanent marker,term
+221901154,영상,image,term
+221901153,영상,image,term
+221901152,영상,image,term
+221901157,영상 객체,object image,term
+221901158,영상군,imagery,term
+221901171,영상 데이터베이스,image database,term
+221901159,영상면,image plane,term
+221901160,영상 모델링,image modeling,term
+221901161,영상 모자이크,image mosaic,term
+221901162,영상 보정,image compensation,term
+221901163,영상 분광계,image spectrometer,term
+221901164,영상 분류,image classification,term
+221901165,영상 분석,image analysis,term
+221901166,영상소,picture element,term
+221901166,영상소,pixel,term
+221901167,영상 식별 지상 기준점,image-identifiable ground control point,term
+221901168,영상 압축,image compression,term
+221901169,영상 왜곡,image distortion,term
+221901170,영상 융합,image fusion,term
+221901172,영상 재배열,image resampling,term
+221901173,영상 전처리,image preprocessing,term
+221901174,영상점,image point,term
+221901175,영상 접합,image splicing,term
+221901176,영상 정합,image matching,term
+221901177,영상 좌표,image coordinate,term
+221901178,영상 좌표계,image coordinate system,term
+221901180,영상 지도,image map,term
+221901181,영상 집성,image mosaic,term
+221901182,영상 처리,image processing,term
+221901183,영상 편위 수정,image rectification,term
+221901184,영상 표정,image orientation,term
+221901185,영상 품질,image quality,term
+221901186,영상 피라미드,image pyramid,term
+221901187,영상 해석,image interpretation,term
+221901190,영역,extent,term
+221901189,영역,extent,term
+221901188,영역,extent,term
+221901191,영역 기준 정합,area based matching,term
+221901192,영해,territorial sea,term
+221901193,영해 기선,baseline of the territorial sea,term
+221901194,영해 기점,territorial sea base points,term
+221901195,오구,drawing pen,term
+221901196,오류,bug,term
+221901197,오류 수정,debug,term
+221901198,오사오입 법,method of discarding five or rounding off five,term
+221901199,오오디비엠에스,object-oriented DBMS,term
+221901199,오오디비엠에스,OODBMS,abbreviation
+221901200,오차,error,term
+221901201,오차 곡선,error curve,term
+221901202,오차 법칙,law of error,term
+221901203,오차 전파,error propagation,term
+221901204,오차 행렬,error matrix,term
+221901205,오토콜리메이션,autocollimation,term
+221901206,오토콜리메이션 주점,principal point of autocollimation,term
+221901207,오투오,online to offline,term
+221901207,오투오,O2O,abbreviation
+221901208,오티에프,on-the-fly,term
+221901208,오티에프,OTF,abbreviation
+221901209,오픈 레이어스,OpenLayers,term
+221901210,오픈 스트리트 맵,open street map,term
+221901210,오픈 스트리트 맵,OSM,abbreviation
+221901211,오픈 지엘,open graphics library,term
+221901211,오픈 지엘,OpenGL,abbreviation
+221901213,온라인 트랜잭션 처리,online transaction processing,term
+221901213,온라인 트랜잭션 처리,OLTP,abbreviation
+221901212,온라인 트랜잭션 처리,online transaction processing,term
+221901212,온라인 트랜잭션 처리,OLTP,abbreviation
+221901214,온맵,Onmap,term
+221901215,온톨로지,ontology,term
+221901216,올랩,online analytical processing,term
+221901216,올랩,OLAP,abbreviation
+221901217,옵뷰,OrbView,term
+221901218,와스,wide area augmentation system,term
+221901218,와스,WAAS,abbreviation
+221901219,완전성,completeness,term
+221901220,완화 곡선,transition curve,term
+221901221,왕복 도선,reciprocating traversing,term
+221901222,왜곡,distortion,term
+221901223,왜도,skewness,term
+221901224,외부 좌표계,external coordinate reference system,term
+221901225,외부 표정,exterior orientation,term
+221901226,외부 표정 요소,exterior orientation parameter,term
+221901226,외부 표정 요소,EOP,abbreviation
+221901227,외삽,extrapolation,term
+221901228,외선 거리,external distance,term
+221901230,외심 오차,error due to eccentricity,term
+221901229,외심 오차,error due to eccentricity,term
+221901231,외할,external secant,term
+221901232,요,yaw,term
+221901233,요인 분석,factor analysis,term
+221901234,용지도,site map,term
+221901235,용지 측량,site surveying,term
+221901236,우도곽선,right neat line,term
+221901237,우모식 도법,hatchure,term
+221901238,우연 오차,accidental error,term
+221901239,우절 면적,splay area,term
+221901240,우절장,splay width,term
+221901241,우절 전제 면적,splay area,term
+221901242,우절 전제장,trim width,term
+221901243,우주 부문,space segment,term
+221901244,우주 측지 기준점,VLBI control point,term
+221901245,우회,bypass,term
+221901246,우회 교각,clock-wise direct angle,term
+221901247,원격 탐측,remote sensing,term
+221901247,원격 탐측,RS,abbreviation
+221901248,원곡선,circular curve,term
+221901250,원시 자료,source data,term
+221901249,원시 자료,source data,term
+221901251,원영상 자료,raw image data,term
+221901252,원적외선,far infrared,term
+221901253,원점,origin,term
+221901254,원추 도법,conical projection,term
+221901255,원통 도법,cylindrical projection,term
+221901256,월드 뷰,WorldView,term
+221901257,월드 와이드 웹,world wide web,term
+221901257,월드 와이드 웹,WWW,abbreviation
+221901258,웹,web,term
+221901260,웹 서버,web server,term
+221901259,웹 서버,web server,term
+221901261,웹 서비스,web service,term
+221901263,위도,breite,term
+221901263,위도,latitude,term
+221901262,위도,breite,term
+221901262,위도,latitude,term
+221901264,위상,topology,term
+221901265,위상차,phase difference,term
+221901266,위색,false color,term
+221901267,위색 영상,false color image,term
+221901268,위성 궤도,satellite orbit,term
+221901269,위성 궤도력,almanac,term
+221901270,위성 기반 오차 보정 체계,satellite based augmentation system,term
+221901270,위성 기반 오차 보정 체계,SBAS,abbreviation
+221901271,위성 기준점,continuously operating reference station,term
+221901271,위성 기준점,CORS,abbreviation
+221901272,위성 삼각 측량,satellite triangulation,term
+221901273,위스크브룸,whiskbroom,term
+221901274,위치 기반 서비스,location based service,term
+221901274,위치 기반 서비스,LBS,abbreviation
+221901275,위치 자료,location data,term
+221901276,위치 정밀도,positional precision,term
+221901277,위치 정밀도 저하율,position dilution of precision,term
+221901277,위치 정밀도 저하율,PDOP,abbreviation
+221901278,위치 정확도,positional accuracy,term
+221901278,위치 정확도,locational accuracy,term
+221901280,위치 참조,georeferencing,term
+221901279,위치 참조,georeferencing,term
+221901282,유비쿼터스,ubiquitous,term
+221901283,유비쿼터스 센서 네트워크,ubiquitous sensor network,term
+221901285,유선도,flow line maps,term
+221901284,유선도,flow line maps,term
+221901286,유시티,U-city,term
+221901286,유시티,ubiquitous city,term
+221901288,유심망,central point network,term
+221901289,유심 삼각망,central polygon,term
+221901290,유엠엘 템플릿,UML template,term
+221901291,유역,drainage basin,term
+221901292,유의 수준,significance level,term
+221901293,유인도,inhabited island,term
+221901294,유일 식별자,unique feature identifier,term
+221901294,유일 식별자,UFID,abbreviation
+221901295,유클리드 거리,euclidean distance,term
+221901297,유티엠 좌표,UTM coordinate,term
+221901297,유티엠 좌표,universal transverse Mercator coordinate,term
+221901298,유효 면적,effective area,term
+221901299,육분의,sextant,term
+221901300,윤곽도,outline degree,term
+223618858,음영,shadow,term
+221901301,음영,shadow,term
+221901302,음영 기복,hillshading,term
+221901303,음영 기복도,shaded relief map,term
+221901304,음영법,shading,term
+221901305,음향 측심기,echo sounder,term
+221901307,음화 필름,negative film,term
+221901308,의사 거리,pseudorange,term
+221901309,의사 거리 정확도,pseudorange accuracy,term
+221901310,의사 결정 규칙,decision rule,term
+221901312,의사 결정 지원 체계,decision support system,term
+221901312,의사 결정 지원 체계,DSS,abbreviation
+221901311,의사 결정 지원 체계,decision support system,term
+221901311,의사 결정 지원 체계,DSS,abbreviation
+221901314,의사 결정 트리,decision tree,term
+221901313,의사 결정 트리,decision tree,term
+221901315,의사 색상,pseudo color,term
+221901316,의사 이동 위치 결정,pseudo kinematic positioning,term
+221901317,의사 정지 측량,pseudo static surveying,term
+221901318,이격 거리,offset,term
+221901319,이기점,turning point,term
+221901319,이기점,TP,abbreviation
+221901320,이대회,two-pair,term
+221901321,이동량,shift,term
+221901322,이동식 지도 제작 체계,mobile mapping system,term
+221901322,이동식 지도 제작 체계,MMS,abbreviation
+221901323,이동 위치 결정,kinematic positioning,term
+221901324,이등 삼각점,second order triangulation station,term
+221901325,이면 구조,deep structure,term
+221901326,이브이아이,enhanced vegetation index,term
+221901326,이브이아이,EVI,abbreviation
+221901327,이산,discretization,term
+221901328,이심률,eccentricity,term
+221901329,이알에스,European remote sensing,term
+221901329,이알에스,ERS,abbreviation
+221901330,이알티에스,earth resources technology satellites,term
+221901330,이알티에스,ERTS,abbreviation
+221901331,이에스에이,European space agency,term
+221901331,이에스에이,ESA,abbreviation
+221901332,이정량,shift,term
+221901334,이차원 자료,two dimensional data,term
+221901333,이차원 자료,two dimensional data,term
+221901335,이티엠,enhanced thematic mapper,term
+221901335,이티엠,ETM,abbreviation
+221901336,이티엠 플러스,enhanced thematic mapper plus,term
+221901336,이티엠 플러스,ETM+,abbreviation
+221901337,인가,authorization,term
+221901338,인공위성,artificial satellite,term
+221901339,인공 지능,artificial intelligence,term
+221901339,인공 지능,AI,abbreviation
+221901340,인바 표척,invar staff,term
+221901341,인접 분석,contiguity analysis,term
+221901342,인접성,contiguity,term
+221901343,인접 접합점,adjacency junction,term
+221901344,인조점,referring point,term
+221901345,인터넷 지도,internet map,term
+221901346,인터넷 지아이에스,internet GIS,term
+221901348,인터넷 프로토콜,internet protocol,term
+221901348,인터넷 프로토콜,IP,abbreviation
+221901347,인터넷 프로토콜,internet protocol,term
+221901347,인터넷 프로토콜,IP,abbreviation
+221901349,일관성,consistency,term
+221901350,일등 삼각점,first order triangulation station,term
+221901351,일람도,sight map,term
+221901352,일반 공공 라이선스,general public license,term
+221901352,일반 공공 라이선스,GPL,abbreviation
+221901353,일반도,general map,term
+221901354,일반화,generalization,term
+221901355,일 필지,parcel,term
+221901356,일 필지 측량,parcel surveying,term
+221901358,임상도,forestry map,term
+221901359,임야 대장,forest land account book,term
+221901360,임야도,forest land map,term
+221901361,임야 약도,forestry sketch map,term
+221901362,입력,input,term
+221901363,입력 장치,input devices,term
+221901364,입사각,incident angle,term
+221901365,입사 에너지,incident energy,term
+221901366,입증,authentication,term
+221901367,입체각,solid angle,term
+221901368,입체경,stereoscope,term
+221901369,입체도,pictorial drawing,term
+221901370,입체 도화,stereo compilation,term
+221901371,입체 모델,stereomodel,term
+221901372,입체 사진,stereophotography,term
+221901373,입체시,stereopsis,term
+221901374,잉여 관측,redundant observation,term
+221901375,자기력,magnetic force,term
+221901376,자기 상관성,autocorrelation,term
+221901377,자기 탐사법,magnetic prospecting method,term
+221901378,자동 정합,automatic matching,term
+221901379,자동 지도 제작 체계,automated mapping system,term
+223647589,자료,data,term
+221901380,자료,data,term
+221901381,자료 검색,data retrieval,term
+223647588,자료 관리,data management,term
+221901382,자료 관리,data management,term
+221901383,자료 교환,data exchange,term
+221901384,자료 구조,data structure,term
+221901385,자료 처리 언어,data manipulation language,term
+221901385,자료 처리 언어,DML,abbreviation
+223624965,자료 통합,data aggregation,term
+221901386,자료 통합,data aggregation,term
+221901387,자료 품질 평가,data quality assessment,term
+221901388,자료 필드,data field,term
+221901389,자료 형식,data format,term
+221901390,자바,Java,term
+221901391,자북,magnetic north,term
+221901392,자북 방위각,magnetic azimuth,term
+221901393,자사,prick copy,term
+221901394,자사도,prick copy map,term
+221901395,자연 불연속 분류,natural break classification,term
+221901396,자오면,meridian plane,term
+223907878,자오선,meridian,term
+221901397,자오선,meridian,term
+221901398,자오선 수차,meridian convergence,term
+221901399,자외선,ultraviolet,term
+221901400,자유도,degree of freedom,term
+221901401,자유망 조정,free network adjustment,term
+221901402,자유 소프트웨어,free software,term
+221901403,자이로,gyro,term
+221901404,자이로스코프,gyroscope,term
+221901405,자체 검정,self calibration,term
+221901406,자침 편차,magnetic declination,term
+221901407,자편각,magnetic variation,term
+221901408,잔차,residual,term
+221901409,장력 보정,tension correction,term
+221901410,장면,scene,term
+221901411,장소 식별자,place identifier,term
+221901412,재배열,resampling,term
+221901413,재분류,reclassification,term
+221901414,재측량,resurveying,term
+221901415,저대역 필터,low pass filter,term
+221901416,저수경사,slope of low water surface,term
+221901417,저수위,low water level,term
+221901417,저수위,LWL,abbreviation
+221901418,저주파수,low frequency,term
+221901419,적경,right ascension,term
+221901420,적도 좌표계,equator coordinates system,term
+221901421,적외선,infrared rays,term
+221901421,적외선,IR,abbreviation
+221901422,적외선 필름,infrared film,term
+221901423,적위,declination,term
+221901424,적합성 품질 수준,conformance quality level,term
+221901425,전기 탐사법,electrical prospecting method,term
+221901426,전도,conduction,term
+221901427,전리층,ionosphere,term
+221901428,전방 교회법,method of foreward intersection,term
+221901429,전송,transfer,term
+221901430,전송 제어 규약,transmission control protocol/internet protocol,term
+221901430,전송 제어 규약,TCP/IP,abbreviation
+221901430,전송 제어 규약,transmission control protocol,term
+221901430,전송 제어 규약,TCP,abbreviation
+221901433,전시,fore sight,term
+221901433,전시,FS,abbreviation
+221901434,전시준판,front sight vane,term
+221901435,전자기 복사,electromagnetic radiation,term
+221901436,전자기 복사 에너지,electromagnetic radiation energy,term
+221901437,전자기 분광,electromagnetic spectrum,term
+221901438,전자기파,electromagnetic wave,term
+221901439,전자 면적계,electronic planimeter,term
+221901440,전자 유도 탐사법,electro- magnetic induction method,term
+221901441,전자 정부,e-government,term
+221901442,전자파 거리 측량기,electromagnetic distance meter,term
+221901442,전자파 거리 측량기,EDM,abbreviation
+221901443,전자 해도,electronic navigation chart,term
+221901443,전자 해도,ENC,abbreviation
+221901444,전정색,panchromatic,term
+221901445,전정색 필름,panchromatic film,term
+221901446,전제 면적,trim area,term
+221901447,전제장,trim width,term
+221901448,전진법,method of progression,term
+221901451,전처리,preprocessing,term
+221901450,전처리,preprocessing,term
+221901449,전처리,preprocessing,term
+221901452,전치 행렬,transposed matrix,term
+221901453,전파 거리 측량기,electro wave distance meter,term
+221901454,전파기 측량,radio range finder surveying,term
+221901455,전파 항법,radio navigation,term
+221901456,전하 결합 소자,charge- coupled device,term
+221901456,전하 결합 소자,CCD,abbreviation
+221901457,전환점,turning point,term
+221901457,전환점,TP,abbreviation
+221901458,절대 방사 보정,absolute radiation correction,term
+221901459,절대 오차,absolute error,term
+221901460,절대 위치,absolute position,term
+221901461,절대 위치 결정,absolute positioning,term
+221901462,절대 중력,absolute gravity,term
+221901463,절대 표정,absolute orientation,term
+221901465,점고법,spot heights system,term
+221901465,점고법,volumes from spot height,term
+221901464,점고법,spot heights system,term
+221901464,점고법,volumes from spot height,term
+221901466,점군,point cloud,term
+221901467,점 기호,point symbol,term
+221901468,점밀도,point density,term
+221901469,점유 현황 측량,reconnaissance surveying,term
+221901470,점 이사,point transfer,term
+221901471,점 지도,dot map,term
+221901472,점 확산 함수,point-spread function,term
+221901473,접근 제어,access control,term
+221901474,접선 길이,tangent length,term
+221901474,접선 길이,TL,abbreviation
+221901475,접선장,tangent length,term
+221901475,접선장,TL,abbreviation
+221901476,접합점,tie point,term
+221901477,접합 표정,successive orientation,term
+221901478,정각 도법,conformal projection,term
+221901479,정거 도법,equi-distance projection,term
+221901480,정규 곡선,normal curve,term
+221901481,정규 분포,normal distribution,term
+221901482,정규 수분 지수,normalized difference water index,term
+221901482,정규 수분 지수,NDWI,abbreviation
+221901483,정규 중력,normal gravity,term
+221901484,정규 크리깅,ordinary kriging,term
+221901485,정규 표고,normal height,term
+221901487,정규화,normalization,term
+221901486,정규화,normalization,term
+221901488,정규화 식생 지수,normalized difference vegetation index,term
+221901488,정규화 식생 지수,NDVI,abbreviation
+221901489,정규화 영상,normalized image,term
+221901490,정량 자료,quantitative data,term
+221901491,정량적,quantitative,term
+221901493,정량화,quantification,term
+221901492,정량화,quantification,term
+221901494,정렬,sorting,term
+221901495,정밀 궤도력,precise ephemeris,term
+221901496,정밀도,precision,term
+221901497,정밀도 저하율,dilution of precision,term
+221901497,정밀도 저하율,DOP,abbreviation
+221901498,정밀 수준 측량,precise leveling,term
+221901499,정밀 위치 결정 서비스,precise positioning service,term
+221901499,정밀 위치 결정 서비스,PPS,abbreviation
+221901503,정보,information,term
+221901502,정보,information,term
+221901501,정보,information,term
+221901505,정보 기술,information technology,term
+221901505,정보 기술,IT,abbreviation
+221901504,정보 기술,information technology,term
+221901504,정보 기술,IT,abbreviation
+221901506,정보 체계,information system,term
+221901507,정사 도법,orthographic projection,term
+221901508,정사 보정,orthometric correction,term
+221901509,정사 사진,orthophoto,term
+221901510,정사 사진 지도,orthophoto map,term
+221901511,정사 영상,orthoimage,term
+221901512,정사 영상 지도,orthoimage map,term
+221901513,정사 투영,orthogonal projection,term
+221901514,정선,shoreline,term
+221901515,정성적,qualitative,term
+221901516,정수,integer,term
+221901517,정오차,systematic errors,term
+221901518,정위,normal state,term
+221901519,정위치 편집,position correction editing,term
+221901521,정점,vertex,term
+221901522,정준,leveling-up,term
+221901523,정지 궤도,geostationary orbit,term
+221901524,정지 측량,static surveying,term
+221901526,정표고,orthometric height,term
+221901527,정합,matching,term
+221901528,정확도,accuracy,term
+221901529,제도,drawing,term
+221901530,제어국,control station,term
+221901531,제이피지,jpg,term
+221901533,조감도,bird's eye view,term
+221901534,조건 관측,conditional observation,term
+221901535,조건 연산자,conditional operator,term
+221901536,조도,illuminance,term
+221901537,조도 계수,roughness coefficient,term
+221901538,조리개,aperture,term
+221901539,조명,lighting,term
+221901540,조석 관측,tidal observation,term
+221901541,조석 보정,tidal correction,term
+221901542,조석표,tidal table,term
+221901543,조위 관측소,tide station,term
+221901544,조정,adjustment,term
+221901545,조준의,alidade,term
+221901546,조표,construction of signal target,term
+221901547,조합각 관측법,combination angle method,term
+221901548,종곡선,vertical curve,term
+221901549,종단 곡선,vertical curve,term
+221901550,종단면도,profile,term
+221901550,종단면도,longitudinal section,term
+221901551,종단 선형,vertical alignment,term
+221901551,종단 선형,longitudinal alignment,term
+221901552,종단 측량,profile leveling,term
+221901552,종단 측량,longitudinal leveling,term
+221901554,종선 교차,vertical coordinate discrepancy,term
+221901555,종선 오차,vertical coordinate error,term
+221901556,종선차,vertical coordinates difference,term
+221901557,종시차,y-parallax,term
+221901559,종점,end point,term
+221901558,종점,end point,term
+221901560,종중복,end lap,term
+221901561,종중복도,percent of end lap,term
+221901562,종횡선 직각 좌표,vertical and horizontal rectangular coordinates,term
+221901563,좌도곽선,left neat line,term
+221901564,좌표,coordinate,term
+221901565,좌표계,coordinate system,term
+221901566,좌표법,coordinate method,term
+221901567,좌표 변환,coordinate transformation,term
+221901568,좌회 교각,counter clock-wise direct angle,term
+221901569,주곡선,intermediate contour line,term
+221901570,주성분 분석,principal component analysis,term
+221901570,주성분 분석,PCA,abbreviation
+221901571,주소 정합,address matching,term
+221901572,주점,principal point,term
+221901573,주점 거리,camera constant,term
+221901573,주점 거리,principal distance,term
+221901574,주제도,thematic map,term
+221901575,주파수,frequency,term
+221901576,주파수 영역,frequency domain,term
+221901577,준거 타원체,reference ellipsoid,term
+221901578,준공 측량,completion surveying,term
+221901579,준지오이드,quasigeoid,term
+221901580,중력,gravity,term
+221901581,중력 가속도,gravitational acceleration,term
+221901582,중력 보정,gravity correction,term
+221901583,중력 상수,gravitational constant,term
+221901584,중력 이상,gravity anomaly,term
+221901585,중력장,gravity field,term
+221901586,중력장 모델,gravity field model,term
+221901587,중력 측량,gravity measurement,term
+221901589,중부 원점,central origin of Korea plane coordinate system,term
+221901590,중심 말뚝,center peg,term
+221901591,중심 맞추기,centering,term
+221901592,중심선 측량,center line surveying,term
+221901593,중심 투영,central projection,term
+221901594,중앙값,median,term
+221901595,중앙값 필터,median filter,term
+221901596,중앙 단면법,volumes by middle area formula,term
+221901597,중앙 종거,middle ordinate,term
+221901598,중앙 종거법,setting by middle ordinates,term
+221901599,중적외선,middle infrared,term
+221901600,중첩,overlay,term
+221901601,중첩 분석,overlay analysis,term
+221901602,중첩 연산,overlay operation,term
+221901603,증강 현실,augmented reality,term
+221901603,증강 현실,AR,abbreviation
+221901604,증대율,multiplication rate,term
+221901605,지거,offset,term
+221901606,지거 측량,offset surveying,term
+221901607,지구계선,district system line,term
+221901608,지구계점,district system point,term
+221901609,지구계 측량,district system surveying,term
+221901610,지구 곡률,earth curvature,term
+221901611,지구 곡률 오차,error due to earth curvature,term
+221901612,지구 관측 시스템,earth observation system,term
+221901612,지구 관측 시스템,EOS,abbreviation
+221901613,지구 관측 위성,earth observation satellite,term
+221901614,지구 중심 좌표계,geocentric coordinate system,term
+221901615,지구 타원체,earth ellipsoid,term
+221901616,지그비,ZigBee,term
+221901617,지도,map,term
+221901617,지도,geographical map,term
+221901618,지도 격자,map grid,term
+221901619,지도 단위,map unit,term
+221901620,지도 대수,map algebra,term
+221901621,지도 도식,map symbols,term
+221901622,지도 도식 규칙,mapping regulation,term
+221901623,지도 범례,map legend,term
+221901624,지도 범위,map extent,term
+221901625,지도 분류 코드,map classification code,term
+221901626,지도 색인 도표,map index diagram,term
+221901627,지도 요소,map element,term
+221901627,지도 요소,cartographic element,term
+221901628,지도 유형,map type,term
+221901629,지도 일반화,map generalization,term
+221901630,지도 접합,map join,term
+221901631,지도 정리,map cleanup,term
+221901632,지도 정보 레벨,map information level,term
+221901633,지도 정합,map join,term
+221901634,지도 제작,map production,term
+221901635,지도 제작 데이터베이스,cartographic database,term
+221901636,지도 축척,map scale,term
+221901637,지도 투영,map projection,term
+221901638,지도 투영 식별자,map projection identifier,term
+221901640,지도 편집,map edit,term
+221901639,지도 편집,map edit,term
+221901641,지도학,cartography,term
+221901642,지도 해상도,map resolution,term
+221901643,지도 형상,cartographic feature,term
+221901644,지리 객체,geographic objects,term
+221901645,지리 경도,geographic longitude,term
+221901646,지리 공간 웹,geospatial web,term
+221901647,지리 생성 언어,geography markup language,term
+221901647,지리 생성 언어,GML,abbreviation
+221901648,지리 위도,geographic latitude,term
+221901649,지리 위치 결정,geopositioning,term
+221901650,지리 위치 설정,geolocating,term
+221901651,지리적 점 위치,geographic point location,term
+221901653,지리 정보,geographic information,term
+221901652,지리 정보,geographic information,term
+221901654,지리 정보 과학,geographic information science,term
+221901654,지리 정보 과학,GIS,abbreviation
+221901655,지리 정보 서비스,geographic information service,term
+221901655,지리 정보 서비스,GIS,abbreviation
+221901656,지리 정보 체계,geographical information system,term
+221901656,지리 정보 체계,GIS,abbreviation
+221901657,지리 조사,geographic survey,term
+221901658,지리 좌표,geographical coordinate,term
+221901659,지명,place name,term
+221901660,지모,relief feature,term
+221901660,지모,land form,term
+221901661,지목 변경,conversion of land category,term
+221901662,지물,man-made feature,term
+221901662,지물,planimetric feature,term
+221901663,지반고,ground height,term
+221901664,지번,lot number,term
+221901664,지번,parcel number,term
+221901665,지번 부여 지역,parcel number area,term
+221901666,지상,ground,term
+221901667,지상 거리,ground range,term
+221901669,지상 기준점,ground control point,term
+221901669,지상 기준점,GCP,abbreviation
+221901668,지상 기준점,ground control point,term
+221901668,지상 기준점,GCP,abbreviation
+221901670,지상 사진,terrestrial photograph,term
+221901671,지상 원호,ground circular arc,term
+221901672,지상 표본 거리,ground sample distance,term
+221901673,지상 해상도,ground resolution,term
+221901674,지성선,topographical line,term
+221901675,지세선,topographical line,term
+221901676,지심 위도,geocentric latitude,term
+221901679,지역 좌표계,local coordinate system,term
+221901680,지오라이선스,geolicence,term
+221901681,지오서버,GeoServer,term
+221901683,지오웹,geoweb,term
+221901683,지오웹,geospatial web,term
+221901684,지오이드,geoid,term
+221901685,지오이드고,geoid height,term
+221901685,지오이드고,geoid undulation,term
+221901686,지오이드 모델,geoid model,term
+221901687,지오캐싱,geocaching,term
+221901689,지오코드,geocode,term
+221901688,지오 코드,geocode,term
+221901690,지오코딩,geocoding,term
+221901691,지오태깅,geotagging,term
+221901693,지오펜스,geofence,term
+221901694,지자기,terrestrial magnetism,term
+221901695,지적,cadastre,term
+221901696,지적 공개주의,principle of cadastral opening,term
+221901697,지적 공부,cadastral records,term
+221901698,지적 공부 관리 시스템,cadastral records management system,term
+221901699,지적 기사,engineer cadastral surveying,term
+221901700,지적 기준점,cadastral control point,term
+221901701,지적 대장,cadastral account book,term
+221901702,지적도,cadastral map,term
+221901703,지적 도근점,cadastral supplementary control point,term
+221901703,지적 도근점,supplementary control point for cadastre,term
+221901704,지적 도근 측량,cadastral supplementary control point surveying,term
+221901705,지적 산업 기사,industrial engineer cadastral surveying,term
+221901706,지적 삼각 보조점,cadastral triangulation complementary point,term
+221901707,지적 소관청,competent authorities of the cadastre,term
+221901708,지적 위성 기준점 측량,cadastral satellite control surveying,term
+221901709,지적 재조사,renovation of cadastre,term
+221901710,지적 재조사 측량,renovation of cadastral surveying,term
+221901711,지적 전산,cadastral computation by computer,term
+221901712,지적 측량,cadastral surveying,term
+221901713,지적 측량 성과 작성 시스템,cadastral surveying result drawing up system,term
+221901714,지적 측량 시스템,cadastral surveying system,term
+221901715,지적 현황 측량,reconnaissance surveying,term
+221901716,지적 형식주의,principle of cadastral formalism,term
+221901717,지적 확정 측량,confirmation surveying for cadastre,term
+221901718,지진파 탐사,seismic wave prospecting,term
+221901719,지질 조사,geological survey,term
+221901720,지표,fiducial mark,term
+221901721,지하 시설물 측량,underground facility surveying,term
+221901722,지하 투과 레이더,ground penetration radar,term
+221901722,지하 투과 레이더,GPR,abbreviation
+221901723,지형,topographic features,term
+221901724,지형 공간 정보 체계,geospatial information system,term
+221901725,지형 라이다,topographic LiDAR,term
+221901726,지형 분류,landform classification,term
+221901727,지형 분석,topographic analysis,term
+221901728,지형지물,geographical features,term
+221901731,지형지물 식별자,feature identifier,term
+221901732,지형지물 유형,feature type,term
+221901733,지형지물 인스턴스,feature instance,term
+221901734,지형지물 참조,feature reference,term
+221901735,지형 측량,topographic surveying,term
+221901736,지형학,topography,term
+221901737,직각 좌표계,cartesian coordinate system,term
+221901738,진북,true north,term
+221901740,진수,numerus,term
+221901744,질감,texture,term
+221901743,질감,texture,term
+221901742,질감,texture,term
+221901745,질의,query,term
+221901746,질의 언어,query language,term
+221901747,짐벌,gimbal,term
+221901748,차량 항법 체계,car navigation system,term
+221901748,차량 항법 체계,CNS,abbreviation
+221901750,착묵,pen and ink drawing,term
+221901751,착오,mistake,term
+221901752,참값,true value,term
+221901753,참조 모형,reference model,term
+221901754,참조 표준,reference standard,term
+221901757,채널,channel,term
+221901756,채널,channel,term
+221901755,채널,channel,term
+221901759,채도,saturation,term
+221901760,천문 경도,astronomical longitude,term
+221901761,천문 방위각,astronomical azimuth,term
+221901762,천문 위도,astronomical latitude,term
+221901763,천문조,astronomical tide,term
+221901764,천문 좌표,astronomical coordinates,term
+221901765,천문 측량,astronomical surveying,term
+221901766,천저,nadir,term
+221901767,천저각,nadir angle,term
+221901768,천정,zenith,term
+221901769,천정각,zenith angle,term
+221901770,첨도,kurtosis,term
+221901772,체인 코드,chain code,term
+221901773,초광각,super wide angle,term
+221901774,초장기선 간섭계,very long baseline interferometer,term
+221901774,초장기선 간섭계,VLBI,abbreviation
+221901775,초점,focal point,term
+221901776,초점 거리,focal length,term
+221901777,초점면,focal plane,term
+221901778,촬영 각,field of view,term
+221901779,촬영 경로,flight line,term
+221901780,촬영 계획,flight planning,term
+221901781,촬영 고도,flying height,term
+221901782,촬영 기선,photo base,term
+221901783,최고 수위,highest high water level,term
+221901783,최고 수위,HHWL,abbreviation
+221901786,최다 수위,most frequent water level,term
+221901786,최다 수위,MFWL,abbreviation
+221901788,최단 경로 탐색,shortest path search,term
+221901789,최대 밝기 값,maximum brightness,term
+221901791,최빈치,mode,term
+221901792,최소 제곱법,method of least squares,term
+221901793,최저 수위,lowest low water level,term
+221901793,최저 수위,LLWL,abbreviation
+221901797,추출,extraction,term
+221901798,축척,scale,term
+221901799,축척 계수,scale factor,term
+221901800,축척 변경,scale change,term
+221901801,축척 변경 측량,scale change surveying,term
+221901802,축척 보정,scale correction,term
+221901803,축척 정수,scale integer,term
+221901804,출력 장치,output devices,term
+221901806,출발 기지 방위각,starting known azimuth,term
+221901807,출발차,starting difference,term
+221901808,측구,gutter,term
+221901809,측량,surveying,term
+221901810,측량 결과도,surveying result map,term
+221901811,측량 기술자,surveying engineer,term
+221901812,측량 기하적,surveying geometry trace,term
+221901813,측량 성과도,surveying result map,term
+221901814,측량 원도,surveying original map,term
+221901815,측량 준비도,surveying readiness,term
+221901816,측량침,surveying pin,term
+221901817,측선장,course of traverse length,term
+221901818,측설,peg installation,term
+221901819,측심추,lead,term
+221901820,측점,station,term
+221901821,측점 조건,station condition,term
+221901822,측정,measurement,term
+221901823,측지 경도,geodetic longitude,term
+221901824,측지 기준계,geodetic reference system,term
+221901824,측지 기준계,GRS,abbreviation
+221901825,측지망,geodetic network,term
+221901826,측지선,geodesic curve,term
+221901827,측지 위도,geodetic latitude,term
+221901828,측지 좌표,geodetic coordinate,term
+221901829,측지 좌표계,geodetic coordinate system,term
+221901831,측지 측량,geodetic surveying,term
+221901830,측지 측량,geodetic surveying,term
+221901833,측지학,geodesy,term
+221901834,측침,measuring pin,term
+221901835,측판 측량,plane table surveying,term
+221901836,측표,signal target,term
+221901837,카메라 검정,camera calibration,term
+221901839,카메라 마운트,camera mount,term
+221901838,카메라 마운트,camera mount,term
+221901842,칼만 필터,Kalman filter,term
+221901843,캔트,cant,term
+221901845,캡슐화,encapsulation,term
+221901844,캡슐화,encapsulation,term
+221901847,커널,kernel,term
+221901846,커널,kernel,term
+221901848,커뮤니티 매핑,community mapping,term
+221901849,커뮤니티 맵,community map,term
+221901841,컨벌루션,convolution,term
+221901850,컬러,color,term
+221901851,컬러 사진,color photograph,term
+221901852,컬러 항공 사진,color aerial photograph,term
+221901853,컬러 해상도,color resolution,term
+221901854,컴퍼스 법칙,compass rule,term
+221901856,컴포넌트 지아이에스,component GIS,term
+221901861,코드,code,term
+221901860,코드,code,term
+221901859,코드,code,term
+221901862,코사인 보정,cosine correction,term
+221901863,코스모스,KOSMOS,abbreviation
+221901864,콤샛,Korea multi-purpose satellite,term
+221901864,콤샛,KOMPSAT,abbreviation
+221901865,쿼드 트리,quadtree,term
+221901866,퀵버드,QuickBird,term
+221901867,큐,queue,term
+221901868,큐지아이에스,Quantum GIS,term
+221901868,큐지아이에스,QGIS,abbreviation
+221901869,크기,size,term
+221901871,크리깅,kriging,term
+221901872,클라우드 서비스,cloud service,term
+221901874,클라우드 컴퓨팅,cloud computing,term
+221901873,클라우드 컴퓨팅,cloud computing,term
+221901876,클라이언트,client/server,term
+221901876,클라이언트,client,term
+221901875,클라이언트,client/server,term
+221901875,클라이언트,client,term
+221901877,클라이언트 서버,client/server,term
+221901878,클라이언트 서버 시스템,client/server system,term
+221901882,클러스터,cluster,term
+221901881,클러스터,cluster,term
+221901880,클러스터,cluster,term
+221901879,클러스터,cluster,term
+221901886,클러스터링,clustering,term
+221901885,클러스터링,clustering,term
+221901884,클러스터링,clustering,term
+221901883,클러스터링,clustering,term
+221901887,클로소이드,clothoid,term
+221901889,클리핑,clipping,term
+221901888,클리핑,clipping,term
+221901890,타당성 검사,validation,term
+221901891,타원체고,ellipsoidal height,term
+221901892,탄성파 측량,seismic surveying,term
+221901893,탄성파 탐사,elastic wave prospecting,term
+221901894,탐지기,detector,term
+221901895,탑재체,platform,term
+221901898,태그,tag,term
+221901897,태그,tag,term
+221901896,태그,tag,term
+221901899,태양 동기 궤도,sun-synchronous orbit,term
+221901900,태양시,solar time,term
+221901901,택지 개발,housing land development,term
+221901902,텔루로이드,telluroid,term
+221901904,토양 보정 식생 지수,soil-adjusted vegetation index,term
+221901904,토양 보정 식생 지수,SAVI,abbreviation
+221901905,토적 곡선,mass curve,term
+221901906,토지,land,term
+221901907,토지 공개념,public land ownership,term
+221901908,토지 구획 정리,land readjustment,term
+221901908,토지 구획 정리,land adjustment,term
+221901908,토지 구획 정리,land reallocation,term
+221901909,토지 권리,land right,term
+223653287,토지 기록,land record,term
+221901910,토지 기록,land record,term
+221901911,토지 대장,land account book,term
+221901912,토지 등기,land registration,term
+221901913,토지 등기부,land register,term
+221901914,토지 분할 측량,land division surveying,term
+221901915,토지 이동,land alteration,term
+221901916,토지 이동 측량,land alteration surveying,term
+221901917,토지 이용,land use,term
+221901918,토지 이용 계획,land use plan,term
+221901919,토지 이용 규제 정보 시스템,land use regulation information system,term
+221901919,토지 이용 규제 정보 시스템,LURIS,abbreviation
+221901920,토지 이용도,land use map,term
+221901921,토지 정보 시스템,land information system,term
+221901921,토지 정보 시스템,LIS,abbreviation
+221901922,토지 종합 정보망,land management information system,term
+221901922,토지 종합 정보망,LMIS,abbreviation
+221901923,토지 측량,land surveying,term
+221901924,토지 표시,land description,term
+221901925,토지 피복,land cover,term
+221901926,토지 피복도,land cover map,term
+221901928,토지 피복 분류,land cover classification,term
+221901929,토지 행정,land administration,term
+221901930,토털 스테이션,total station,term
+221901931,통상 지구 기준 좌표계,conventional terrestrial reference system,term
+221901931,통상 지구 기준 좌표계,CTRS,abbreviation
+221901932,통신망 규약,network protocol,term
+221901933,통일 좌표계,unity coordinate system,term
+221901936,통합 개발 환경,integrated development environment,term
+221901936,통합 개발 환경,IDE,abbreviation
+221901935,통합 개발 환경,integrated development environment,term
+221901935,통합 개발 환경,IDE,abbreviation
+221901934,통합 개발 환경,integrated development environment,term
+221901934,통합 개발 환경,IDE,abbreviation
+221901937,통합 기준점,unified control point,term
+221901938,통합 모델링 언어,unified modeling language,term
+221901938,통합 모델링 언어,UML,abbreviation
+221901939,투과도,transmittance,term
+221901940,투명도,transparency,term
+221901941,투명 양화,diapositive,term
+221901942,투사도,projection map,term
+221901943,투영 매개 변수,projection parameter,term
+221901944,투영 원점,projection origin,term
+221901946,투영 좌표계,projection coordinate system,term
+221901947,투영 중심,center of projection,term
+221901949,튜플,tuple,term
+221901948,튜플,tuple,term
+221901950,트래버스,traverse,term
+221901951,트래버스 측량,traversing,term
+221901952,트랜싯 법칙,transit rule,term
+221901953,트랜잭션,transaction,term
+221901954,트리 구조,tree structure,term
+221901956,특별 소삼각 원점,special small triangulation datum point,term
+221901957,특별 소삼각 측량,special small triangulation surveying,term
+221901958,특성,property,term
+221901959,특징 추출,feature extraction,term
+221901960,티센 다각형,Thiessen polygon,term
+221901962,티프,tagged image file format,term
+221901962,티프,TIFF,abbreviation
+221901963,틸팅 레벨,tilting level,term
+221901964,파노라마,panorama,term
+221901965,파이 도표,pie-chart,term
+221901966,파장,wavelength,term
+221901967,판독,interpretation,term
+221901968,판독 요소,interpretation element,term
+221901969,패턴,pattern,term
+221901970,패턴 인식,pattern recognition,term
+221901971,퍼지 논리,fuzzy logic,term
+221901972,퍼지 집합,fuzzy set,term
+221901973,펄스,pulse,term
+221901974,펄스 길이,pulse length,term
+221901976,편각,deflection angle,term
+221901975,편각,deflection angle,term
+221901978,편경사,super elevation,term
+221901979,편광,polarization,term
+221901980,편류,crab,term
+221901981,편심 계산,computation of eccentric reduction,term
+221901982,편심 관측,eccentric observation,term
+221901983,편심 오차,concentricity error,term
+221901984,편위,displacement,term
+221901985,편위 수정,rectification,term
+221901986,편찬도,compiled map,term
+221901987,편평률,flattening,term
+221901989,평균 고수위,mean high water level,term
+221901989,평균 고수위,MHWL,abbreviation
+221901990,평균 고조 간격,mean high water interval,term
+221901991,평균 곡률 반경,mean radius of curvature,term
+221901992,평균 방위각,mean azimuth angle,term
+221901993,평균 수면,mean water surface level,term
+221901994,평균 수위,mean water level,term
+221901994,평균 수위,MWL,abbreviation
+221901995,평균 저수위,mean low water level,term
+221901995,평균 저수위,MLWL,abbreviation
+221901996,평균 저조 간격,mean low water interval,term
+221901997,평균 제곱근 오차,root mean square error,term
+221901997,평균 제곱근 오차,RMSE,abbreviation
+221901998,평균 제곱 오차,mean square error,term
+221901998,평균 제곱 오차,MSE,abbreviation
+221901999,평균 최고 수위,normal high water level,term
+221901999,평균 최고 수위,NHWL,abbreviation
+221902000,평균 최저 수위,normal low water level,term
+221902000,평균 최저 수위,NLWL,abbreviation
+221902001,평균 태양시,mean solar time,term
+221902001,평균 태양시,MST,abbreviation
+221902002,평균 해수면,mean sea level,term
+221902002,평균 해수면,MSL,abbreviation
+221902003,평면각,plane angle,term
+221902004,평면 거리,plane distance,term
+221902005,평면 기준점,horizontal control point,term
+221902006,평면 선형,horizontal alignment,term
+221902008,평면 직각 좌표계,rectangular plane coordinate system,term
+221902007,평면 직각 좌표계,rectangular plane coordinate system,term
+221902009,평면 측량,plane surveying,term
+221902010,평사 도법,stereographic projection,term
+221902011,평수위,ordinary water level,term
+221902011,평수위,OWL,abbreviation
+221902012,평판 측량,plane table surveying,term
+221902013,평활화,smoothing,term
+221902015,폐색변,blocking arm,term
+221902016,폐색 오차,blocking error,term
+221902018,폐합 도선,closure traversing,term
+221902019,폐합비,ratio of closure,term
+221902020,폐합 오차,error of closure,term
+221902021,폐합 트래버스,closed traverse,term
+221902022,포그 컴퓨팅,fog computing,term
+221902023,포락지,collapsed land,term
+221902024,포맷,format,term
+221902028,표고,elevation,term
+221902028,표고,altitude,term
+221902029,표고 기준점,elevation control point,term
+221902030,표고 이상,height anomaly,term
+221902031,표본,sample,term
+221902032,표본 추출,sampling,term
+221902033,표석,stone marker,term
+221902033,표석,stone mark monument,term
+221902034,표석 대장,stone mark monuments account book,term
+221902036,표정,orientation,term
+221902035,표정,orientation,term
+221902037,표준시,standard time,term
+221902038,표준 오차,standard error,term
+221902038,표준 오차,SE,abbreviation
+221902039,표준 위치 결정 서비스,standard positioning service,term
+221902039,표준 위치 결정 서비스,SPS,abbreviation
+221902040,표준 자오선,standard meridian,term
+221902041,표준 중력,standard gravity,term
+221902042,표준 편차,standard deviation,term
+221902044,표준화,standardization,term
+221902043,표준화,standardization,term
+221902045,표지,sign,term
+221902046,푸리에 변환,Fourier transform,term
+221902047,푸리에 분석,Fourier analysis,term
+221902048,푸시 브룸,pushbroom,term
+221902050,품질,quality,term
+221902053,품질 관리,quality control,term
+221902052,품질 관리,quality control,term
+221902051,품질 관리,quality control,term
+221902054,품질 보증 수준,quality assurance level,term
+221902055,품질 평가 절차,quality assessment procedure,term
+221902056,프랙털,fractal,term
+221902057,프레임 센서,frame sensor,term
+221902058,프레임워크,framework,term
+221902061,프로토콜,protocol,term
+221902060,프로토콜,protocol,term
+221902063,프리 에어 보정,free-air correction,term
+221902064,프리 에어 이상,free-air anomaly,term
+221902065,프리웨어,freeware,term
+221902067,플랫폼 좌표계,platform coordinate reference system,term
+221902069,플러그인,plug in,term
+221902068,플러그인,plug in,term
+221902070,플러스 말뚝,plus peg,term
+221902072,피치,pitch,term
+221902074,필계점,boundary corner point,term
+221902075,필드,field,term
+221902076,필름,film,term
+221902077,필지,parcel of land,term
+221902077,필지,lot of land,term
+221902078,필지 중심 토지 정보 시스템,parcel based land information system,term
+221902078,필지 중심 토지 정보 시스템,PBLIS,abbreviation
+221902079,필지 확정 측량,confirmation surveying for parcel,term
+221902080,필터,filter,term
+221902081,필터링,filtering,term
+221902082,하계도,river system map,term
+221902084,하둡,Hadoop,term
+221902084,하둡,high availability distributed object-oriented platform,term
+221902085,하둡 분산 파일 시스템,hadoop distributed file system,term
+221902085,하둡 분산 파일 시스템,HDFS,abbreviation
+221902086,하상 경사,slope of river bed,term
+221902089,하이퍼텍스트 기술 언어,hyper text markup language,term
+221902089,하이퍼텍스트 기술 언어,HTML,abbreviation
+221902090,하천 측량,river surveying,term
+221902091,하해 측량,hydrographic surveying,term
+221902094,한국 토지 정보 시스템,Korea land information system,term
+221902094,한국 토지 정보 시스템,KLIS,abbreviation
+221902096,합병,annexation,term
+221902097,합성 개구 레이더,synthetic aperture radar,term
+221902097,합성 개구 레이더,SAR,abbreviation
+221902101,항공 레이저 측량 시스템,airborne laser scanning system,term
+221902101,항공 레이저 측량 시스템,ALS,abbreviation
+221902102,항공 레이저 측량 작업 규정,ALS work regulation,term
+221902103,항공 사진,aerial photograph,term
+221902104,항공 사진기,aerial camera,term
+221902105,항공 사진 전용 스캐너,aerial photograph scanner,term
+221902106,항공 사진 측량,air photo surveying,term
+221902106,항공 사진 측량,aerial photogrammetry,term
+221902107,항공 사진 측량용 카메라,aerial metric camera,term
+221902108,항공 삼각 측량,aerial triangulation,term
+221902109,항로도,navigational chart,term
+221902110,항로 조사,sea road survey,term
+221902111,항로 측량,passage surveying,term
+221902112,항만 측량,harbour surveying,term
+221902113,항정선,rhumb line,term
+221902113,항정선,loxodrome,term
+221902114,항해 서지,nautical publications,term
+221902115,항행 통보,notice to mariners,term
+221902116,해도,chart,term
+221902117,해도 기준면,chart datum,term
+221902118,해도 도식,chart symbol and abbreviation,term
+221902119,해면 경사,slope of sea surface,term
+221902120,해빈,beach,term
+221902121,해빈 측량,beach surveying,term
+221902122,해상 거리표,distance tables,term
+221902123,해상도,resolution,term
+221902124,해상 위치 측량,location of marine surveying,term
+221902125,해석,interpretation,term
+221902126,해안 사구,coastal dune,term
+221902127,해안선,coastline,term
+221902128,해안선 측량,coastline survey,term
+221902129,해양 관측,oceanographic observation,term
+221902130,해양 지명,marine place name,term
+221902131,해양 지형,marine geography,term
+221902132,해양 측량,oceanographic surveying,term
+221902133,해저 지형도,bathymetric chart,term
+221902136,행렬,matrix,term
+221902137,헤더 정보,header information,term
+221902139,헬머트 변환,Helmert transformation,term
+221902140,현상,develop,term
+221902141,현지 답사,reconnaissance,term
+221902142,현지 조사,field survey,term
+221902143,현형법,field boundary base method,term
+221902145,협각,included angle,term
+221902145,협각,narrow angle,term
+221902144,협각,included angle,term
+221902144,협각,narrow angle,term
+221902147,협대역,narrow lane,term
+221902148,협장,rod intercept,term
+221902149,형상,shape,term
+221902150,형상 공간,feature space,term
+221902151,형상 기준 정합,feature based matching,term
+221902153,형태학,morphology,term
+221902152,형태학,morphology,term
+221902154,호도,radian,term
+221902157,홀로그램,hologram,term
+221902156,홀로그램,hologram,term
+221902155,홀로그램,hologram,term
+221902158,홍수 관리도,flood control chart,term
+221902159,홍수 위험 지도,flood risk map,term
+221902160,홍수 재해 지도,flood hazard map,term
+221902161,화성 위도,reduced latitude,term
+221902162,확대 영상,enlargement image,term
+221902163,확률 분포,probability distribution,term
+221902164,확률 오차,probable error,term
+221902166,확장성,scalability,term
+221902165,확장자,file name extension,term
+221902167,확정 면적 조서,confirmation area protocol,term
+221902168,확정 조서,confirmation protocol,term
+221902169,확폭,widening,term
+221902170,환지,land substitution,term
+221902171,환지 계획,land substitution plan,term
+221902172,환지 방식,land substitution system,term
+221902173,환지 설계,land substitution design,term
+221902174,황도,ecliptic,term
+221902175,회귀 분석,regression analysis,term
+221902176,회선 마스크,convolution mask,term
+221902177,회전 타원체,rotational ellipsoid,term
+221902178,회전 행렬,rotation matrix,term
+221902179,획지,lot,term
+221902181,횡단,crossing,term
+221902182,횡단 곡선,curve of cross section,term
+221902183,횡단면도,cross sectional view,term
+221902185,횡메르카토르 도법,transverse Mercator's projection,term
+221902185,횡메르카토르 도법,TM,abbreviation
+221902186,횡선 거리,horizontal distance of neat line,term
+221902187,횡선 교차,horizontal coordinate discrepancy,term
+221902189,횡선 차,horizontal coordinates difference,term
+221902190,횡 중복도,percent of side lap,term
+221902191,후시,back sight,term
+221902191,후시,BS,abbreviation
+221902193,후처리,post processing,term
+221902194,휘도,luminance,term
+221902195,흑백,black and white,term
+221902196,흑체,blackbody,term
+221902197,흡수 밴드,absorption band,term
+221902198,흡수율,absorptivity,term
+221902199,히스토그램,histogram,term
+221902200,히스토그램 평활화,histogram equalization,term

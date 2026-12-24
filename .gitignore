@@ -7,8 +7,6 @@ __pycache__/
 .DS_Store
 sources/restricted/
 
-# LÍSA term pairs held back until LÍSA confirms the licence (see published/lisa/README.md)
-published/lisa/lisa_terms.csv
 tests/acceptance/lexicon.tsv.xz
 tests/acceptance/records.json
 tests/acceptance/acceptance.md

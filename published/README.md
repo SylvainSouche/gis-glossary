@@ -7,14 +7,22 @@ scripts rather than editing them by hand. Each folder has an `ATTRIBUTION.md`.
 |---|---|---|
 | `iso-mlgt/` | Placeholder: permission asked of ISO/TC 211; data held pending their answer | `tools/publish_mlgt.sh` (local) |
 | `corine-land-cover-no/` | CORINE Land Cover nomenclature, 64 classes, Bokmål and English, keyed by CLC code | extracted from the NIBIO CLC2006 report |
-| `inspire-regulation/` | Official names of INSPIRE spatial object types, data types and code lists, keyed by technical name, 15 languages | `tools/extract_inspire_reg.py` |
-| `osm-tagging-schema/` | OpenStreetMap preset names, field labels and value labels keyed by tag, 16 languages, pinned commit; ISC | `tools/extract_osm_schema.py` |
-| `gemet/` | GEMET labels (EEA environmental thesaurus), 5,609 concepts and groups in 15 target languages; CC BY 4.0 | `tools/extract_gemet.py` |
+| `inspire-regulation/` | Official names of INSPIRE spatial object types, data types and code lists, keyed by technical name, 16 languages | `tools/extract_inspire_reg.py` |
+| `inspire-registry/` | INSPIRE registry names: feature concepts, code lists and values, 2,279 entries in 23 EU languages; no definitions; CC BY 4.0 | `tools/extract_inspire_registry.py` |
+| `cgi-vocabularies/` | CGI-IUGS geoscience vocabulary labels, 502 concepts in 11 languages including Chinese, Japanese and Korean; CC BY 4.0 | `tools/extract_cgi.py` |
+| `eurovoc/` | EuroVoc preferred terms in the fields near GIS, 2,919 concepts in 24 EU languages; reuse with acknowledgement | `tools/extract_eurovoc.py` |
+| `usgs-is-en/` | USGS Icelandic-English geoscience terms, 584 pairs; US government work | transcribed by hand from the report |
+| `ngii-glossary/` | NGII Spatial Information Glossary (Korea), 1,900 Korean terms with English; KOGL Type 1 | `tools/extract_ngii.py` |
+| `lx-cadastral/` | LX cadastral glossary (Korea), 1,468 Korean terms with English; no restriction on use | `tools/extract_lx.py` |
+| `asprs-arabic/` | ASPRS Glossary of the Mapping Sciences, 194 vetted English-Arabic pairs; no licence stated | `tools/extract_asprs_ar.py` |
+| `osm-tagging-schema/` | OpenStreetMap preset names, field labels and value labels keyed by tag, 33 languages, pinned commit; ISC | `tools/extract_osm_schema.py` |
+| `gemet/` | GEMET labels (EEA environmental thesaurus), 5,609 concepts and groups in 31 target languages; CC BY 4.0 | `tools/extract_gemet.py` |
+| `agrovoc/` | AGROVOC labels (FAO thesaurus), 32,078 concepts without taxa and chemicals, 33 target languages; CC BY 3.0 IGO | `tools/extract_agrovoc.py` |
 | `geonorge-metadata-codelists/` | Geonorge metadata code list names, Bokmål and English, paired by item id; no descriptions | `tools/extract_geonorge.py codelists` |
 | `geonorge-resources/` | Geonorge web application interface strings, Bokmål and English, pinned commits | `tools/extract_geonorge.py resources` |
 | `arnastofnun-dictionaries/` | Árni Magnússon Institute dictionaries (ISLEX is→da/nb/nn/sv/fo/fi, Icelandic-French, Icelandic-Polish), one row per translation, with phrases and example sentences; CC BY-SA 4.0 | `tools/extract_arnastofnun.py` (run on GitHub Actions) |
 | `arnastofnun-en-is-glossary/` | Árni Magnússon Institute English-Icelandic glossary 21.09, 229,299 pairs with method counts and scores; CC BY 4.0 | copied from CLARIN-IS with a header row |
-| `iate/` | GIS-related IATE terms selected from the export; candidates | `tools/extract_iate.py` |
+| `iate/` | IATE terms for GIS and its sister fields (grouped along the INSPIRE themes), selected from the export; candidates | `tools/extract_iate.py` |
 | `lisa/` | LÍSA Icelandic-English GIS term pairs, without definitions | `tools/extract_lisa.py` |
 | `qgis-gui/` | QGIS interface labels from a pinned commit, compressed | `tools/extract_qgis_gui.py` |
 | `qgis-manual-headings/` | QGIS manual headings aligned across languages; raw candidates | `tools/extract_qgis_headings.py` |

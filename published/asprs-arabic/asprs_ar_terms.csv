@@ -1,0 +1,195 @@
+number,english,arabic,form
+6,Absolute orientation,توجيه مطلق,as printed
+14,Absorption,الامتصاص,as printed
+25,Accuracy,دقة,as printed
+40,Adjustment,ضبط,as printed
+43,Aerial camera,آلة تصوير جوية,as printed
+48,Aerial photograph,صورة جوية,as printed
+53,Aerial photography,تصوير جوي,as printed
+55,Aerial survey,مسح جوي,as printed
+68,Algorithm,الخوارزمية,as printed
+70,Altimeter,مقياس الارتفاع,as printed
+71,Altitude,ارتفاع,as printed
+93,Angle of incidence,زاوية السقوط,as printed
+98,Angle of view,زاوية الرؤية,as printed
+112,Anomaly,شذوذ,as printed
+114,Antenna,هوائي,as printed
+119,Aperture,فتحة,as printed
+126,Apogee,الأوج,as printed
+143,Atomic clock,ساعة ذرية,as printed
+157,Axis,محور,as printed
+159,Optical axis,محور بصري,as printed
+169,Background,خلفية,as printed
+175,Band,نطاق,as printed
+178,Bandwidth,عرض النطاق الترددي,as printed
+181,Barometer,بارومتر,as printed
+181,Barometer,مقياس الضغط الجوي,as printed
+261,Cadastral survey,مساحة تفصيلية,as printed
+263,Calibration,معايرة,as printed
+268,Camera,آلة تصوير,as printed
+272,Camera calibration,معايرة آلة التصوير,as printed
+302,Carrier wave,موجة حاملة,as printed
+304,Cartography,رسم الخرائط,as printed
+313,Cell,خلية,as printed
+325,Centroid,مركز متوسط,as printed
+347,Classification,تصنيف,as printed
+378,Component,مكون,as printed
+384,Cone,مخروط,as printed
+396,Contour,كنتور,as printed
+399,Contrast,تباين,as printed
+402,Control,تحكم,as printed
+408,Control point,نقطة تحكم,as printed
+420,Geographic coordinate,إحداثيات جغرافية,as printed
+432,Copy,نسخة,as printed
+440,Coverage,تغطية,as printed
+462,Data,بيانات,as printed
+462,Data,معطيات,as printed
+468,Data processing,معالجة البيانات,as printed
+491,Depression angle,زاوية الانخفاض,as printed
+501,Diagram,رسم بياني,as printed
+502,Diaphragm,حجاب,as printed
+543,Display,عرض,as printed
+545,Distortion,تشوه,as printed
+571,Electromagnetic energy,طاقة كهرومغناطيسية,usual spelling
+575,Electromagnetic spectrum,طيف كهرومغناطيسي,usual spelling
+584,Emission,انبعاث,as printed
+593,Image enhancement,تحسين الصورة,as printed
+597,Environment,البيئة,as printed
+602,Equator,خط الاستواء,as printed
+618,Exterior orientation,توجيه خارجي,as printed
+624,Eyepiece,عدسة عينية,as printed
+629,Far infrared,تحت الحمراء البعيدة,as printed
+641,Film,فيلم,as printed
+654,Flight altitude,ارتفاع الطيران,as printed
+666,Focal length,بعد بؤري,as printed
+667,Calibrated focal length,بعد بؤري معاير,as printed
+672,Focus,بؤرة,as printed
+685,Frequency,تردد,as printed
+696,Gain,كسب,as printed
+699,Focal plane,مستوى بؤري,as printed
+700,Gap,فجوة,as printed
+710,Geodesy,جيوديسيا,as printed
+712,Geodetic coordinates,إحداثيات جيوديسية,usual spelling
+713,Geodetic datum,مرجع جيوديسي,as printed
+715,Geographic coordinates,إحداثيات جغرافية,as printed
+718,Geometric correction,تصحيح هندسي,as printed
+756,Ground range,مدى أرضي,as printed
+765,Ground truth,حقيقة أرضية,as printed
+777,Hard copy,نسخة مطبوعة,as printed
+791,Hertz,هرتز,as printed
+807,Horizontal plane,مستوى أفقي,as printed
+810,Humidity,رطوبة,as printed
+819,Illumination,إضاءة,as printed
+827,Image processing,معالجة الصورة,as printed
+833,Incidence,سقوط,as printed
+841,Infrared,تحت الحمراء,as printed
+858,Interior orientation,توجيه داخلي,as printed
+872,Ionization,تأين,as printed
+900,Large-scale,مقياس رسم كبير,as printed
+901,Laser,ليزر,as printed
+906,Latitude,خط العرض,as printed
+911,Lens,عدسة,as printed
+913,Lens distortion,تشوه العدسات,usual spelling
+921,Flight line,خط الطيران,as printed
+921,Flight line,مسار الطيران,as printed
+938,Logarithm,لوغاريتم,as printed
+968,Magnification,تكبير,as printed
+970,Map,خريطة,as printed
+974,Contour map,خريطة كنتورية,as printed
+977,Large-scale map,خريطة ذات مقياس رسم كبير,as printed
+982,Map projection,مسقط الخريطة,as printed
+985,Topographic map,خريطة طبوغرافية,usual spelling
+993,Matrix,مصفوفة,as printed
+995,Mean sea level,متوسط منسوب سطح البحر,as printed
+1004,Meridian,خط الطول,as printed
+1015,Micrometer,ميكرومتر,as printed
+1030,Mission,مهمة,as printed
+1032,Modulation,تعديل,as printed
+1037,Mosaic,فسيفساء,as printed
+1058,Multispectral,متعدد الأطياف,as printed
+1060,Nadir,النظير,as printed
+1083,Noise,ضوضاء,as printed
+1093,Oblique,مائل,as printed
+1108,Orbit,مدار,as printed
+1111,Orientation,توجيه,as printed
+1115,Relative orientation,توجيه نسبي,as printed
+1116,Origin,أصل,as printed
+1119,Orthogonal,متعامد,as printed
+1130,Panchromatic,بانكروماتي,as printed
+1132,Panorama,بانوراما,as printed
+1134,Parabola,قطع مكافئ,as printed
+1150,Pattern,نمط,as printed
+1162,Perspective,منظور,as printed
+1168,Phase,طور,as printed
+1169,Phase angle,زاوية طور,as printed
+1195,Photogrammetric survey,مسح تصويري,as printed
+1197,Photograph,صورة فوتوغرافية,as printed
+1216,Photography,تصوير فوتوغرافي,as printed
+1216,Photography,تصوير ضوئي,as printed
+1224,Photon,فوتون,as printed
+1230,Picture,صورة,as printed
+1237,Pixel,عنصر الصورة,as printed
+1245,Planimetric map,خريطة مستوية,as printed
+1271,Position,موقع,as printed
+1276,Precision,دقة,as printed
+1284,Principal distance,مسافة رئيسية,as printed
+1289,Principal point,نقطة رئيسية,as printed
+1298,Processing,معالجة,as printed
+1301,Map projection,إسقاط الخريطة,as printed
+1307,Pulse,نبضة,as printed
+1312,Pulse length,طول النبضة,as printed
+1319,Radar,رادار,as printed
+1330,Radar shadow,ظل الرادار,as printed
+1334,Radial,شعاعي,as printed
+1347,Radiometer,راديومتر,as printed
+1374,Reconnaissance,الاستطلاع,as printed
+1376,Rectification,تقويم,as printed
+1379,Reflectance,انعكاسية,as printed
+1381,Reflection,انعكاس,as printed
+1384,Refraction,الانكسار,as printed
+1387,Relative humidity,رطوبة نسبية,as printed
+1391,Relief displacement,إزاحة تضاريس,as printed
+1392,Remote sensing,الاستشعار عن بعد,as printed
+1399,Resolution,درجة الوضوح,as printed
+1429,Scale,مقياس الرسم,as printed
+1434,Scan line,خط المسح,as printed
+1435,Scanner,ماسح ضوئي,as printed
+1436,scanning,مسح,as printed
+1440,Scattering,تشتت,as printed
+1450,Sensor,مستشعر,as printed
+1450,Sensor,جهاز استشعار,as printed
+1451,Shadow,الظل,as printed
+1461,Signature,بصمة,as printed
+1465,Slant range,مدى مائل,as printed
+1471,Small scale,مقياس رسم صغير,as printed
+1475,Solar cell,خلية شمسية,as printed
+1481,Spacecraft,مركبة فضائية,as printed
+1487,Spectral band,نطاق طيفي,as printed
+1493,Spectral signature,بصمة طيفية,as printed
+1499,Spectrum,طيف,as printed
+1518,Standard deviation,انحراف معياري,as printed
+1521,Station,محطة,as printed
+1530,Stereogram,صورة مجسمة,as printed
+1536,Stereoscope,إستريوسكوب,as printed
+1561,Survey,مسح,as printed
+1565,Symbol,رمز,as printed
+1571,Target,هدف,as printed
+1580,Terrain,تضاريس أرضية,as printed
+1595,Thermal radiation,إشعاع حراري,as printed
+1615,Tone,درجة اللون,as printed
+1619,Topography,طبوغرافيا,usual spelling
+1623,Tracking,تتبع,as printed
+1627,Transformation,تحويل,as printed
+1640,Triangulation,التثليث,as printed
+1653,Ultraviolet radiation,الإشعاع فوق البنفسجي,as printed
+1664,Variance,تباين,as printed
+1667,Vehicle,مركبة,as printed
+1669,Vertical,رأسي,as printed
+1676,Video,فيديو,as printed
+1693,Wave,موجة,as printed
+1694,Wavelength,طول الموجة,as printed
+1696,Weight,وزن,as printed
+1699,White,أبيض,as printed
+1705,X-ray,الأشعة السينية,as printed
+1705,X-ray,أشعة إكس,as printed
+1707,Y axis,محور صادي,as printed

@@ -1,0 +1,738 @@
+key,language,label,section,act
+Identifier,hr,Identifikator,2.1,02010R1089-20231119
+RelatedParty,hr,Povezana strana,2.2,02010R1089-20231119
+Contact,hr,Kontakt,2.3,02010R1089-20231119
+DocumentCitation,hr,Navod dokumenta,2.4,02010R1089-20231119
+LegislationCitation,hr,Navod zakonodavstva,2.5,02010R1089-20231119
+OfficialJournalInformation,hr,Informacije iz službenog lista,2.6,02010R1089-20231119
+ThematicIdentifier,hr,Tematski identifikator,2.7,02010R1089-20231119
+VerticalPositionValue,hr,Vertikalni položaj,4.1,02010R1089-20231119
+ConditionOfFacilityValue,hr,Stanje postrojenja,4.2,02010R1089-20231119
+CountryCode,hr,Oznaka države,4.3,02010R1089-20231119
+LegislationLevelValue,hr,Zakonodavna razina,4.4,02010R1089-20231119
+PartyRoleValue,hr,Uloga strane,4.5,02010R1089-20231119
+CFStandardNamesValue,hr,Nazivi klimatoloških i prognostičkih standarda,4.6,02010R1089-20231119
+GenderValue,hr,Spol,4.7,02010R1089-20231119
+CrossReference,hr,Unakrsna referencija,5.1.1,02010R1089-20231119
+GeneralisedLink,hr,Generalizirana dionica,5.1.2,02010R1089-20231119
+GradeSeparatedCrossing,hr,Prijelaz na odvojenim razinama,5.1.3,02010R1089-20231119
+Link,hr,Dionica,5.1.4,02010R1089-20231119
+LinkSequence,hr,Niz dionica,5.1.5,02010R1089-20231119
+LinkSet,hr,Skup dionica,5.1.6,02010R1089-20231119
+Network,hr,Mreža,5.1.7,02010R1089-20231119
+NetworkArea,hr,Područje mreža,5.1.8,02010R1089-20231119
+NetworkConnection,hr,Povezanost mreža,5.1.9,02010R1089-20231119
+NetworkElement,hr,Element mreže,5.1.10,02010R1089-20231119
+NetworkProperty,hr,Svojstvo mreže,5.1.11,02010R1089-20231119
+Node,hr,Čvor,5.1.12,02010R1089-20231119
+DirectedLink,hr,Usmjerena dionica,5.2.1,02010R1089-20231119
+LinkReference,hr,Referencija dionice,5.2.2,02010R1089-20231119
+NetworkReference,hr,Mrežna referencija,5.2.3,02010R1089-20231119
+SimpleLinearReference,hr,Jednostavna linearna referencija,5.2.4,02010R1089-20231119
+SimplePointReference,hr,Jednostavna točkasta referencija,5.2.5,02010R1089-20231119
+ConnectionTypeValue,hr,Vrsta povezanosti,5.3.1,02010R1089-20231119
+LinkDirectionValue,hr,Smjer dionice,5.3.2,02010R1089-20231119
+Coverage,hr,Pokrivenost,6.1.1.1,02010R1089-20231119
+CoverageByDomainAndRange,hr,Pokrivenost (prikaz domene i raspona),6.2.1.1,02010R1089-20231119
+RectifiedGridCoverage,hr,Pokrivenost ispravljenom mrežom,6.2.1.2,02010R1089-20231119
+ReferenceableGridCoverage,hr,Pokrivenost mrežom na koju je moguće upućivati,6.2.1.3,02010R1089-20231119
+CoverageFunction,hr,Funkcija pokrivenosti,6.2.2.1,02010R1089-20231119
+GridFunction,hr,Funkcija mreže,6.2.2.2,02010R1089-20231119
+ObservationSet,hr,Skup promatranja,7.1.1.1,02010R1089-20231119
+Process,hr,Proces,7.2.1.1,02010R1089-20231119
+ProcessParameter,hr,Parametar procesa,7.2.2.1,02010R1089-20231119
+ProcessParameterNameValue,hr,Naziv parametra procesa,7.2.3.1,02010R1089-20231119
+Constraint,hr,Ograničenje,7.3.1.1,02010R1089-20231119
+CategoryConstraint,hr,Ograničenje kategorije,7.3.1.2,02010R1089-20231119
+RangeConstraint,hr,Ograničenje raspona,7.3.1.3,02010R1089-20231119
+RangeBounds,hr,Granice raspona,7.3.1.4,02010R1089-20231119
+ScalarConstraint,hr,Skalarno ograničenje,7.3.1.5,02010R1089-20231119
+OtherConstraint,hr,Drugo ograničenje,7.3.1.6,02010R1089-20231119
+StatisticalMeasure,hr,Statistička mjera,7.3.1.7,02010R1089-20231119
+AbstractObservableProperty,hr,Apstraktno svojstvo koje je moguće promatrati,7.3.1.8,02010R1089-20231119
+CompositeObservableProperty,hr,Složeno svojstvo koje je moguće promatrati,7.3.1.9,02010R1089-20231119
+ObservableProperty,hr,Svojstvo koje je moguće promatrati,7.3.1.10,02010R1089-20231119
+PhenomenonTypeValue,hr,Tip fenomena,7.3.3.1,02010R1089-20231119
+StatisticalFunctionTypeValue,hr,Tip statističke funkcije,7.3.3.2,02010R1089-20231119
+ComparisonOperatorValue,hr,Operator usporedbe,7.3.3.3,02010R1089-20231119
+GridObservation,hr,Promatranje mreže,7.4.1.1,02010R1089-20231119
+GridSeriesObservation,hr,Promatranje niza mreži,7.4.1.2,02010R1089-20231119
+PointObservation,hr,Promatranje zbirke točaka,7.4.1.3,02010R1089-20231119
+PointObservationCollection,hr,Zbirka promatranja točke,7.4.1.4,02010R1089-20231119
+MultiPointObservation,hr,Promatranje višestrukih točaka,7.4.1.5,02010R1089-20231119
+PointTimeSeriesObservation,hr,Promatranje niza vremenskih točaka,7.4.1.6,02010R1089-20231119
+ProfileObservation,hr,Promatranje profila,7.4.1.7,02010R1089-20231119
+TrajectoryObservation,hr,Promatranje trajektorije,7.4.1.8,02010R1089-20231119
+TimeLocationValueTriple,hr,"Trojka vrijeme, lokacija, vrijednost",7.4.2.1,02010R1089-20231119
+ActivityComplex,hr,Kompleks aktivnosti,8.1.1.1,02010R1089-20231119
+Function,hr,Funkcija,8.1.2.1,02010R1089-20231119
+Capacity,hr,Kapacitet,8.1.2.2,02010R1089-20231119
+InputOutputAmount,hr,Količina ulaza ili izlaza,8.1.2.3,02010R1089-20231119
+Permission,hr,Dozvola,8.1.2.4,02010R1089-20231119
+ActivityComplexDescription,hr,Opis kompleksa aktivnosti,8.1.2.5,02010R1089-20231119
+EconomicActivityValue,hr,Ekonomska aktivnost,8.1.3.1,02010R1089-20231119
+InputOutputValue,hr,Ulaz ili izlaz,8.1.3.2,02010R1089-20231119
+NamedPlace,hr,Imenovano mjesto,3.1.1,02010R1089-20231119
+GeographicalName,hr,Geografsko ime,3.2.1,02010R1089-20231119
+PronunciationOfName,hr,Izgovor imena,3.2.2,02010R1089-20231119
+SpellingOfName,hr,Pravopis imena,3.2.3,02010R1089-20231119
+GrammaticalGenderValue,hr,Gramatički rod,3.3.1,02010R1089-20231119
+GrammaticalNumberValue,hr,Gramatički broj,3.3.2,02010R1089-20231119
+NameStatusValue,hr,Status imena,3.3.3,02010R1089-20231119
+NamedPlaceTypeValue,hr,Vrsta imenovanog mjesta,3.3.4,02010R1089-20231119
+NativenessValue,hr,Izvor,3.3.5,02010R1089-20231119
+AdministrativeBoundary,hr,Administrativna granica,4.2.1.1,02010R1089-20231119
+AdministrativeUnit,hr,Administrativna jedinica,4.2.1.2,02010R1089-20231119
+Condominium,hr,Kondominij,4.2.1.3,02010R1089-20231119
+ResidenceOfAuthority,hr,Sjedište nadležnog tijela,4.2.2.1,02010R1089-20231119
+AdministrativeHierarchyLevel,hr,Razina administrativne hijerarhije,4.2.4.1,02010R1089-20231119
+LegalStatusValue,hr,Pravni status,4.2.4.2,02010R1089-20231119
+TechnicalStatusValue,hr,Tehnički status,4.2.4.3,02010R1089-20231119
+Baseline,hr,Osnovna linija,4.3.1.1,02010R1089-20231119
+MaritimeBoundary,hr,Pomorska granica,4.3.1.2,02010R1089-20231119
+MaritimeZone,hr,Pomorska zona,4.3.1.3,02010R1089-20231119
+BaselineSegment,hr,Segment osnovne linije,4.3.2.1,02010R1089-20231119
+BaselineSegmentTypeValue,hr,Tip segmenta osnovne linije,4.3.3.1,02010R1089-20231119
+MaritimeZoneTypeValue,hr,Tip pomorske zone,4.3.3.2,02010R1089-20231119
+Address,hr,Adresa,5.2.1,02010R1089-20231119
+AddressAreaName,hr,Ime područja adrese,5.2.2,02010R1089-20231119
+AddressComponent,hr,Sastavni dio adrese,5.2.3,02010R1089-20231119
+AdminUnitName,hr,Naziv upravne jedinice,5.2.4,02010R1089-20231119
+PostalDescriptor,hr,Poštanski deskriptor,5.2.5,02010R1089-20231119
+ThoroughfareName,hr,Naziv prometnice,5.2.6,02010R1089-20231119
+AddressLocator,hr,Lokator adrese,5.3.1,02010R1089-20231119
+AddressRepresentation,hr,Prikaz adrese,5.3.2,02010R1089-20231119
+GeographicPosition,hr,Geografski položaj,5.3.3,02010R1089-20231119
+LocatorDesignator,hr,Lokacijski dezignator,5.3.4,02010R1089-20231119
+LocatorName,hr,Naziv lokatora,5.3.5,02010R1089-20231119
+PartOfName,hr,Dio naziva,5.3.6,02010R1089-20231119
+ThoroughfareNameValue,hr,Vrijednost naziva prometnice,5.3.7,02010R1089-20231119
+GeometryMethodValue,hr,Geometrijska metoda,5.4.1,02010R1089-20231119
+GeometrySpecificationValue,hr,Specifikacija geometrije,5.4.2,02010R1089-20231119
+LocatorDesignatorTypeValue,hr,Vrsta dezignatora lokacije,5.4.3,02010R1089-20231119
+LocatorLevelValue,hr,Razina lokacije,5.4.4,02010R1089-20231119
+LocatorNameTypeValue,hr,Vrsta naziva lokacije,5.4.5,02010R1089-20231119
+PartTypeValue,hr,Vrsta dijela,5.4.6,02010R1089-20231119
+StatusValue,hr,Status,5.4.7,02010R1089-20231119
+BasicPropertyUnit,hr,Osnovna zemljišna jedinica nekretnine,6.1.1,02010R1089-20231119
+CadastralBoundary,hr,Katastarska međa,6.1.2,02010R1089-20231119
+CadastralParcel,hr,Katastarska čestica,6.1.3,02010R1089-20231119
+CadastralZoning,hr,Podjela na katastarske jedinice,6.1.4,02010R1089-20231119
+CadastralZoningLevelValue,hr,Razina podjele na katastarske jedinice,6.2.1,02010R1089-20231119
+AccessRestriction,hr,Ograničenje prilaza,7.3.1.1,02010R1089-20231119
+ConditionOfFacility,hr,Stanje objekta,7.3.1.2,02010R1089-20231119
+MaintenanceAuthority,hr,Tijelo nadležno za održavanje,7.3.1.3,02010R1089-20231119
+MarkerPost,hr,Stup za označivanje,7.3.1.4,02010R1089-20231119
+OwnerAuthority,hr,Vlasničko tijelo,7.3.1.5,02010R1089-20231119
+RestrictionForVehicles,hr,Ograničenje za vozila,7.3.1.6,02010R1089-20231119
+TrafficFlowDirection,hr,Smjer prometnog toka,7.3.1.7,02010R1089-20231119
+TransportArea,hr,Područje prometa,7.3.1.8,02010R1089-20231119
+TransportLink,hr,Prometna dionica,7.3.1.9,02010R1089-20231119
+TransportLinkSequence,hr,Niz prometnih dionica,7.3.1.10,02010R1089-20231119
+TransportLinkSet,hr,Skup prometnih dionica,7.3.1.11,02010R1089-20231119
+TransportNetwork,hr,Prometna mreža,7.3.1.12,02010R1089-20231119
+TransportNode,hr,Prometni čvor,7.3.1.13,02010R1089-20231119
+TransportObject,hr,Prometni objekt,7.3.1.14,02010R1089-20231119
+TransportPoint,hr,Prometna točka,7.3.1.15,02010R1089-20231119
+TransportProperty,hr,Svojstvo prometa,7.3.1.16,02010R1089-20231119
+VerticalPosition,hr,Vertikalan položaj,7.3.1.17,02010R1089-20231119
+AccessRestrictionValue,hr,Ograničenje prilaza,7.3.3.1,02010R1089-20231119
+RestrictionTypeValue,hr,Vrsta ograničenja,7.3.3.2,02010R1089-20231119
+TransportTypeValue,hr,Vrsta prometa,7.3.3.3,02010R1089-20231119
+AerodromeArea,hr,Područje aerodroma,7.4.1.1,02010R1089-20231119
+AerodromeCategory,hr,Kategorija aerodroma,7.4.1.2,02010R1089-20231119
+AerodromeNode,hr,Čvor aerodroma,7.4.1.3,02010R1089-20231119
+AerodromeType,hr,Vrsta aerodroma,7.4.1.4,02010R1089-20231119
+AirLink,hr,Zračna dionica (Zračni prometni pravac),7.4.1.5,02010R1089-20231119
+AirLinkSequence,hr,Niz zračnih dionica (zračnih prometnih pravaca),7.4.1.6,02010R1089-20231119
+AirNode,hr,Zračni čvor,7.4.1.7,02010R1089-20231119
+AirRoute,hr,Zračna ruta,7.4.1.8,02010R1089-20231119
+AirRouteLink,hr,Dionica zračne rute,7.4.1.9,02010R1089-20231119
+AirspaceArea,hr,Područje zračnog prostora,7.4.1.10,02010R1089-20231119
+ApronArea,hr,Područje stajanke,7.4.1.11,02010R1089-20231119
+ConditionOfAirFacility,hr,Stanje zračnog objekta,7.4.1.12,02010R1089-20231119
+DesignatedPoint,hr,Određena točka,7.4.1.13,02010R1089-20231119
+ElementLength,hr,Element duljine,7.4.1.14,02010R1089-20231119
+ElementWidth,hr,Element širine,7.4.1.15,02010R1089-20231119
+FieldElevation,hr,Nadmorska visina aerodroma,7.4.1.16,02010R1089-20231119
+InstrumentApproachProcedure,hr,Postupak instrumentalnog prilaza,7.4.1.17,02010R1089-20231119
+LowerAltitudeLimit,hr,Donja granica (nadmorske) visine,7.4.1.18,02010R1089-20231119
+Navaid,hr,Pomoć pri navigaciji,7.4.1.19,02010R1089-20231119
+ProcedureLink,hr,Dionica postupanja,7.4.1.20,02010R1089-20231119
+RunwayArea,hr,Područje uzletno sletne staze,7.4.1.21,02010R1089-20231119
+RunwayCentrelinePoint,hr,Točka središnje linije uzletno-sletne staze,7.4.1.22,02010R1089-20231119
+StandardInstrumentArrival,hr,Standardni instrumentalni dolazak,7.4.1.23,02010R1089-20231119
+StandardInstrumentDeparture,hr,Standardni instrumentalni odlazak,7.4.1.24,02010R1089-20231119
+SurfaceComposition,hr,Sastav površine,7.4.1.25,02010R1089-20231119
+TaxiwayArea,hr,Područje vozne (rulne) staze,7.4.1.26,02010R1089-20231119
+TouchDownLiftOff,hr,Područje slijetanja i uzlijetanja,7.4.1.27,02010R1089-20231119
+UpperAltitudeLimit,hr,Gornja granica nadmorske visine,7.4.1.28,02010R1089-20231119
+UseRestriction,hr,Ograničenje uporabe,7.4.1.29,02010R1089-20231119
+AerodromeCategoryValue,hr,Kategorija aerodroma,7.4.2.1,02010R1089-20231119
+AerodromeTypeValue,hr,Vrsta aerodroma,7.4.2.2,02010R1089-20231119
+AirRouteLinkClassValue,hr,Razred dionice zračne rute,7.4.2.3,02010R1089-20231119
+AirRouteTypeValue,hr,Vrsta zračne rute,7.4.2.4,02010R1089-20231119
+AirUseRestrictionValue,hr,Ograničenje zračne uporabe,7.4.2.5,02010R1089-20231119
+AirspaceAreaTypeValue,hr,Vrsta područja zračnog prostora,7.4.2.6,02010R1089-20231119
+NavaidTypeValue,hr,Vrsta pomoći pri navigaciji,7.4.2.7,02010R1089-20231119
+PointRoleValue,hr,Uloga točke,7.4.2.8,02010R1089-20231119
+RunwayTypeValue,hr,Vrsta uzletno-sletne staze,7.4.2.9,02010R1089-20231119
+SurfaceCompositionValue,hr,Sastav površine,7.4.2.10,02010R1089-20231119
+CablewayLink,hr,Dionica žičara,7.5.1.1,02010R1089-20231119
+CablewayLinkSequence,hr,Niz dionica žičara,7.5.1.2,02010R1089-20231119
+CablewayLinkSet,hr,Skup dionica žičara,7.5.1.3,02010R1089-20231119
+CablewayNode,hr,Čvor žičare,7.5.1.4,02010R1089-20231119
+CablewayTypeValue,hr,Vrsta žičare,7.5.2.1,02010R1089-20231119
+DesignSpeed,hr,Projektirana brzina,7.6.1.1,02010R1089-20231119
+NominalTrackGauge,hr,Nominalna širina kolosijeka,7.6.1.2,02010R1089-20231119
+NumberOfTracks,hr,Broj kolosijeka,7.6.1.3,02010R1089-20231119
+RailwayArea,hr,Područje željeznice,7.6.1.4,02010R1089-20231119
+RailwayElectrification,hr,Elektrifikacija željeznice,7.6.1.5,02010R1089-20231119
+RailwayLine,hr,Željeznička pruga,7.6.1.6,02010R1089-20231119
+RailwayLink,hr,Željeznička dionica,7.6.1.7,02010R1089-20231119
+RailwayLinkSequence,hr,Niz željezničkih dionica,7.6.1.8,02010R1089-20231119
+RailwayNode,hr,Željeznički čvor,7.6.1.9,02010R1089-20231119
+RailwayStationArea,hr,Područje željezničkog kolodvora,7.6.1.10,02010R1089-20231119
+RailwayStationCode,hr,Oznaka željezničkog kolodvora,7.6.1.11,02010R1089-20231119
+RailwayStationNode,hr,Čvor željezničkog kolodvora,7.6.1.12,02010R1089-20231119
+RailwayType,hr,Vrsta željeznice,7.6.1.13,02010R1089-20231119
+RailwayUse,hr,Uporaba željeznice,7.6.1.14,02010R1089-20231119
+RailwayYardArea,hr,Područje ranžirnog kolodvora,7.6.1.15,02010R1089-20231119
+RailwayYardNode,hr,Čvor ranžirnog kolodvora,7.6.1.16,02010R1089-20231119
+FormOfRailwayNodeValue,hr,Oblik željezničkog čvora,7.6.3.1,02010R1089-20231119
+RailwayTypeValue,hr,Vrsta željeznice,7.6.3.2,02010R1089-20231119
+RailwayUseValue,hr,Uporaba željeznice,7.6.3.3,02010R1089-20231119
+MinMaxTrackValue,hr,Najmanji ili najveći broj kolosijeka,7.6.3.4,02010R1089-20231119
+TrackGaugeCategoryValue,hr,Kategorija širine kolosijeka,7.6.3.5,02010R1089-20231119
+ERoad,hr,Europska cesta,7.7.1.1,02010R1089-20231119
+FormOfWay,hr,Oblik puta,7.7.1.2,02010R1089-20231119
+FunctionalRoadClass,hr,Funkcionalni razred ceste,7.7.1.3,02010R1089-20231119
+NumberOfLanes,hr,Broj prometnih trakova,7.7.1.4,02010R1089-20231119
+Road,hr,Cesta,7.7.1.5,02010R1089-20231119
+RoadArea,hr,Cestovno područje,7.7.1.6,02010R1089-20231119
+RoadLink,hr,Cestovna dionica,7.7.1.7,02010R1089-20231119
+RoadLinkSequence,hr,Niz cestovnih dionica,7.7.1.8,02010R1089-20231119
+RoadName,hr,Naziv ceste,7.7.1.9,02010R1089-20231119
+RoadNode,hr,Cestovni čvor,7.7.1.10,02010R1089-20231119
+RoadServiceArea,hr,Odmorište uz cestu,7.7.1.11,02010R1089-20231119
+RoadServiceType,hr,Vrsta usluge uz cestu,7.7.1.12,02010R1089-20231119
+RoadSurfaceCategory,hr,Kategorija cestovne površine,7.7.1.13,02010R1089-20231119
+RoadWidth,hr,Širina ceste,7.7.1.14,02010R1089-20231119
+SpeedLimit,hr,Ograničenje brzine,7.7.1.15,02010R1089-20231119
+VehicleTrafficArea,hr,Kolnik,7.7.1.16,02010R1089-20231119
+AreaConditionValue,hr,Lokalni uvjet,7.7.3.1,02010R1089-20231119
+FormOfRoadNodeValue,hr,Oblik cestovnog čvora,7.7.3.2,02010R1089-20231119
+FormOfWayValue,hr,Oblik ceste,7.7.3.3,02010R1089-20231119
+RoadPartValue,hr,Dio ceste,7.7.3.4,02010R1089-20231119
+RoadServiceTypeValue,hr,Vrsta odmorišta uz cestu,7.7.3.5,02010R1089-20231119
+RoadSurfaceCategoryValue,hr,Kategorija cestovne površine,7.7.3.6,02010R1089-20231119
+ServiceFacilityValue,hr,Usluge na odmorištu,7.7.3.7,02010R1089-20231119
+SpeedLimitSourceValue,hr,Izvor ograničenja brzine,7.7.3.8,02010R1089-20231119
+VehicleTypeValue,hr,Vrsta vozila,7.7.3.9,02010R1089-20231119
+WeatherConditionValue,hr,Vremenski uvjet,7.7.3.10,02010R1089-20231119
+FunctionalRoadClassValue,hr,Funkcionalni razred ceste,7.7.3.11,02010R1089-20231119
+MinMaxLaneValue,hr,Najmanji ili najveći broj trakova,7.7.3.12,02010R1089-20231119
+SpeedLimitMinMaxValue,hr,Vrsta ograničenja brzine,7.7.3.13,02010R1089-20231119
+Beacon,hr,Svjetionik,7.8.1.1,02010R1089-20231119
+Buoy,hr,Plutača,7.8.1.2,02010R1089-20231119
+CEMTClass,hr,Razred CEMT,7.8.1.3,02010R1089-20231119
+ConditionOfWaterFacility,hr,Stanje vodnog objekta,7.8.1.4,02010R1089-20231119
+FairwayArea,hr,Područje plovnog puta,7.8.1.5,02010R1089-20231119
+FerryCrossing,hr,Trajektna veza,7.8.1.6,02010R1089-20231119
+FerryUse,hr,Uporaba trajekta,7.8.1.7,02010R1089-20231119
+InlandWaterway,hr,Unutarnji vodni put,7.8.1.8,02010R1089-20231119
+MarineWaterway,hr,Pomorski vodni put,7.8.1.9,02010R1089-20231119
+PortArea,hr,Pristanišno područje,7.8.1.10,02010R1089-20231119
+PortNode,hr,Pristanišni čvor,7.8.1.11,02010R1089-20231119
+RestrictionForWaterVehicles,hr,Ograničenje za plovila,7.8.1.12,02010R1089-20231119
+TrafficSeparationScheme,hr,Shema odvojene plovidbe,7.8.1.13,02010R1089-20231119
+TrafficSeparationSchemeArea,hr,Područje sheme odvojene plovidbe,7.8.1.14,02010R1089-20231119
+TrafficSeparationSchemeCrossing,hr,Prijelaz sheme odvojene plovidbe,7.8.1.15,02010R1089-20231119
+TrafficSeparationSchemeLane,hr,Put sheme odvojene plovidbe,7.8.1.16,02010R1089-20231119
+TrafficSeparationSchemeRoundabout,hr,Kružni tok sheme odvojene plovidbe,7.8.1.17,02010R1089-20231119
+TrafficSeparationSchemeSeparator,hr,Separator sheme odvojene plovidbe,7.8.1.18,02010R1089-20231119
+WaterLinkSequence,hr,Niz vodnih dionica,7.8.1.19,02010R1089-20231119
+WaterNode,hr,Vodni čvor,7.8.1.20,02010R1089-20231119
+WaterTrafficFlowDirection,hr,Smjer toka vodnog prometa,7.8.1.21,02010R1089-20231119
+Waterway,hr,Plovni put,7.8.1.22,02010R1089-20231119
+WaterwayLink,hr,Dionica plovnog puta,7.8.1.23,02010R1089-20231119
+WaterwayNode,hr,Čvor plovnog puta,7.8.1.24,02010R1089-20231119
+FerryUseValue,hr,Uporaba trajekta,7.8.3.1,02010R1089-20231119
+FormOfWaterwayNodeValue,hr,Oblik čvora plovnog puta,7.8.3.2,02010R1089-20231119
+CEMTClassValue,hr,Razred CEMT,7.8.3.3,02010R1089-20231119
+HydroObject,hr,Hidrografski objekt,8.3.1.1,02010R1089-20231119
+HydroIdentifier,hr,Hidrografski identifikator,8.3.2.1,02010R1089-20231119
+HydroNode,hr,Hidrografski čvor,8.4.1.1,02010R1089-20231119
+WatercourseLink,hr,Dionica vodotoka,8.4.1.2,02010R1089-20231119
+WatercourseLinkSequence,hr,Niz dionica vodotoka,8.4.1.3,02010R1089-20231119
+WatercourseSeparatedCrossing,hr,Izvanrazinski prijelaz vodotoka,8.4.1.4,02010R1089-20231119
+HydroNodeCategoryValue,hr,Kategorija hidrografskog čvora,8.4.2.1,02010R1089-20231119
+Crossing,hr,Prijelaz,8.5.1.1,02010R1089-20231119
+DamOrWeir,hr,Brana,8.5.1.2,02010R1089-20231119
+DrainageBasin,hr,Slivni bazen,8.5.1.3,02010R1089-20231119
+Embankment,hr,Obala,8.5.1.4,02010R1089-20231119
+Falls,hr,Slap,8.5.1.5,02010R1089-20231119
+FluvialPoint,hr,Točka vodnog toka,8.5.1.6,02010R1089-20231119
+Ford,hr,Gaz,8.5.1.7,02010R1089-20231119
+HydroPointOfInterest,hr,Hidrografska važna točka,8.5.1.8,02010R1089-20231119
+LandWaterBoundary,hr,Granica kopno-voda,8.5.1.11,02010R1089-20231119
+Lock,hr,Ustava,8.5.1.12,02010R1089-20231119
+ManMadeObject,hr,Umjetni objekt,8.5.1.13,02010R1089-20231119
+Rapids,hr,Brzaci,8.5.1.17,02010R1089-20231119
+RiverBasin,hr,Riječni sliv,8.5.1.18,02010R1089-20231119
+Shore,hr,Obala,8.5.1.19,02010R1089-20231119
+ShorelineConstruction,hr,Obalna konstrukcija,8.5.1.20,02010R1089-20231119
+Sluice,hr,Regulacijski kanal,8.5.1.21,02010R1089-20231119
+StandingWater,hr,Voda stajaćica,8.5.1.22,02010R1089-20231119
+SurfaceWater,hr,Površinska voda,8.5.1.23,02010R1089-20231119
+Watercourse,hr,Vodotok,8.5.1.24,02010R1089-20231119
+Wetland,hr,Močvarno tlo,8.5.1.25,02010R1089-20231119
+HydroOrderCode,hr,Hidrografska oznaka razine,8.5.2.1,02010R1089-20231119
+WidthRange,hr,Raspon širine,8.5.2.2,02010R1089-20231119
+CrossingTypeValue,hr,Vrsta prijelaza,8.5.4.1,02010R1089-20231119
+HydrologicalPersistenceValue,hr,Hidrološka postojanost,8.5.4.2,02010R1089-20231119
+ShoreTypeValue,hr,Vrsta obale,8.5.4.4,02010R1089-20231119
+WaterLevelValue,hr,Razina vode,8.5.4.5,02010R1089-20231119
+OriginValue,hr,Izvor,8.5.4.6,02010R1089-20231119
+ProtectedSite,hr,Zaštićena područja,9.1.1,02010R1089-20231119
+DesignationType,hr,Vrsta oznake,9.2.1,02010R1089-20231119
+DesignationSchemeValue,hr,Shema oznaka,9.4.1,02010R1089-20231119
+DesignationValue,hr,Oznaka,9.4.2,02010R1089-20231119
+IUCNDesignationValue,hr,Oznaka IUCN,9.4.3,02010R1089-20231119
+NationalMonumentsRecordDesignationValue,hr,Oznaka područja na temelju Registra nacionalnih zaštićenih spomenika,9.4.4,02010R1089-20231119
+Natura2000DesignationValue,hr,Oznaka Natura2000,9.4.5,02010R1089-20231119
+RamsarDesignationValue,hr,Oznaka Ramsar,9.4.6,02010R1089-20231119
+UNESCOManAndBiosphereProgrammeDesignationValue,hr,Oznaka prema programu Unesco-a „Čovjek i biosfera”,9.4.7,02010R1089-20231119
+UNESCOWorldHeritageDesignationValue,hr,Oznaka prema programu Unesco-a „Svjetska baština”,9.4.8,02010R1089-20231119
+ProtectionClassificationValue,hr,Klasifikacija zaštite,9.4.9,02010R1089-20231119
+ElevationPropertyTypeValue,hr,Tip svojstva elevacije,1.3.1.1,02010R1089-20231119
+SurfaceTypeValue,hr,Tip površine,1.3.1.2,02010R1089-20231119
+ElevationGridCoverage,hr,Pokrivenost mrežom elevacije,1.4.1.1,02010R1089-20231119
+ElevationGridCoverage,hr,Agregacija pokrivenosti mrežom elevacije,1.4.2.1,02010R1089-20231119
+ElevationVectorObject,hr,Vektorski objekt elevacije,1.5.1.1,02010R1089-20231119
+SpotElevation,hr,Elevacija točke,1.5.1.2,02010R1089-20231119
+ContourLine,hr,Linija konture,1.5.1.3,02010R1089-20231119
+BreakLine,hr,Linija prekida,1.5.1.4,02010R1089-20231119
+VoidArea,hr,Prazno područje,1.5.1.5,02010R1089-20231119
+IsolatedArea,hr,Izolirano područje,1.5.1.6,02010R1089-20231119
+ChartDatum,hr,Osnovna linija dijagrama,1.5.2.1,02010R1089-20231119
+BreakLineTypeValue,hr,Tip linije prekida,1.5.4.1,02010R1089-20231119
+SpotElevationClassValue,hr,Klasifikacija elevacije točke,1.5.4.2,02010R1089-20231119
+SpotElevationTypeValue,hr,Tip elevacije točke,1.5.4.3,02010R1089-20231119
+ContourLineTypeValue,hr,Tip linije konture,1.5.4.4,02010R1089-20231119
+ElevationTIN,hr,Elevacija – TIN,1.6.1.1,02010R1089-20231119
+LandCoverNomenclature,hr,Nomenklatura pokrivenosti kopnom,2.3.1.1,02010R1089-20231119
+LandCoverClassValue,hr,Klasa pokrivenosti kopnom,2.3.2.1,02010R1089-20231119
+LandCoverDataset,hr,Skup podataka pokrivenosti kopnom,2.4.1.1,02010R1089-20231119
+LandCoverUnit,hr,Jedinica pokrivenosti kopnom,2.4.1.2,02010R1089-20231119
+LandCoverObservation,hr,Promatranje pokrivenosti kopnom,2.4.2.1,02010R1089-20231119
+LandCoverValue,hr,Pokrivenost kopnom,2.4.2.2,02010R1089-20231119
+LandCoverGridCoverage,hr,Pokrivenost kopnenog pokrova mrežom,2.5.1.1,02010R1089-20231119
+OrthoimageCoverage,hr,Pokrivenost ortofotografijom,3.2.1,02010R1089-20231119
+MosaicElement,hr,Element mozaika,3.2.2,02010R1089-20231119
+SingleMosaicElement,hr,Jedan element mozaika,3.2.3,02010R1089-20231119
+AggregatedMosaicElement,hr,Agregirani element mozaika,3.2.4,02010R1089-20231119
+OrthoimageAggregation,hr,Agregacija ortofotografije,3.3.1,02010R1089-20231119
+InterpolationMethodValue,hr,Metoda interpolacije,3.4.1,02010R1089-20231119
+Geology,hr,Geologija,4.2,02010R1089-20231119
+AnthropogenicGeomorphologicFeature,hr,Antropogena geomorfološka značajka,4.2.1.1,02010R1089-20231119
+Borehole,hr,Bušotina,4.2.1.2,02010R1089-20231119
+Fold,hr,Bora,4.2.1.3,02010R1089-20231119
+GeologicCollection,hr,Geološka zbirka,4.2.1.4,02010R1089-20231119
+GeologicEvent,hr,Geološki događaj,4.2.1.5,02010R1089-20231119
+GeologicFeature,hr,Geološka značajka,4.2.1.6,02010R1089-20231119
+GeologicStructure,hr,Geološka struktura,4.2.1.7,02010R1089-20231119
+GeologicUnit,hr,Geološka jedinica,4.2.1.8,02010R1089-20231119
+GeomorphologicFeature,hr,Geomorfološka značajka,4.2.1.9,02010R1089-20231119
+MappedFeature,hr,Kartirana značajka,4.2.1.10,02010R1089-20231119
+MappedInterval,hr,Kartirani interval,4.2.1.11,02010R1089-20231119
+NaturalGeomorphologicFeature,hr,Prirodna geomorfološka značajka,4.2.1.12,02010R1089-20231119
+ShearDisplacementStructure,hr,Struktura deformacije smicanjem,4.2.1.13,02010R1089-20231119
+CompositionPart,hr,Dio sastava,4.2.2.1,02010R1089-20231119
+ThematicClass,hr,Tematska klasa,4.2.2.2,02010R1089-20231119
+AnthropogenicGeomorphologicFeatureTypeValue,hr,Tip antropogene geomorfološke značajke,4.2.3.1,02010R1089-20231119
+BoreholePurposeValue,hr,Namjena bušotine,4.2.3.2,02010R1089-20231119
+CollectionTypeValue,hr,Tip zbirke,4.2.3.3,02010R1089-20231119
+CompositionPartRoleValue,hr,Uloga sastavnog dijela,4.2.3.4,02010R1089-20231119
+EventEnvironmentValue,hr,Okruženje događaja,4.2.3.5,02010R1089-20231119
+EventProcessValue,hr,Proces događaja,4.2.3.6,02010R1089-20231119
+FaultTypeValue,hr,Tip rasjeda,4.2.3.7,02010R1089-20231119
+FoldProfileTypeValue,hr,Tip profila bore,4.2.3.8,02010R1089-20231119
+GeochronologicEraValue,hr,Geokronološka era,4.2.3.9,02010R1089-20231119
+GeologicUnitTypeValue,hr,Tip geološke jedinice,4.2.3.10,02010R1089-20231119
+GeomorphologicActivityValue,hr,Geomorfološka aktivnost,4.2.3.11,02010R1089-20231119
+LithologyValue,hr,Litologija,4.2.3.12,02010R1089-20231119
+MappingFrameValue,hr,Okvir kartiranja,4.2.3.13,02010R1089-20231119
+NaturalGeomorphologicFeatureTypeValue,hr,Tip prirodne geomorfološke značajke,4.2.3.14,02010R1089-20231119
+ThematicClassValue,hr,Tematska klasa,4.2.3.15,02010R1089-20231119
+ThematicClassificationValue,hr,Tematska klasifikacija,4.2.3.16,02010R1089-20231119
+Campaign,hr,Kampanja,4.3.1.1,02010R1089-20231119
+GeophObject,hr,Geofizički objekt,4.3.1.2,02010R1089-20231119
+GeophMeasurement,hr,Geofizička mjerenja,4.3.1.3,02010R1089-20231119
+GeophObjectSet,hr,Skup geofizičkih objekata,4.3.1.4,02010R1089-20231119
+GeophProfile,hr,Geofizički profil,4.3.1.5,02010R1089-20231119
+GeophStation,hr,Geofizička stanica,4.3.1.6,02010R1089-20231119
+GeophSwath,hr,Geofizički prostor,4.3.1.7,02010R1089-20231119
+CampaignTypeValue,hr,Tip kampanje,4.3.2.1,02010R1089-20231119
+NetworkNameValue,hr,Naziv mreže,4.3.2.2,02010R1089-20231119
+PlatformTypeValue,hr,Tip platforme,4.3.2.3,02010R1089-20231119
+ProfileTypeValue,hr,Tip profila,4.3.2.4,02010R1089-20231119
+StationRankValue,hr,Rang stanice,4.3.2.5,02010R1089-20231119
+StationTypeValue,hr,Tip stanice,4.3.2.6,02010R1089-20231119
+SurveyTypeValue,hr,Tip snimanja,4.3.2.7,02010R1089-20231119
+SwathTypeValue,hr,Tip premjerenog traka ( swatha ),4.3.2.8,02010R1089-20231119
+Hydrogeology,hr,Hidrogeologija,4.4,02010R1089-20231119
+ActiveWell,hr,Aktivna bušotina,4.4.1.1,02010R1089-20231119
+Aquiclude,hr,Djelomično vodonepropusni sloj,4.4.1.2,02010R1089-20231119
+Aquifer,hr,Vodonosni sloj,4.4.1.3,02010R1089-20231119
+AquiferSystem,hr,Vodeni sustav,4.4.1.4,02010R1089-20231119
+Aquitard,hr,Propusni granični sloj vodonosnog horizonta,4.4.1.5,02010R1089-20231119
+GroundWaterBody,hr,Tijelo podzemne vode,4.4.1.6,02010R1089-20231119
+HydrogeologicalObject,hr,Hidrogeološki objekt,4.4.1.7,02010R1089-20231119
+HydrogeologicalObjectManMade,hr,Izgrađeni hidrogeološki objekt,4.4.1.8,02010R1089-20231119
+HydrogeologicalObjectNatural,hr,Prirodni hidrogeološki objekt,4.4.1.9,02010R1089-20231119
+HydrogeologicalUnit,hr,Hidrogeološka jedinica,4.4.1.10,02010R1089-20231119
+HydrogeologicalSurface,hr,Hidrogeološka površina,4.4.2.1,02010R1089-20231119
+PiezometricState,hr,Piezometrijsko stanje,4.4.2.2,02010R1089-20231119
+QuantityValue,hr,Vrijednost količine,4.4.2.3,02010R1089-20231119
+ActiveWellTypeValue,hr,Tip aktivne bušotine,4.4.3.1,02010R1089-20231119
+AquiferMediaTypeValue,hr,Tip medija vodonosnog sloja,4.4.3.2,02010R1089-20231119
+AquiferTypeValue,hr,Tip vodonosnog sloja,4.4.3.3,02010R1089-20231119
+ConditionOfGroundwaterValue,hr,Stanje podzemne vode,4.4.3.4,02010R1089-20231119
+HydroGeochemicalRockTypeValue,hr,Tip hidrogeokemijske stijene,4.4.3.5,02010R1089-20231119
+NaturalObjectTypeValue,hr,Tip prirodnog objekta,4.4.3.6,02010R1089-20231119
+StatusCodeTypeValue,hr,Tip koda statusa,4.4.3.7,02010R1089-20231119
+WaterPersistenceValue,hr,Postojanost vode,4.4.3.8,02010R1089-20231119
+WaterSalinityValue,hr,Salinitet vode,4.4.3.9,02010R1089-20231119
+StatisticalUnit,hr,Statistička jedinica,1.2.1.1,02010R1089-20231119
+VectorStatisticalUnit,hr,Statistička jedinica vektora,1.3.1.1,02010R1089-20231119
+AreaStatisticalUnit,hr,Statistička jedinica površine,1.3.1.2,02010R1089-20231119
+StatisticalTessellation,hr,Statistička teselacija,1.3.1.3,02010R1089-20231119
+Evolution,hr,Evolucija,1.3.1.4,02010R1089-20231119
+VectorStatisticalUnitGeometry,hr,Geometrija statističke jedinice vektora,1.3.2.1,02010R1089-20231119
+GeometryDescriptor,hr,Geometrijski deskriptor,1.3.2.2,02010R1089-20231119
+GeometryTypeValue,hr,Tip geometrije,1.3.3.1,02010R1089-20231119
+EvolutionTypeValue,hr,Tip evolucije,1.3.3.2,02010R1089-20231119
+StatisticalUnitTypeValue,hr,Tip statističke jedinice,1.3.3.3,02010R1089-20231119
+StatisticalGridCell,hr,Ćelija statističke mreže,1.4.1.1,02010R1089-20231119
+StatisticalGrid,hr,Statistička mreža,1.4.1.2,02010R1089-20231119
+GridPosition,hr,Položaj mreže,1.4.2.1,02010R1089-20231119
+StatisticalGridResolution,hr,Razlučivost statističke mreže,1.4.2.2,02010R1089-20231119
+AbstractConstruction,hr,Apstraktna konstrukcija,2.3.1.1,02010R1089-20231119
+AbstractBuilding,hr,Apstraktni građevinski objekt,2.3.1.2,02010R1089-20231119
+Building,hr,Građevinski objekt,2.3.1.3,02010R1089-20231119
+BuildingPart,hr,Dio građevinskog objekta,2.3.1.4,02010R1089-20231119
+CurrentUse,hr,Trenutačna namjena,2.3.2.1,02010R1089-20231119
+DateOfEvent,hr,Datum događaja,2.3.2.2,02010R1089-20231119
+Elevation,hr,Elevacija,2.3.2.3,02010R1089-20231119
+ExternalReference,hr,Vanjska referenca,2.3.2.4,02010R1089-20231119
+HeightAboveGround,hr,Visina iznad zemlje,2.3.2.5,02010R1089-20231119
+BuildingGeometry2D,hr,2D geometrija građevinskog objekta,2.3.2.6,02010R1089-20231119
+BuildingNatureValue,hr,Priroda građevinskog objekta,2.3.3.1,02010R1089-20231119
+ConditionOfConstructionValue,hr,Stanje konstrukcije,2.3.3.2,02010R1089-20231119
+CurrentUseValue,hr,Trenutačna namjena,2.3.3.3,02010R1089-20231119
+ElevationReferenceValue,hr,Referenca elevacije,2.3.3.4,02010R1089-20231119
+HeightStatusValue,hr,Status visine,2.3.3.5,02010R1089-20231119
+HorizontalGeometryReferenceValue,hr,Referenca horizontalne geometrije,2.3.3.6,02010R1089-20231119
+BuildingGeometry3DLoD,hr,3D geometrija građevinskog objekta LoD,2.5.2.1,02010R1089-20231119
+BuildingGeometry3DLoD1,hr,3D geometrija građevinskog objekta LoD1,2.5.2.2,02010R1089-20231119
+BuildingGeometry3DLoD2,hr,3D geometrija građevinskog objekta LoD2,2.5.2.3,02010R1089-20231119
+DerivedSoilProfile,hr,Izvedeni profil tla,3.1.1,02010R1089-20231119
+ObservedSoilProfile,hr,Promatrani profil tla,3.1.2,02010R1089-20231119
+ProfileElement,hr,Element profila,3.1.3,02010R1089-20231119
+SoilBody,hr,Tijelo tla,3.1.4,02010R1089-20231119
+SoilDerivedObject,hr,Izvedeni objekt tla,3.1.5,02010R1089-20231119
+SoilHorizon,hr,Horizont tla,3.1.6,02010R1089-20231119
+SoilLayer,hr,Sloj tla,3.1.7,02010R1089-20231119
+SoilPlot,hr,Parcela tla,3.1.8,02010R1089-20231119
+SoilProfile,hr,Profil tla,3.1.9,02010R1089-20231119
+SoilSite,hr,Lokacija tla,3.1.10,02010R1089-20231119
+SoilThemeCoverage,hr,Pokrivenost temom tla,3.1.11,02010R1089-20231119
+SoilThemeDescriptiveCoverage,hr,Opisna pokrivenost teme tla,3.1.12,02010R1089-20231119
+DerivedProfilePresenceInSoilBody,hr,Izvedena prisutnost profila u tijelu tla,3.2.1,02010R1089-20231119
+FAOHorizonNotationType,hr,Tip FAO sustava bilježenja horizonta,3.2.2,02010R1089-20231119
+OtherHorizonNotationType,hr,Ostali tipovi sustava bilježenja horizonta,3.2.3,02010R1089-20231119
+OtherSoilNameType,hr,Drugi tip naziva tla,3.2.4,02010R1089-20231119
+ParticleSizeFractionType,hr,Tip frakcije veličine čestice,3.2.5,02010R1089-20231119
+RangeType,hr,Tip raspona,3.2.6,02010R1089-20231119
+SoilThemeDescriptiveParameterType,hr,Tip opisnog parametra teme tla,3.2.7,02010R1089-20231119
+SoilThemeParameterType,hr,Tip parametra teme tla,3.2.8,02010R1089-20231119
+WRBQualifierGroupType,hr,Tip grupe WRB kvalifikatora,3.2.9,02010R1089-20231119
+WRBSoilNameType,hr,WRB tip naziva tla,3.2.10,02010R1089-20231119
+FAOHorizonMasterValue,hr,Glavne oznake horizonta prema klasifikaciji FAO-a,3.3.1,02010R1089-20231119
+FAOHorizonSubordinateValue,hr,Oznake horizonta niže razine prema klasifikaciji FAO-a,3.3.2,02010R1089-20231119
+FAOPrimeValue,hr,FAO prim,3.3.3,02010R1089-20231119
+OtherSoilNameTypeValue,hr,Drugi tip naziva tla,3.3.5,02010R1089-20231119
+LayerGenesisProcessStateValue,hr,Stanje procesa geneze sloja,3.3.6,02010R1089-20231119
+LayerTypeValue,hr,Tip sloja,3.3.7,02010R1089-20231119
+ProfileElementParameterNameValue,hr,Naziv parametra elementa profila,3.3.8,02010R1089-20231119
+SoilDerivedObjectParameterNameValue,hr,Naziv parametra izvedenog iz tla,3.3.9,02010R1089-20231119
+SoilInvestigationPurposeValue,hr,Svrha istraživanja tla,3.3.10,02010R1089-20231119
+SoilPlotTypeValue,hr,Tip parcele tla,3.3.11,02010R1089-20231119
+SoilProfileParameterNameValue,hr,Naziv parametra profila tla,3.3.12,02010R1089-20231119
+SoilSiteParameterNameValue,hr,Naziv parametra lokacije tla,3.3.13,02010R1089-20231119
+WRBQualifierPlaceValue,hr,Mjesto WBR kvalifikatora,3.3.14,02010R1089-20231119
+WRBQualifierValue,hr,WRB kvalifikatori,3.3.15,02010R1089-20231119
+WRBReferenceSoilGroupValue,hr,WRB referentna grupa tla (RSG),3.3.16,02010R1089-20231119
+WRBSpecifierValue,hr,WRB specifikatori,3.3.17,02010R1089-20231119
+HILUCSPercentage,hr,HILUCS postotak,4.3.1.1,02010R1089-20231119
+HILUCSPresence,hr,HILUCS prisutnost,4.3.1.2,02010R1089-20231119
+SpecificPercentage,hr,Određeni postotak,4.3.1.3,02010R1089-20231119
+SpecificPresence,hr,Određena prisutnost,4.3.1.4,02010R1089-20231119
+HILUCSValue,hr,HILUCS,4.3.2.1,02010R1089-20231119
+LandUseClassificationValue,hr,Klasifikacija uporabe zemlje,4.3.2.2,02010R1089-20231119
+ExistingLandUseDataSet,hr,Skup podataka postojeće uporabe zemlje,4.4.1.1,02010R1089-20231119
+ExistingLandUseObject,hr,Objekt postojeće uporabe zemlje,4.4.1.2,02010R1089-20231119
+ExistingLandUseGrid,hr,Mreža postojeće uporabe zemlje,4.5.1.1,02010R1089-20231119
+ExistingLandUseSample,hr,Uzorak postojeće uporabe zemlje,4.6.1.1,02010R1089-20231119
+SampledExistingLandUseDataSet,hr,Skup podataka uzorkovane postojeće uporabe zemlje,4.6.1.2,02010R1089-20231119
+OfficialDocumentation,hr,Službena dokumentacija,4.7.1.1,02010R1089-20231119
+SpatialPlan,hr,Prostorni plan,4.7.1.2,02010R1089-20231119
+SupplementaryRegulation,hr,Dopunska uredba,4.7.1.3,02010R1089-20231119
+ZoningElement,hr,Element zonalnosti,4.7.1.4,02010R1089-20231119
+BackgroundMapValue,hr,Pozadinska karta,4.7.2.1,02010R1089-20231119
+DimensioningIndicationCharacterValue,hr,Označavanje dimenzioniranja znakovima,4.7.2.2,02010R1089-20231119
+DimensioningIndicationIntegerValue,hr,Označavanje dimenzioniranja cijelim brojevima,4.7.2.3,02010R1089-20231119
+DimensioningIndicationMeasureValue,hr,Označavanje dimenzioniranja mjerama,4.7.2.4,02010R1089-20231119
+DimensioningIndicationRealValue,hr,Označavanje dimenzioniranja realnim vrijednostima,4.7.2.5,02010R1089-20231119
+DimensioningIndicationValue,hr,Označavanje dimenzioniranja,4.7.2.6,02010R1089-20231119
+OrdinanceValue,hr,Pravilnik,4.7.2.7,02010R1089-20231119
+LevelOfSpatialPlanValue,hr,Razina prostornog plana,4.7.3.1,02010R1089-20231119
+ProcessStepGeneralValue,hr,Opći korak procesa,4.7.3.2,02010R1089-20231119
+RegulationNatureValue,hr,Pravna priroda propisa,4.7.3.3,02010R1089-20231119
+PlanTypeNameValue,hr,Naziv tipa plana,4.7.3.4,02010R1089-20231119
+SpecificSupplementaryRegulationValue,hr,Određeni dopunski propis,4.7.3.5,02010R1089-20231119
+SupplementaryRegulationValue,hr,Dopunski propisi,4.7.3.6,02010R1089-20231119
+HealthStatisticalData,hr,Statistički podaci o zdravlju,5.1.1,02010R1089-20231119
+Biomarker,hr,Biomarker,5.1.2,02010R1089-20231119
+Disease,hr,Bolest,5.1.3,02010R1089-20231119
+GeneralHealthStatistics,hr,Opća zdravstvena statistika,5.1.4,02010R1089-20231119
+HealthServicesStatistic,hr,Statistički podaci za zdravstvene usluge,5.1.5,02010R1089-20231119
+EnvHealthDeterminantMeasure,hr,Mjera odrednice zdravlja okoliša,5.1.6,02010R1089-20231119
+EnvHealthDeterminantStatisticalData,hr,Statistički podaci odrednice ekološkog zdravlja Data,5.1.7,02010R1089-20231119
+Age,hr,Dob,5.2.1,02010R1089-20231119
+AgeRangeType,hr,Raspon dobi,5.2.2,02010R1089-20231119
+BiomarkerStatisticalParameterType,hr,Statistički parametar biomarkera,5.2.3,02010R1089-20231119
+BiomarkerThematicMetadata,hr,Tematski metapodaci biomarkera,5.2.4,02010R1089-20231119
+BiomarkerType,hr,Tip biomarkera,5.2.5,02010R1089-20231119
+DiseaseMeasure,hr,Mjera bolesti,5.2.6,02010R1089-20231119
+ReferencePeriodType,hr,Referentno razdoblje,5.2.7,02010R1089-20231119
+CODValue,hr,Uzrok smrti,5.3.1,02010R1089-20231119
+ChemicalValue,hr,Kemikalija,5.3.2,02010R1089-20231119
+ComponentTypeValue,hr,Tip komponente zdravlje okoliša,5.3.3,02010R1089-20231119
+DiseaseMeasureTypeValue,hr,Tip mjere bolesti,5.3.4,02010R1089-20231119
+EnvHealthDeterminantTypeValue,hr,Tip odrednice zdravlja okoliša,5.3.5,02010R1089-20231119
+GeneralHealthTypeValue,hr,Tip općeg zdravlja,5.3.6,02010R1089-20231119
+HealthServicesTypeValue,hr,Tip zdravstvene usluge,5.3.7,02010R1089-20231119
+ICDValue,hr,Međunarodna klasifikacija bolesti,5.3.8,02010R1089-20231119
+MatrixValue,hr,Matrica,5.3.9,02010R1089-20231119
+MediaTypeValue,hr,Vrsta medija za određivanje zdravlja okoliša,5.3.10,02010R1089-20231119
+NoiseSourceTypeValue,hr,Tip izvora buke,5.3.11,02010R1089-20231119
+StatisticalAggregationMethodValue,hr,Statistička metoda agregacije,5.3.12,02010R1089-20231119
+UtilityNetwork,hr,Komunalna mreža,6.2.1.1,02010R1089-20231119
+UtilityNetworkElement,hr,Element komunalne mreže,6.2.1.2,02010R1089-20231119
+UtilityLinkSet,hr,Skup komunalnih veza,6.2.1.3,02010R1089-20231119
+UtilityLink,hr,Komunalna veza,6.2.1.4,02010R1089-20231119
+UtilityLinkSequence,hr,Skup komunalnih veza,6.2.1.5,02010R1089-20231119
+UtilityNode,hr,Komunalni čvor,6.2.1.6,02010R1089-20231119
+UtilityNodeContainer,hr,Spremnik komunalnog čvora,6.2.1.7,02010R1089-20231119
+Appurtenance,hr,Dodatna oprema,6.2.1.8,02010R1089-20231119
+Cabinet,hr,Ormar,6.2.1.9,02010R1089-20231119
+Cable,hr,Kabel,6.2.1.10,02010R1089-20231119
+Duct,hr,Kanalica,6.2.1.11,02010R1089-20231119
+Manhole,hr,Kanalizacijski otvor,6.2.1.12,02010R1089-20231119
+Pipe,hr,Cijev,6.2.1.13,02010R1089-20231119
+Pole,hr,Šipka,6.2.1.14,02010R1089-20231119
+Tower,hr,Toranj,6.2.1.15,02010R1089-20231119
+AppurtenanceTypeValue,hr,Tip dodatne opreme,6.2.2.1,02010R1089-20231119
+SpecificAppurtenanceTypeValue,hr,Tip specifične dodatne opreme,6.2.2.2,02010R1089-20231119
+UtilityDeliveryTypeValue,hr,Tip komunalne dobave,6.2.2.3,02010R1089-20231119
+UtilityNetworkTypeValue,hr,Tip komunalne mreže,6.2.2.4,02010R1089-20231119
+WarningTypeValue,hr,Tip upozorenja,6.2.2.5,02010R1089-20231119
+ElectricityCable,hr,Električni kabel,6.3.1.1,02010R1089-20231119
+ElectricityAppurtenanceTypeValue,hr,Tip električne dodatne opreme,6.3.2.1,02010R1089-20231119
+OilGasChemicalsPipe,hr,"Nafta, Plina i Cijev za kemijske tvari",6.4.1.1,02010R1089-20231119
+OilGasChemicalsAppurtenanceTypeValue,hr,"Tip naftne, plinske i kemijske dodatne opreme",6.4.2.1,02010R1089-20231119
+OilGasChemicalsProductTypeValue,hr,"Tip naftnog, plinskog i kemijskog proizvoda",6.4.2.2,02010R1089-20231119
+SewerPipe,hr,Kanalizacijska cijev,6.5.1.1,02010R1089-20231119
+SewerAppurtenanceTypeValue,hr,Tip kanalizacijske dodatne opreme,6.5.2.1,02010R1089-20231119
+SewerWaterTypeValue,hr,Tip kanalizacijske vode,6.5.2.2,02010R1089-20231119
+ThermalPipe,hr,Toplinska cijev,6.6.1.1,02010R1089-20231119
+ThermalAppurtenanceTypeValue,hr,Tip toplinske dodatne opreme,6.6.2.1,02010R1089-20231119
+ThermalProductTypeValue,hr,Tip toplinskog proizvoda,6.6.2.2,02010R1089-20231119
+WaterPipe,hr,Vodovodna cijev,6.7.1.1,02010R1089-20231119
+WaterAppurtenanceTypeValue,hr,Tip vodovodne dodatne opreme,6.7.2.1,02010R1089-20231119
+WaterTypeValue,hr,Tip vode,6.7.2.2,02010R1089-20231119
+EnvironmentalManagementFacility,hr,Ustanova za upravljanje okolišem,6.8.1.1,02010R1089-20231119
+EnvironmentalManagementFacilityTypeValue,hr,Klasifikacija ustanova za okoliš,6.8.2.1,02010R1089-20231119
+GovernmentalService,hr,Vladine usluge,6.9.1.1,02010R1089-20231119
+AreaOfResponsibilityType,hr,Tip Područje odgovornosti,6.9.2.1,02010R1089-20231119
+ServiceLocationType,hr,Lokacija usluge,6.9.2.2,02010R1089-20231119
+ServiceTypeValue,hr,Tip usluge,6.9.3.1,02010R1089-20231119
+AbstractMonitoringFeature,hr,Apstraktna značajka praćenja,7.1.1,02010R1089-20231119
+AbstractMonitoringObject,hr,Apstraktni objekt praćenja,7.1.2,02010R1089-20231119
+EnvironmentalMonitoringActivity,hr,Djelatnost praćenja okoliša,7.1.3,02010R1089-20231119
+EnvironmentalMonitoringFacility,hr,Ustanova za praćenje okoliša,7.1.4,02010R1089-20231119
+EnvironmentalMonitoringNetwork,hr,Mreža za praćenje okoliša,7.1.5,02010R1089-20231119
+EnvironmentalMonitoringProgramme,hr,Program praćenja okoliša,7.1.6,02010R1089-20231119
+ObservingCapability,hr,Sposobnost praćenja,7.1.7,02010R1089-20231119
+AnyDomainLink,hr,Bilo koja veza relevantna za domenu,7.2.1,02010R1089-20231119
+Hierarchy,hr,Hijerarhija,7.2.2,02010R1089-20231119
+NetworkFacility,hr,Ustanova mreže,7.2.3,02010R1089-20231119
+ReportToLegalAct,hr,Izvješće pravnom aktu,7.2.4,02010R1089-20231119
+MeasurementRegimeValue,hr,Režim mjerenja,7.3.1,02010R1089-20231119
+MediaValue,hr,Medij,7.3.2,02010R1089-20231119
+ProcessTypeValue,hr,Tip procesa,7.3.3,02010R1089-20231119
+PurposeOfCollectionValue,hr,Svrha prikupljanja,7.3.4,02010R1089-20231119
+ResultAcquisitionSourceValue,hr,Izvor rezultirajućeg snimanja,7.3.5,02010R1089-20231119
+ResultNatureValue,hr,Priroda rezultata,7.3.6,02010R1089-20231119
+SpecialisedEMFTypeValue,hr,Specijalizirani tip EMF,7.3.7,02010R1089-20231119
+ProductionFacility,hr,Proizvodno postrojenje,8.2.1,02010R1089-20231119
+ProductionInstallation,hr,Proizvodna instalacija,8.2.2,02010R1089-20231119
+ProductionInstallationPart,hr,Dio proizvodne instalacije,8.2.3,02010R1089-20231119
+ProductionSite,hr,Proizvodna lokacija,8.2.4,02010R1089-20231119
+ProductionPlot,hr,Proizvodna čestica,8.2.5,02010R1089-20231119
+ProductionBuilding,hr,Proizvodni građevinski objekt,8.2.6,02010R1089-20231119
+StatusType,hr,Tip statusa,8.3.1,02010R1089-20231119
+PollutionAbatementTechniqueValue,hr,Tehnika smanjenja zagađenosti,8.4.1,02010R1089-20231119
+InstallationTypeValue,hr,Tip instalacije,8.4.2,02010R1089-20231119
+InstallationTypeValue,hr,Tip dijela instalacije,8.4.3,02010R1089-20231119
+RiverBasinDistrictValue,hr,Okrug riječnog bazena,8.4.4,02010R1089-20231119
+TypeOfProductionBuildingValue,hr,Tip proizvodnog građevinskog objekta,8.4.5,02010R1089-20231119
+Holding,hr,Holding,9.2.1,02010R1089-20231119
+Site,hr,Lokacija,9.2.1.1,02010R1089-20231119
+FarmAnimalSpecies,hr,Vrste životinja u stočastvu,9.3.1,02010R1089-20231119
+LivestockSpeciesValue,hr,Vrste stoke,9.4.1,02010R1089-20231119
+AquacultureSpeciesValue,hr,Akvakulturne vrste,9.4.2,02010R1089-20231119
+StatisticalDistribution,hr,Statistička distribucija,10.1.1,02010R1089-20231119
+Classification,hr,Klasifikacija,10.2.1,02010R1089-20231119
+ClassificationItem,hr,Stavka klasifikacije,10.2.2,02010R1089-20231119
+StatisticalValue,hr,Statistička vrijednost,10.2.3,02010R1089-20231119
+Dimensions,hr,Dimenzije,10.2.4,02010R1089-20231119
+ClassificationTypeValue,hr,Tip klasifikacije,10.3.1,02010R1089-20231119
+ClassificationTypeValue,hr,Tip klasifikacije stavke,10.3.2,02010R1089-20231119
+VariableValue,hr,Varijabla,10.3.3,02010R1089-20231119
+StatisticsMeasurementMethodValue,hr,Metoda statističkog mjerenja,10.3.4,02010R1089-20231119
+StatisticalDataStatusValue,hr,Status statističkih podataka,10.3.5,02010R1089-20231119
+SpecialValue,hr,Posebna vrijednost,10.3.6,02010R1089-20231119
+ManagementRestrictionOrRegulationZone,hr,Upravljačko ograničenje ili zona regulacije,11.2.1,02010R1089-20231119
+ZoneTypeCode,hr,Kod tipa zone,11.3.1,02010R1089-20231119
+SpecialisedZoneTypeCode,hr,Kod tipa specijalizirane zone,11.3.2,02010R1089-20231119
+EnvironmentalDomain,hr,Domena okoliša,11.3.3,02010R1089-20231119
+AbstractExposedElement,hr,Apstraktni izloženi element,12.2.1,02010R1089-20231119
+AbstractHazardArea,hr,Apstraktno područje opasnosti,12.2.2,02010R1089-20231119
+AbstractObservedEvent,hr,Apstraktni promatrani događaj,12.2.3,02010R1089-20231119
+AbstractRiskZone,hr,Apstraktna zona rizika,12.2.4,02010R1089-20231119
+ExposedElementCoverage,hr,Pokrivnosti izloženosti elementa,12.2.5,02010R1089-20231119
+ExposedElement,hr,Izloženi element,12.2.6,02010R1089-20231119
+HazardArea,hr,Područje opasnosti,12.2.7,02010R1089-20231119
+HazardCoverage,hr,Pokrivenost opasnosti,12.2.8,02010R1089-20231119
+ObservedEventCoverage,hr,Pokrivenost promatranog događaja,12.2.9,02010R1089-20231119
+ObservedEvent,hr,Promatrani događaj,12.2.10,02010R1089-20231119
+RiskCoverage,hr,Pokrivenost rizikom,12.2.11,02010R1089-20231119
+RiskZone,hr,Zona rizika,12.2.12,02010R1089-20231119
+ExposedElementClassification,hr,Klasifikacija izloženog elementa,12.3.1,02010R1089-20231119
+LevelOrIntensity,hr,Razina ili intenzitet,12.3.2,02010R1089-20231119
+LikelihoodOfOccurrence,hr,Mogućnost pojavljivanja,12.3.3,02010R1089-20231119
+NaturalHazardClassification,hr,Klasifikacija prirodne opasnosti,12.3.4,02010R1089-20231119
+QuantitativeLikelihood,hr,Kvantitativna mogućnost,12.3.5,02010R1089-20231119
+VulnerabilityAssessment,hr,Procjena osjetljivosti,12.3.6,02010R1089-20231119
+ExposedElementCategoryValue,hr,Kategorija izloženog elementa,12.5.1,02010R1089-20231119
+NaturalHazardCategoryValue,hr,Kategorija prirodne opasnosti,12.5.2,02010R1089-20231119
+SpecificExposedElementTypeValue,hr,Specifični tip izloženih elemenata,12.5.3,02010R1089-20231119
+SpecificHazardTypeValue,hr,Specifični tip opasnosti,12.5.4,02010R1089-20231119
+DeterminationMethodValue,hr,Metoda utvrđivanja,12.5.5,02010R1089-20231119
+SeaArea,hr,Morsko područje,15.1.1,02010R1089-20231119
+Sea,hr,More,15.1.2,02010R1089-20231119
+MarineCirculationZone,hr,Zona cirkulacije mora,15.1.3,02010R1089-20231119
+InterTidalArea,hr,Plimno područje,15.1.4,02010R1089-20231119
+Shoreline,hr,Linija kopna,15.1.5,02010R1089-20231119
+Coastline,hr,Linija obale,15.1.7,02010R1089-20231119
+MarineContour,hr,Morska kontura,15.1.8,02010R1089-20231119
+MarineLayer,hr,Pomorski sloj,15.1.9,02010R1089-20231119
+SeaBedArea,hr,Područje morskog dna,15.1.10,02010R1089-20231119
+SeaSurfaceArea,hr,Područje morske površine,15.1.11,02010R1089-20231119
+MarineExtent,hr,Pomorska granica,15.2.1,02010R1089-20231119
+MarineIsoline,hr,Pomorska izolinija,15.2.2,02010R1089-20231119
+ParameterValuePair,hr,Par parametarske vrijednosti,15.2.3,02010R1089-20231119
+ShoreSegment,hr,Segment kopna,15.2.4,02010R1089-20231119
+SeaAreaTypeClassificationValue,hr,Tip klasifikacije morskog područja,15.3.1,02010R1089-20231119
+SeaBedCoverValue,hr,Pokrov dna mora,15.3.2,02010R1089-20231119
+SeaSurfaceClassificationValue,hr,Klasifikacija površine mora,15.3.3,02010R1089-20231119
+ShoreStabilityValue,hr,Stabilnost obale,15.3.4,02010R1089-20231119
+ShoreTypeClassificationValue,hr,Klasifikacija tipova obale,15.3.5,02010R1089-20231119
+ZoneTypeValue,hr,Tip zone,15.3.6,02010R1089-20231119
+RegionClassificationLevelValue,hr,Razina klasifikacije regije,16.2.1,02010R1089-20231119
+RegionClassificationSchemeValue,hr,Shema klasifikacije regije,16.2.2,02010R1089-20231119
+RegionClassificationValue,hr,Klasifikacija regije,16.2.3,02010R1089-20231119
+Habitat,hr,Stanište,17.2.1,02010R1089-20231119
+HabitatSpeciesType,hr,Tip vrsta staništa,17.3.1,02010R1089-20231119
+HabitatTypeCoverType,hr,Tip pokrova tipa staništa,17.3.2,02010R1089-20231119
+HabitatVegetationType,hr,Tip vegetacije staništa,17.3.3,02010R1089-20231119
+LocalNameType,hr,Tip lokalnog naziva,17.3.4,02010R1089-20231119
+QualifierLocalNameValue,hr,Lokalni naziv kvalifikatora,17.4.1,02010R1089-20231119
+ReferenceHabitatTypeCodeValue,hr,Referentni kod tipa staništa,17.4.2,02010R1089-20231119
+ReferenceHabitatTypeCodeValue,hr,Referentna shema tipova staništa,17.4.3,02010R1089-20231119
+LocalNameCodeValue,hr,Kod lokalnog naziva,17.4.4,02010R1089-20231119
+SpeciesDistributionDataSet,hr,Skup podataka Distribucija vrsta,18.2.1,02010R1089-20231119
+SpeciesDistributionUnit,hr,Jedinica distribucije vrsta,18.2.2,02010R1089-20231119
+DistributionInfoType,hr,Tip informacija o distribuciji,18.3.1,02010R1089-20231119
+PopulationSizeType,hr,Tip veličine populacije,18.3.2,02010R1089-20231119
+SpeciesNameType,hr,Tip naziva vrste,18.3.4,02010R1089-20231119
+CountingMethodValue,hr,Metoda brojanja,18.4.1,02010R1089-20231119
+CountingUnitValue,hr,Jedinica brojanja,18.4.2,02010R1089-20231119
+LocalNameCodeValue,hr,Kod lokalnog naziva vrste,18.4.3,02010R1089-20231119
+OccurrenceCategoryValue,hr,Kategorija pojavljivanja,18.4.4,02010R1089-20231119
+PopulationTypeValue,hr,Tip populacije,18.4.5,02010R1089-20231119
+QualifierValue,hr,Kvalifikator,18.4.6,02010R1089-20231119
+ReferenceSpeciesCodeValue,hr,Referentni kod vrste,18.4.7,02010R1089-20231119
+ReferenceSpeciesCodeValue,hr,Referentna shema vrste,18.4.8,02010R1089-20231119
+ResidencyStatusValue,hr,Status prebivališta,18.4.9,02010R1089-20231119
+VerticalExtentRangeType,hr,Tip raspona vertikalne granice,19.3.1.1,02010R1089-20231119
+VerticalExtentType,hr,Tip vertikalne granice,19.3.1.2,02010R1089-20231119
+VerticalExtentValue,hr,Vrijednost vertikalne granice,19.3.1.3,02010R1089-20231119
+ClassificationAndQuantificationFrameworkValue,hr,Okvir za klasifikaciju i kvantifikaciju,19.3.2.1,02010R1089-20231119
+FossilFuelClassValue,hr,Klasa fosilnog goriva,19.3.2.2,02010R1089-20231119
+RenewableAndWasteValue,hr,Obnovljivi izvori i otpad,19.3.2.3,02010R1089-20231119
+FossilFuelValue,hr,Fosilno gorivo,19.3.2.4,02010R1089-20231119
+VerticalReferenceValue,hr,Vertikalna referenca,19.3.2.5,02010R1089-20231119
+VectorEnergyResource,hr,Vektor energetskog resursa,19.4.1.1,02010R1089-20231119
+FossilFuelResource,hr,Resurs fosilnog goriva,19.4.1.2,02010R1089-20231119
+RenewableAndWasteResource,hr,Obnovljivi i resurs iz otpada,19.4.1.3,02010R1089-20231119
+CalorificRangeType,hr,Tip kalorijskog raspona,19.4.2.1,02010R1089-20231119
+CalorificValueType,hr,Tip kalorijske vrijednosti,19.4.2.2,02010R1089-20231119
+ExploitationPeriodType,hr,Tip razdoblja eksploatacije,19.4.2.3,02010R1089-20231119
+FossilFuelMeasure,hr,Mjera fosilnog goriva,19.4.2.4,02010R1089-20231119
+FossilFuelResourceType,hr,Tip resursa fosilnog goriva,19.4.2.5,02010R1089-20231119
+RenewableAndWastePotentialCoverage,hr,Potencijalna pokrivenost obnovljivim i resursom iz otpada,19.5.1.1,02010R1089-20231119
+PotentialTypeValue,hr,Tip potencijala,19.5.2.1,02010R1089-20231119
+EarthResource,hr,Zemaljski resurs,20.3.1.1,02010R1089-20231119
+MineralOccurrence,hr,Pojavljivanje minerala,20.3.1.2,02010R1089-20231119
+Commodity,hr,Roba,20.3.1.3,02010R1089-20231119
+ExplorationActivity,hr,Aktivnost istraživanja,20.3.1.4,02010R1089-20231119
+MiningFeature,hr,Značajka iskopavanja,20.3.1.5,02010R1089-20231119
+MiningFeatureOccurrence,hr,Pojavljivanje značajke iskopavanja,20.3.1.6,02010R1089-20231119
+Mine,hr,Rudnik,20.3.1.7,02010R1089-20231119
+MiningActivity,hr,Aktivnost iskopavanja,20.3.1.8,02010R1089-20231119
+CommodityMeasure,hr,Mjera robe,20.3.2.1,02010R1089-20231119
+EarthResourceDimension,hr,Dimenzija zemaljskog resursa,20.3.2.2,02010R1089-20231119
+Endowment,hr,Prirodna raspodjela resursa,20.3.2.3,02010R1089-20231119
+MineName,hr,Naziv rudnika,20.3.2.4,02010R1089-20231119
+MineralDepositModel,hr,Model mineralnog depozita,20.3.2.5,02010R1089-20231119
+OreMeasure,hr,Mjera rude,20.3.2.6,02010R1089-20231119
+Reserve,hr,Rezerva,20.3.2.7,02010R1089-20231119
+Resource,hr,Resurs,20.3.2.8,02010R1089-20231119
+ClassificationMethodUsedValue,hr,Upotrijebljena metoda klasifikacije,20.3.3.1,02010R1089-20231119
+CommodityCodeValue,hr,Kod robe,20.3.3.2,02010R1089-20231119
+EndusePotentialValue,hr,Potencijal krajnje uporabe,20.3.3.3,02010R1089-20231119
+ExplorationActivityTypeValue,hr,Tip aktivnosti istraživanja,20.3.3.4,02010R1089-20231119
+ExplorationResultValue,hr,Rezultat istraživanja,20.3.3.5,02010R1089-20231119
+ImportanceValue,hr,Važnost,20.3.3.6,02010R1089-20231119
+MineStatusValue,hr,Status rudnika,20.3.3.7,02010R1089-20231119
+MineralDepositGroupValue,hr,Grupa mineralnog depozita,20.3.3.8,02010R1089-20231119
+MineralDepositGroupValue,hr,Tip depozita minerala,20.3.3.9,02010R1089-20231119
+MineralOccurrenceTypeValue,hr,Tip pojavljivanja minerala,20.3.3.10,02010R1089-20231119
+MiningActivityTypeValue,hr,Tip aktivnosti iskopavanja,20.3.3.11,02010R1089-20231119
+ProcessingActivityTypeValue,hr,Tip aktivnosti obrade,20.3.3.12,02010R1089-20231119
+ReserveCategoryValue,hr,Kategorija rezerve,20.3.3.13,02010R1089-20231119
+ResourceCategoryValue,hr,Kategorija resursa,20.3.3.14,02010R1089-20231119

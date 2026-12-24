@@ -45,5 +45,5 @@ for folder in sorted(p for base in ("sources/open", "published") for p in (ROOT 
     if not (folder / "ATTRIBUTION.md").exists():
         errors.append(f"{folder.relative_to(ROOT)}: missing ATTRIBUTION.md")
 
-print("\n".join(errors) or f"ok: {len(rows)} rows, {len(LANGS)} languages")
+print("\n".join(errors) or f"ok: {len(rows)} rows, {len(LANGS)} language codes")
 sys.exit(1 if errors else 0)

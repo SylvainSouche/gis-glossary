@@ -11,24 +11,35 @@ holder.
 
 ## Sources in the search lexicon
 
-State on 2026-11-12. Rows are lexicon rows (terms per concept and language, abbreviations
+State on 2026-11-12, except where a row gives a later date. Rows are lexicon rows (terms per concept and language, abbreviations
 excluded).
 
 | Source | Rows | Licence | Status for shipping | Obligation |
 |---|---:|---|---|---|
 | SNORRE, Språkbanken sbr-24 | 167,911 | CC BY 4.0 | cleared | credit Standard Norge |
-| LÍSA glossary | 16,178 | none stated | **to confirm** with LÍSA | — |
+| LÍSA glossary | 16,178 | open to everyone, per LÍSA (December 2026); no formal licence named | cleared: treated as compatible with CC BY-SA 4.0 | credit "LÍSA, organisation for geographical information in Iceland" |
 | ISLEX 2026-02 | 7,714 | CC BY-SA 4.0 | cleared | credit; share-alike |
 | ISO/TC 211 MLGT | 4,041 (local only) | © ISO/TC 211, none stated | permission asked of ISO/TC 211; **data held** pending their answer | — |
-| IATE download | 3,749 | not copyright protected | cleared | credit "Download IATE, European Union, 2026" |
+| IATE download, GIS and sister fields, 24 EU languages (2026-12-16; GIS alone, 14 languages: 3,749) | 52,043 | not copyright protected | cleared | credit "Download IATE, European Union, 2026" |
 | Icelandic-Polish dictionary | 3,236 | CC BY-SA 4.0 | cleared | credit; share-alike |
 | Icelandic-French dictionary | 2,629 | CC BY-SA 4.0 | cleared | credit; share-alike |
 | Geonorge metadata code lists | 525 | none stated | **to confirm** with Kartverket (likely NLOD) | — |
 | English-Icelandic glossary 21.09 | not yet exported | CC BY 4.0 | cleared | credit the authors and the institute |
-| INSPIRE regulation names | not yet exported | EU legal text; EEA translations | cleared | acknowledge the source (EUR-Lex, EEA Supplement) |
-| OpenStreetMap tagging schema | not yet exported | ISC | cleared | keep the ISC notice |
-| GEMET (EEA) | not yet exported | CC BY 4.0 | cleared | credit the EEA |
+| INSPIRE regulation names (2026-12-16) | 11,475 | EU legal text; EEA translations | cleared | acknowledge the source (EUR-Lex, EEA Supplement) |
+| OpenStreetMap tagging schema (2026-12-16) | 32,335 | ISC | cleared | keep the ISC notice |
+| GEMET (EEA) (2026-12-16) | 168,763 | CC BY 4.0 | cleared | credit the EEA |
+| INSPIRE registry (2026-12-16) | 28,007 | CC BY 4.0 | cleared | credit the European Commission, state changes |
+| EuroVoc (2026-12-16) | 27,096 | reuse decision 2011/833/EU, per data.europa.eu | cleared | credit "© European Union, EuroVoc" |
+| CGI geoscience vocabularies (2026-12-16) | 4,298 | CC BY 4.0 | cleared | credit CGI-IUGS, state changes |
+| USGS Open-File Report 95-807 (2026-12-16) | 1,080 | US government work, public domain in the United States | cleared; no licence is stated for other countries | credit the USGS |
+| NGII Spatial Information Glossary (2026-12-17) | 3,621 | KOGL Type 1, as marked on K-term | cleared | credit NGII and the National Institute of Korean Language |
+| LX cadastral glossary (2026-12-17) | 1,099 | no restriction on use, per data.go.kr | cleared | credit LX |
+| ASPRS glossary, Arabic translation (2026-12-24) | 381 | none stated | included by project decision: term pairs only, not treated as a derived work | credit M. A. Tarabzouni and ASPRS |
+| AGROVOC (FAO) (2026-12-16) | 85,390 | CC BY 3.0 IGO | cleared | credit the FAO |
 | CORINE Land Cover nomenclature (NIBIO) | not yet exported | NLOD 1.0 | cleared | credit NIBIO |
+
+`tools/opencc/` holds two character tables from OpenCC (Apache License 2.0; licence text beside them), used by
+the tools only. No lexicon term comes from them.
 
 Not in the lexicon: QGIS GUI labels (GPL-2.0), Geonorge application strings (MIT), ensk.is
 (PDDL, registered, not loaded).
@@ -40,11 +51,9 @@ Not in the lexicon: QGIS GUI labels (GPL-2.0), Geonorge application strings (MIT
   `cand-glossary-licence` for any release that includes them. A CC BY-SA data file can ship
   next to MIT plugin code as a separate work; the plugin code keeps its licence.
 - **Credits.** A release carries one attribution file naming Standard Norge, the EU (IATE),
-  the Árni Magnússon Institute (with the dictionary handles) and any source confirmed later.
-- **Unconfirmed sources.** A release can be built without LÍSA, MLGT and the Geonorge code
-  lists. Without LÍSA, the English-Icelandic glossary 21.09 (CC BY 4.0) still covers 37 % of
-  LÍSA's English terms and 28 % of its pairs, mostly single words; LÍSA's multi-word GIS terms
-  and the Icelandic pivot to ISLEX would be lost. Each `source_id` is kept per row, so filtering is a one-line change. In the
+  the Árni Magnússon Institute (with the dictionary handles), LÍSA and any source confirmed later.
+- **Unconfirmed sources.** A release can be built without MLGT and the Geonorge code
+  lists. Each `source_id` is kept per row, so filtering is a one-line change. In the
   acceptance test most of the gain on Norwegian themes came from the keyword part and the
   Geonorge code lists, so confirming Kartverket matters most for search.
 - **SNORRE release.** Språkbanken also publishes a 2018 XML export (sbr-48) under CC0 with

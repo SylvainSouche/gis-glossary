@@ -10,17 +10,27 @@ Run from any directory.
 | `extract_mlgt.py` | Extracts MLGT terms to CSV; called by `publish_mlgt.sh` |
 | `score_translation.py` | Counts terminology traps in machine translations against a reference |
 | `build_glossary.py` | Builds `build/glossary.sqlite` from the published term lists |
-| `export_lexicon.py [OUTPUT] [--holdout CORPUS] [--exclude SOURCE]` | Exports the search lexicon; `--holdout` leaves out the regulation names of the INSPIRE feature types the acceptance test uses; `--exclude` leaves out a whole source |
+| `export_lexicon.py [OUTPUT] [--holdout CORPUS] [--exclude SOURCE]` | Exports the search lexicon; `--holdout` leaves out the regulation and registry names of the INSPIRE feature types the acceptance test uses; `--exclude` leaves out a whole source |
 | `build_parallel_corpus.py` | Builds aligned paragraphs from three EU environmental directives (Cellar API, about 60 MB; run on Actions) |
 | `extract_qgis_gui.py [COMMIT]` | Publishes QGIS interface labels from a pinned commit |
 | `assisted_translate.py` | Translates a text with Ollama, routed or with labels and terms |
 | `extract_lisa.py` | Extracts LÍSA Icelandic-English term pairs |
-| `extract_iate.py` | Selects GIS-related terms from the stored IATE export |
+| `extract_iate.py` | Selects terms for GIS and its sister fields from the stored IATE export |
 | `extract_qgis_headings.py` | Aligns QGIS manual headings across languages |
 | `extract_geonorge.py codelists\|resources` | Publishes Geonorge metadata code lists (nb/en) or Geonorge application strings from pinned commits |
 | `extract_gemet.py PATH` | Publishes GEMET labels for the target languages from `gemet.rdf.gz` (7.4 MB, CC BY 4.0) |
+| `extract_agrovoc.py PATH` | Publishes AGROVOC labels for the target languages from `agrovoc_core.nt.zip` (75 MB, CC BY 3.0 IGO) |
+| `extract_inspire_registry.py FOLDER` | Publishes INSPIRE registry names from the registry's JSON files, one per language |
+| `extract_cgi.py PATH` | Publishes CGI geoscience vocabulary labels from a GitHub archive of cgi-vocabs at a pinned commit (0.4 MB) |
+| `extract_eurovoc.py FOLDER` | Publishes EuroVoc preferred terms in the fields near GIS from the Excel exports (13 MB) |
+| `fetch_kterm_list.py GLOSSARY OUTPUT` | Lists the KOGL Type 1 terms of one glossary on K-term (12 MB for 1,900 terms) |
+| `extract_ngii.py LIST TERMS` | Publishes NGII Korean-English pairs for the terms in that list |
+| `extract_lx.py FILE` | Publishes the LX cadastral pairs from the data.go.kr CSV (0.4 MB) |
+| `extract_asprs_ar.py VERDICTS OUTPUT` | Publishes the ASPRS Arabic terms that vetting supports; the verdict file is private |
+| `keywords.py` | Splits text into comparable words for keyword search, script by script; tested by `tests/unit/test_keywords.py` |
+| `chinese.py` | Tells Simplified from Traditional Chinese and compares across the two, with the OpenCC tables in `opencc/` |
 | `extract_inspire_reg.py pdf\|cellar` | Official INSPIRE names keyed by technical name: Bokmål and Icelandic from EEA Supplement PDFs, EU languages from the Cellar API (run on Actions) |
-| `extract_osm_schema.py [COMMIT]` | Publishes OpenStreetMap tagging-schema names keyed by tag from a pinned commit of id-tagging-schema (about 5 MB) |
+| `extract_osm_schema.py [COMMIT]` | Publishes OpenStreetMap tagging-schema names keyed by tag from a pinned commit of id-tagging-schema (about 3 MB compressed) |
 | `extract_int1.py [EDITION ...]` | Extracts symbol rows (codes and words only) of national INT 1 editions, no, da, es, from restricted copies; output kept out of git; needs pdfplumber |
 | `extract_arnastofnun.py` | Downloads and flattens the Árni Magnússon dictionaries from CLARIN-IS; run on GitHub Actions (about 43 MB download) |
 

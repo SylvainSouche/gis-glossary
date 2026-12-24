@@ -1,10 +1,17 @@
 #!/usr/bin/env python3
 """
-extract_iate.py - publish the GIS-related terms of the IATE export as CSV.
+extract_iate.py - publish the GIS and sister-field terms of the IATE export as CSV.
 
 Reads sources/open/iate/IATE_export.tbx.xz and writes published/iate/. A concept
-is kept when a subject field or one of its English terms matches the patterns
-below. Matching is broad on purpose, so rows are candidates for review.
+is kept when:
+- a subject field or one of its English terms matches the GIS patterns (match
+  "subject" / "term");
+- a subject field belongs to a sister field of GIS, grouped along the INSPIRE
+  themes (match "sister", group in sister_field);
+- a subject field belongs to a large adjacent field and an English term also
+  carries a spatial hint (match "sister-hint").
+Matching is broad on purpose, so rows are candidates for review; the match column
+lets a build leave out the looser selections.
 """
 
 import csv
@@ -24,7 +31,8 @@ ACKNOWLEDGEMENT = "Download IATE, European Union, 2026"
 ADDRESS = "https://iate.europa.eu/download-iate"
 METHOD = "automatic selection by tools/extract_iate.py"
 LANGUAGES = {
-    "en", "fr", "es", "de", "it", "da", "pl", "sl", "el", "ro", "bg", "sk", "sv",
+    "en", "fr", "es", "de", "it", "da", "pl", "sl", "el", "ro", "bg", "sk", "sv", "fi",
+    "cs", "hr", "nl", "et", "hu", "ga", "lv", "lt", "mt", "pt",
 }
 SUBJECT = re.compile(
     r"cartograph|geodes|geomat|geographic(al)? information|remote sensing"
@@ -40,12 +48,59 @@ ENGLISH_TERM = re.compile(
     r"|\braster\b|aerial photo|photogrammetr|isoline",
     re.I,
 )
+# Sister fields, kept whole. Exact IATE subject field names, grouped along the INSPIRE themes.
+SISTER_FIELDS = {
+    "hydrology and water": [
+        "hydrology", "watercourse", "water management", "water resources", "water policy",
+        "water protection", "inland waterway transport", "drinking water", "wastewater",
+    ],
+    "oceanography and sea": [
+        "oceanography", "ocean", "sea", "resources of the sea", "maritime transport",
+        "maritime and inland waterway transport", "marine pollution",
+    ],
+    "meteorology and climate": [
+        "meteorology", "climate", "climate change", "adaptation to climate change",
+    ],
+    "agriculture, forestry and land cover": [
+        "forestry", "forest", "deforestation", "agricultural activity",
+        "cultivation of agricultural land", "agricultural structures and production",
+    ],
+    "natural hazards": ["natural disaster", "civil protection"],
+    "space and satellite navigation": [
+        "space science", "satellite navigation", "space policy", "space transport",
+    ],
+}
+# Large adjacent fields: kept only when an English term also carries a spatial hint.
+HINTED_FIELDS = {
+    "land use, planning and buildings": [
+        "land use", "town planning", "construction and town planning", "building and public works",
+        "regions and regional policy", "regional and local authorities",
+    ],
+    "transport networks": [
+        "land transport", "road transport", "rail transport", "transport policy",
+        "organisation of transport", "air transport",
+    ],
+    "statistics and population": ["statistics", "population statistics", "demography and population"],
+    "information and data": [
+        "information technology and data processing", "data processing", "information processing",
+        "information and information processing",
+    ],
+}
+SPATIAL_HINT = re.compile(
+    r"\b(land|area|zone|zoning|parcel|plot|site|region|district|municipal|urban|rural"
+    r"|settlement|building|address|boundar|border|territor|location|locat|position|spatial"
+    r"|geo\w*|map\w*|network|road|street|railway|rail line|track|route|junction|bridge"
+    r"|tunnel|port|harbour|airport|runway|waterway|canal|station|grid|census|population"
+    r"|statistical unit|NUTS|density|data ?set|dataset|metadata|database|catalogue"
+    r"|coordinate|layer|vector|raster|imagery|interoperab|data model|schema|feature)\b",
+    re.I,
+)
 COLUMNS = [
     "concept_id", "language", "term", "term_type", "reliability_code",
-    "evaluation", "is_primary", "lifecycle", "subject_fields", "match",
+    "evaluation", "is_primary", "lifecycle", "subject_fields", "match", "sister_field",
     "source", "source_address", "method", "retrieved",
 ]
-ATTRIBUTION = """# IATE GIS-related terms
+ATTRIBUTION = """# IATE terms for GIS and its sister fields
 
 - **Acknowledgement:** {acknowledgement}
 - **Source:** {address}
@@ -53,7 +108,8 @@ ATTRIBUTION = """# IATE GIS-related terms
   protected and may be reproduced for non-commercial or commercial dissemination.
 - **Retrieved:** {retrieved}
 - **Changes:** subset selected by subject field and English term with
-  `tools/extract_iate.py`, limited to this project's languages, converted to CSV.
+  `tools/extract_iate.py` (GIS terms, and sister fields grouped along the INSPIRE
+  themes), limited to this project's languages, converted to CSV.
 
 Selection is automatic and includes false positives. The European Union accepts
 no responsibility for the data and does not endorse this file.
@@ -85,9 +141,16 @@ def rows_of(entry):
     )
     by_subject = any(SUBJECT.search(field) for field in fields)
     by_term = bool(ENGLISH_TERM.search(english))
-    if not (by_subject or by_term):
+    named = {field.lower() for field in fields}
+    sister = [g for g, names in SISTER_FIELDS.items() if named & set(names)]
+    hinted = [g for g, names in HINTED_FIELDS.items() if named & set(names)]
+    hinted = hinted if hinted and SPATIAL_HINT.search(english) else []
+    hits = (("subject", by_subject), ("term", by_term), ("sister", bool(sister)),
+            ("sister-hint", bool(hinted) and not sister))
+    match = "+".join(n for n, hit in hits if hit)
+    if not match:
         return
-    match = "+".join(n for n, hit in (("subject", by_subject), ("term", by_term)) if hit)
+    sister_field = "; ".join(sister + [g for g in hinted if g not in sister])
     for section in sections:
         language = section.get(XML_LANG)
         if language not in LANGUAGES:
@@ -106,6 +169,7 @@ def rows_of(entry):
                     "lifecycle": note(entry, "lifecycle"),
                     "subject_fields": "; ".join(fields),
                     "match": match,
+                    "sister_field": sister_field,
                     "source": ACKNOWLEDGEMENT,
                     "source_address": ADDRESS,
                     "method": METHOD,
@@ -123,7 +187,7 @@ def main():
     rows.sort(key=lambda r: (int(r["concept_id"]), r["language"], r["term"]))
 
     OUT_DIR.mkdir(parents=True, exist_ok=True)
-    with open(OUT_DIR / "iate_gis_terms.csv", "w", encoding="utf8", newline="") as f:
+    with open(OUT_DIR / "iate_terms.csv", "w", encoding="utf8", newline="") as f:
         writer = csv.DictWriter(f, COLUMNS, lineterminator="\n")
         writer.writeheader()
         writer.writerows(rows)
