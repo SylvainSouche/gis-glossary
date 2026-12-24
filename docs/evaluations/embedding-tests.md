@@ -586,3 +586,27 @@ test's feature types) and the Geonorge code lists (the theme test's answer key).
   combined the glossary with potion; static-mrl with the glossary is untested.
 - **Distilling the fine-tune helps the static model** (m2v of bge-m3-gis over m2v of bge-m3: EU
   +0.13, Bokmål +0.15), but it stays at potion's level and below static-mrl on EU text.
+
+## Results, before and after the 34 languages and new sources (2026-12-24, stand-in model)
+
+Run locally, commit fa0dfc9 against d72bbf5: each public build with its own search code, on the same
+records. The static model is `bge-m3-potion`, a stand-in for potion-multilingual-128M, which was not on the
+machine. Read the change between the columns; the scores do not compare with the Actions runs above.
+
+| Test (hybrid; R@10, themes P@10) | Before | After | BGE-M3 |
+|---|---:|---:|---:|
+| Bokmål records (491) | 0.79 | 0.81 | 0.86 |
+| Icelandic records (207) | 0.88 | 0.92 | 0.93 |
+| INSPIRE concepts, mean of 12 EU languages | 0.39 | 0.41 | 0.60 |
+| EU directives, mean of 12 EU languages | 0.63 | 0.65 | 0.90 |
+| Icelandic themes | 0.28 | 0.28 | 0.06 |
+| Norwegian themes (18) | 0.60 | 0.57 | 0.56 |
+
+- No language changes verdict: Bokmål and Icelandic stay usable, the others not usable.
+- INSPIRE concepts: no language falls. EU directives: Bulgarian and Danish lose 0.01, the others gain.
+- Norwegian themes lose on Agriculture (0.6 to 0.4), Weather and climate (0.4 to 0.2) and Crisis
+  management (0.3 to 0.2): five results out of 180. No wrong or over-broad Norwegian term is behind it.
+  *Agriculture* gained one keyword, *jordbruk* (AGROVOC), a correct synonym of *landbruk*; most datasets
+  that mention it are filed under other themes. The other two search for the same Norwegian words as before, so
+  only their concept vectors changed, now averaged over more languages. Nothing was changed for it.
+- Chinese, Arabic, Korean and the other languages added in December are not in the test.
