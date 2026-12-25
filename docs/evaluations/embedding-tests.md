@@ -635,3 +635,6 @@ with INSPIRE names are complete; without them, Slovak, Slovenian and Swedish are
   Its three themes have 10, 6 and 2 records: one or a few records move the score a lot.
 - The lexicon has twice as many terms, so concept vectors take longer; the workflow now runs its
   three tests as parallel jobs.
+- Confirmed by run 51639078971 (commit 432c839), the first with parallel jobs, complete in 1 h 26: every
+  EU-language and theme score is the same to 0.01; Bokmål 0.87 on 135 records. Without the INSPIRE names the
+  EU directive scores are 0.00 to 0.01 lower in all 12 languages, Slovak, Slovenian and Swedish included.
