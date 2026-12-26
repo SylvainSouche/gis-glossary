@@ -25,7 +25,7 @@ excluded).
 | Icelandic-French dictionary | 2,629 | CC BY-SA 4.0 | cleared | credit; share-alike |
 | Geonorge metadata code lists | 525 | none stated | **to confirm** with Kartverket (likely NLOD) | — |
 | English-Icelandic glossary 21.09 | not yet exported | CC BY 4.0 | cleared | credit the authors and the institute |
-| INSPIRE regulation names (2026-12-16) | 11,475 | EU legal text; EEA translations | cleared | acknowledge the source (EUR-Lex, EEA Supplement) |
+| INSPIRE regulation names (2026-12-26) | 12,186 | EU legal text; EEA translations | cleared | acknowledge the source (EUR-Lex, EEA Supplement) |
 | OpenStreetMap tagging schema (2026-12-16) | 32,335 | ISC | cleared | keep the ISC notice |
 | GEMET (EEA) (2026-12-16) | 168,763 | CC BY 4.0 | cleared | credit the EEA |
 | INSPIRE registry (2026-12-16) | 28,007 | CC BY 4.0 | cleared | credit the European Commission, state changes |
@@ -35,6 +35,8 @@ excluded).
 | NGII Spatial Information Glossary (2026-12-17) | 3,621 | KOGL Type 1, as marked on K-term | cleared | credit NGII and the National Institute of Korean Language |
 | LX cadastral glossary (2026-12-17) | 1,099 | no restriction on use, per data.go.kr | cleared | credit LX |
 | ASPRS glossary, Arabic translation (2026-12-24) | 381 | none stated | included by project decision: term pairs only, not treated as a derived work | credit M. A. Tarabzouni and ASPRS |
+| EU acts on geodata and space, Maltese and Irish (2026-12-26) | 190 | EU legal texts, Decision 2011/833/EU; consolidated texts CC BY 4.0 | cleared | credit "© European Union, https://eur-lex.europa.eu", state changes |
+| TERMCAT physical geography and meteorology (2026-12-26) | 11,501 | CC BY 3.0, HTML edition only (XML is CC BY-ND) | cleared | credit TERMCAT and both titles, state changes |
 | AGROVOC (FAO) (2026-12-16) | 85,390 | CC BY 3.0 IGO | cleared | credit the FAO |
 | CORINE Land Cover nomenclature (NIBIO) | not yet exported | NLOD 1.0 | cleared | credit NIBIO |
 

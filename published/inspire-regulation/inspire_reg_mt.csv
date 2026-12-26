@@ -1,0 +1,724 @@
+key,language,label,section,act
+Identifier,mt,Identifikatur,2.1,02010R1089-20231119
+RelatedParty,mt,Parti Relatata,2.2,02010R1089-20231119
+Contact,mt,Kuntatt,2.3,02010R1089-20231119
+DocumentCitation,mt,Ċitazzjoni ta’ Dokument,2.4,02010R1089-20231119
+LegislationCitation,mt,Ċitazzjoni ta’ Leġiżlazzjoni,2.5,02010R1089-20231119
+OfficialJournalInformation,mt,Informazzjoni dwar il-Ġurnal Uffiċjali,2.6,02010R1089-20231119
+ThematicIdentifier,mt,Identifikatur Tematiku,2.7,02010R1089-20231119
+VerticalPositionValue,mt,Pożizzjoni Vertikali,4.1,02010R1089-20231119
+ConditionOfFacilityValue,mt,Kundizzjoni ta’ Faċilità,4.2,02010R1089-20231119
+CountryCode,mt,Kodiċi tal-Pajjiż,4.3,02010R1089-20231119
+LegislationLevelValue,mt,Livell ta’ Leġiżlazzjoni,4.4,02010R1089-20231119
+PartyRoleValue,mt,Rwol ta’ Parti,4.5,02010R1089-20231119
+CFStandardNamesValue,mt,Ismijiet Standard tal-Klima u tat-Tbassir,4.6,02010R1089-20231119
+GenderValue,mt,Ġeneru,4.7,02010R1089-20231119
+CrossReference,mt,Kontroreferenza,5.1.1,02010R1089-20231119
+GeneralisedLink,mt,Link Ġeneralizzat,5.1.2,02010R1089-20231119
+GradeSeparatedCrossing,mt,Qsim f'Livell Separat,5.1.3,02010R1089-20231119
+LinkSequence,mt,Sekwenza ta' Links,5.1.5,02010R1089-20231119
+LinkSet,mt,Sett ta' Links,5.1.6,02010R1089-20231119
+Network,mt,Netwerk,5.1.7,02010R1089-20231119
+NetworkArea,mt,Erja tan-Netwerk,5.1.8,02010R1089-20231119
+NetworkConnection,mt,Konnessjoni tan-Netwerk,5.1.9,02010R1089-20231119
+NetworkElement,mt,Element tan-Netwerk,5.1.10,02010R1089-20231119
+NetworkProperty,mt,Proprjetà tan-Netwerk,5.1.11,02010R1089-20231119
+Node,mt,Nodu,5.1.12,02010R1089-20231119
+DirectedLink,mt,Link ta' Direzzjoni,5.2.1,02010R1089-20231119
+LinkReference,mt,Referenza tal-link,5.2.2,02010R1089-20231119
+NetworkReference,mt,Referenza tan-Netwerk,5.2.3,02010R1089-20231119
+SimpleLinearReference,mt,Referenza Lineari Sempliċi,5.2.4,02010R1089-20231119
+SimplePointReference,mt,Referenza ta' Punt Sempliċi,5.2.5,02010R1089-20231119
+ConnectionTypeValue,mt,Tip ta’ Konnessjoni,5.3.1,02010R1089-20231119
+LinkDirectionValue,mt,Direzzjoni tal-Link,5.3.2,02010R1089-20231119
+Coverage,mt,Kopertura,6.1.1.1,02010R1089-20231119
+CoverageByDomainAndRange,mt,Kopertura (Rappreżentazzjoni ta’ Dominju U ta’ Medda),6.2.1.1,02010R1089-20231119
+RectifiedGridCoverage,mt,Kopertura ta’ Grilja Rettifikata,6.2.1.2,02010R1089-20231119
+ReferenceableGridCoverage,mt,Kopertura ta’ Grilja Referenzabbli,6.2.1.3,02010R1089-20231119
+CoverageFunction,mt,Funzjoni ta’ Kopertura,6.2.2.1,02010R1089-20231119
+GridFunction,mt,Funzjoni ta’ Grilja,6.2.2.2,02010R1089-20231119
+ObservationSet,mt,Sett ta’ Osservazzjonijiet,7.1.1.1,02010R1089-20231119
+Process,mt,Proċess,7.2.1.1,02010R1089-20231119
+ProcessParameter,mt,Parametru ta’ Proċess,7.2.2.1,02010R1089-20231119
+ProcessParameterNameValue,mt,Isem ta’ Parametru ta’ Proċess,7.2.3.1,02010R1089-20231119
+Constraint,mt,Limitazzjoni,7.3.1.1,02010R1089-20231119
+CategoryConstraint,mt,Limitazzjoni ta’ Kategorija,7.3.1.2,02010R1089-20231119
+RangeConstraint,mt,Limitazzjoni ta’ Medda,7.3.1.3,02010R1089-20231119
+RangeBounds,mt,Limiti tal-Medda,7.3.1.4,02010R1089-20231119
+ScalarConstraint,mt,Limitazzjoni Skalari,7.3.1.5,02010R1089-20231119
+OtherConstraint,mt,Limitazzjoni Oħra,7.3.1.6,02010R1089-20231119
+StatisticalMeasure,mt,Kejl Statistiku,7.3.1.7,02010R1089-20231119
+AbstractObservableProperty,mt,Proprjetà Osservabbli Astratta,7.3.1.8,02010R1089-20231119
+CompositeObservableProperty,mt,Proprjetà Osservabbli Komposta,7.3.1.9,02010R1089-20231119
+PhenomenonTypeValue,mt,Tip ta’ Fenomenu,7.3.3.1,02010R1089-20231119
+StatisticalFunctionTypeValue,mt,Tip ta’ Funzjoni Statistika,7.3.3.2,02010R1089-20231119
+ComparisonOperatorValue,mt,Operatur ta’ Tqabbil,7.3.3.3,02010R1089-20231119
+GridObservation,mt,Osservazzjoni ta’ Grilja,7.4.1.1,02010R1089-20231119
+GridSeriesObservation,mt,Osservazzjoni ta’ Serje ta’ Grilji,7.4.1.2,02010R1089-20231119
+PointObservation,mt,Osservazzjoni ta’ Punt,7.4.1.3,02010R1089-20231119
+PointObservationCollection,mt,Ġabra ta’ Osservazzjonijiet ta’ Punti,7.4.1.4,02010R1089-20231119
+MultiPointObservation,mt,Osservazzjoni ta’ Multipunti,7.4.1.5,02010R1089-20231119
+PointTimeSeriesObservation,mt,Osservazzjoni ta’ Serje Kronoloġika ta’ Punti,7.4.1.6,02010R1089-20231119
+ProfileObservation,mt,Osservazzjoni ta’ Profil,7.4.1.7,02010R1089-20231119
+TrajectoryObservation,mt,Osservazzjoni ta’ Trajettorja,7.4.1.8,02010R1089-20231119
+TimeLocationValueTriple,mt,Triplu ta’ Valur ta’ Ħin u ta’ Lokalità,7.4.2.1,02010R1089-20231119
+ActivityComplex,mt,Kumpless ta’ Attivitajiet,8.1.1.1,02010R1089-20231119
+Function,mt,Funzjoni,8.1.2.1,02010R1089-20231119
+Capacity,mt,Kapaċità,8.1.2.2,02010R1089-20231119
+InputOutputAmount,mt,Ammont Ta’ Input Jew Ta’ Output,8.1.2.3,02010R1089-20231119
+Permission,mt,Permess,8.1.2.4,02010R1089-20231119
+ActivityComplexDescription,mt,Deskrizzjoni ta’ Kumpless ta’ Attivitajiet,8.1.2.5,02010R1089-20231119
+EconomicActivityValue,mt,Attività Ekonomika,8.1.3.1,02010R1089-20231119
+InputOutputValue,mt,Input Jew Output,8.1.3.2,02010R1089-20231119
+NamedPlace,mt,Post Imsemmi,3.1.1,02010R1089-20231119
+GeographicalName,mt,Isem Ġeografiku,3.2.1,02010R1089-20231119
+PronunciationOfName,mt,Pronunzja tal-Isem,3.2.2,02010R1089-20231119
+SpellingOfName,mt,Ortografija tal-Isem,3.2.3,02010R1089-20231119
+GrammaticalGenderValue,mt,Ġens Grammatikali,3.3.1,02010R1089-20231119
+GrammaticalNumberValue,mt,Għadd Grammatikali,3.3.2,02010R1089-20231119
+NameStatusValue,mt,Status tal-Isem,3.3.3,02010R1089-20231119
+NamedPlaceTypeValue,mt,Tip ta’ Post Imsemmi,3.3.4,02010R1089-20231119
+NativenessValue,mt,Nattività,3.3.5,02010R1089-20231119
+AdministrativeBoundary,mt,Limitu Amministrattiv,4.2.1.1,02010R1089-20231119
+AdministrativeUnit,mt,Unità Amministrattiva,4.2.1.2,02010R1089-20231119
+Condominium,mt,Kondominju,4.2.1.3,02010R1089-20231119
+ResidenceOfAuthority,mt,Residenza Ta’ Awtorità,4.2.2.1,02010R1089-20231119
+AdministrativeHierarchyLevel,mt,Livell ta’ Ġerarkija Amministrattiva,4.2.4.1,02010R1089-20231119
+LegalStatusValue,mt,Status Legali,4.2.4.2,02010R1089-20231119
+TechnicalStatusValue,mt,Status Tekniku,4.2.4.3,02010R1089-20231119
+Baseline,mt,Linja Bażi,4.3.1.1,02010R1089-20231119
+MaritimeBoundary,mt,Limitu Marittimu,4.3.1.2,02010R1089-20231119
+MaritimeZone,mt,Żona Marittima,4.3.1.3,02010R1089-20231119
+BaselineSegment,mt,Segment tal-Linja Bażi,4.3.2.1,02010R1089-20231119
+BaselineSegmentTypeValue,mt,Tip ta’ Segment tal-Linja Bażi,4.3.3.1,02010R1089-20231119
+MaritimeZoneTypeValue,mt,Tip ta’ Żona Marittima,4.3.3.2,02010R1089-20231119
+Address,mt,Indirizz,5.2.1,02010R1089-20231119
+AddressAreaName,mt,Isem iż-Żona tal-Indirizz,5.2.2,02010R1089-20231119
+AddressComponent,mt,Komponent tal-Indirizz,5.2.3,02010R1089-20231119
+AdminUnitName,mt,Isem l-Unità Amministrattiva,5.2.4,02010R1089-20231119
+PostalDescriptor,mt,Deskrittur Postali,5.2.5,02010R1089-20231119
+ThoroughfareName,mt,Isem it-Triq,5.2.6,02010R1089-20231119
+AddressLocator,mt,Lokalizzatur tal-Indirizz,5.3.1,02010R1089-20231119
+AddressRepresentation,mt,Rappreżentazzjoni tal-Indirizz,5.3.2,02010R1089-20231119
+GeographicPosition,mt,Pożizzjoni Ġeografika,5.3.3,02010R1089-20231119
+LocatorDesignator,mt,Deżinjatur tal-Lokalizzatur,5.3.4,02010R1089-20231119
+LocatorName,mt,Isem il-Lokalizzatur,5.3.5,02010R1089-20231119
+PartOfName,mt,Parti mill-Isem,5.3.6,02010R1089-20231119
+ThoroughfareNameValue,mt,Valur ta' Isem it-Triq,5.3.7,02010R1089-20231119
+GeometryMethodValue,mt,Metodu tal-Ġeometrija,5.4.1,02010R1089-20231119
+GeometrySpecificationValue,mt,Speċifikazzjoni tal-Ġeometrija,5.4.2,02010R1089-20231119
+LocatorDesignatorTypeValue,mt,Tip ta’ Deżinjatur tal-Lokalizzatur,5.4.3,02010R1089-20231119
+LocatorLevelValue,mt,Livell tal-Lokalizzatur,5.4.4,02010R1089-20231119
+LocatorNameTypeValue,mt,Tip ta’ Isem il-Lokalizzatur,5.4.5,02010R1089-20231119
+PartTypeValue,mt,Tip ta’ Parti,5.4.6,02010R1089-20231119
+BasicPropertyUnit,mt,Unità ta' Proprjetà Bażika,6.1.1,02010R1089-20231119
+CadastralBoundary,mt,Limiti Katastali,6.1.2,02010R1089-20231119
+CadastralParcel,mt,Medda Katastali,6.1.3,02010R1089-20231119
+CadastralZoning,mt,Tqassim f'Żoni Katastali,6.1.4,02010R1089-20231119
+AccessRestriction,mt,Restrizzjoni għall-Aċċess,7.3.1.1,02010R1089-20231119
+ConditionOfFacility,mt,Kundizzjoni tal-Faċilità,7.3.1.2,02010R1089-20231119
+MaintenanceAuthority,mt,Awtorità tal-Manutenzjoni,7.3.1.3,02010R1089-20231119
+MarkerPost,mt,Sinjal ta' indikazzjoni,7.3.1.4,02010R1089-20231119
+OwnerAuthority,mt,Awtorità tas-Sjieda,7.3.1.5,02010R1089-20231119
+RestrictionForVehicles,mt,Restrizzjoni Għall-Vetturi,7.3.1.6,02010R1089-20231119
+TrafficFlowDirection,mt,Direzzjoni tal-Fluss tat-Traffiku,7.3.1.7,02010R1089-20231119
+TransportArea,mt,Erja tat-Trasport,7.3.1.8,02010R1089-20231119
+TransportLink,mt,Link tat-Trasport,7.3.1.9,02010R1089-20231119
+TransportLinkSequence,mt,Sekwenza ta' Links tat-Trasport,7.3.1.10,02010R1089-20231119
+TransportLinkSet,mt,Sett ta' Links tat-Trasport,7.3.1.11,02010R1089-20231119
+TransportNetwork,mt,Netwerk tat-Trasport,7.3.1.12,02010R1089-20231119
+TransportNode,mt,Nodu tat-Trasport,7.3.1.13,02010R1089-20231119
+TransportObject,mt,Oġġett tat-Trasport,7.3.1.14,02010R1089-20231119
+TransportPoint,mt,Punt tat-Trasport,7.3.1.15,02010R1089-20231119
+TransportProperty,mt,Proprjetà tat-Trasport,7.3.1.16,02010R1089-20231119
+VerticalPosition,mt,Pożizzjoni Vertikali,7.3.1.17,02010R1089-20231119
+AccessRestrictionValue,mt,Restrizzjoni tal-Aċċess,7.3.3.1,02010R1089-20231119
+RestrictionTypeValue,mt,Tip ta’ Restrizzjoni,7.3.3.2,02010R1089-20231119
+TransportTypeValue,mt,Tip ta’ Trasport,7.3.3.3,02010R1089-20231119
+AerodromeArea,mt,Erja ta' Ajrudrom,7.4.1.1,02010R1089-20231119
+AerodromeCategory,mt,Kategorija ta' Ajrudrom,7.4.1.2,02010R1089-20231119
+AerodromeNode,mt,Nodu ta' Ajrudrom,7.4.1.3,02010R1089-20231119
+AerodromeType,mt,Tip ta' Ajrudrom,7.4.1.4,02010R1089-20231119
+AirLink,mt,Link tal-Ajru,7.4.1.5,02010R1089-20231119
+AirLinkSequence,mt,Sekwenza ta' Links tal-Ajru,7.4.1.6,02010R1089-20231119
+AirNode,mt,Nodu tal-Ajru,7.4.1.7,02010R1089-20231119
+AirRoute,mt,Rotta tal-Ajru,7.4.1.8,02010R1089-20231119
+AirRouteLink,mt,Link ta' Rotta tal-Ajru,7.4.1.9,02010R1089-20231119
+AirspaceArea,mt,Żona ta' Spazju tal-Ajru,7.4.1.10,02010R1089-20231119
+ApronArea,mt,Erja tar-Rampa tal-Ajruport,7.4.1.11,02010R1089-20231119
+ConditionOfAirFacility,mt,Kundizzjoni tal-Faċilità tal-Ajru,7.4.1.12,02010R1089-20231119
+DesignatedPoint,mt,Punt Deżinjat,7.4.1.13,02010R1089-20231119
+ElementLength,mt,Tul tal-Element,7.4.1.14,02010R1089-20231119
+ElementWidth,mt,Wisa’ tal-Element,7.4.1.15,02010R1089-20231119
+FieldElevation,mt,Elevazzjoni tal-Kamp,7.4.1.16,02010R1089-20231119
+InstrumentApproachProcedure,mt,Proċedura tal-Approċċ Strumentali,7.4.1.17,02010R1089-20231119
+LowerAltitudeLimit,mt,Limitu Inferjuri tal-Altitudni,7.4.1.18,02010R1089-20231119
+Navaid,mt,Għajnuna għan-navigazzjoni,7.4.1.19,02010R1089-20231119
+ProcedureLink,mt,Link ta' Proċedura,7.4.1.20,02010R1089-20231119
+RunwayArea,mt,Erja tar-Runway,7.4.1.21,02010R1089-20231119
+RunwayCentrelinePoint,mt,Punt tal-Linja Tan-nofs tar-Runway,7.4.1.22,02010R1089-20231119
+StandardInstrumentArrival,mt,Wasla Strumentali Standard,7.4.1.23,02010R1089-20231119
+StandardInstrumentDeparture,mt,Tluq Strumentali Standard,7.4.1.24,02010R1089-20231119
+SurfaceComposition,mt,Kompożizzjoni tas-Superfiċje,7.4.1.25,02010R1089-20231119
+TaxiwayArea,mt,Erja tat-Taxiway,7.4.1.26,02010R1089-20231119
+TouchDownLiftOff,mt,Erja tat-Touch Down Lift Off,7.4.1.27,02010R1089-20231119
+UpperAltitudeLimit,mt,Limitu ta' Altitudni l-Iżjed Għoli,7.4.1.28,02010R1089-20231119
+UseRestriction,mt,Restrizzjoni tal-Użu,7.4.1.29,02010R1089-20231119
+AerodromeCategoryValue,mt,Kategorija tal-Ajrudrom,7.4.2.1,02010R1089-20231119
+AerodromeTypeValue,mt,Tip ta’ Ajrudrom,7.4.2.2,02010R1089-20231119
+AirRouteLinkClassValue,mt,Klassi ta’ Links ta’ Rotot tal-Ajru,7.4.2.3,02010R1089-20231119
+AirRouteTypeValue,mt,Tip ta’ Rotta tal-Ajru,7.4.2.4,02010R1089-20231119
+AirUseRestrictionValue,mt,Restrizzjoni fuq l-Użu tal-Ajru,7.4.2.5,02010R1089-20231119
+AirspaceAreaTypeValue,mt,Tip ta’ Żona tal-Ispazju tal-Ajru,7.4.2.6,02010R1089-20231119
+NavaidTypeValue,mt,Tip ta’ Għajnuna għan-Navigazzjoni,7.4.2.7,02010R1089-20231119
+PointRoleValue,mt,Rwol tal-Punt,7.4.2.8,02010R1089-20231119
+RunwayTypeValue,mt,Tip ta’ Runway,7.4.2.9,02010R1089-20231119
+SurfaceCompositionValue,mt,Kompożizzjoni tas-Superfiċje,7.4.2.10,02010R1089-20231119
+CablewayLink,mt,Link ta' Rotta b'Kablaġġ,7.5.1.1,02010R1089-20231119
+CablewayLinkSequence,mt,Sekwenza ta' Links ta' Rotta b'Kablaġġ,7.5.1.2,02010R1089-20231119
+CablewayLinkSet,mt,Sett ta' Links ta' Rotta b'Kablaġġ,7.5.1.3,02010R1089-20231119
+CablewayNode,mt,Nodu ta' Rotta b'Kablaġġ,7.5.1.4,02010R1089-20231119
+CablewayTypeValue,mt,Tip ta’ Rotta bil-Kablaġġ,7.5.2.1,02010R1089-20231119
+DesignSpeed,mt,Veloċità skont id-Disinn,7.6.1.1,02010R1089-20231119
+NominalTrackGauge,mt,Wisa' Nominali Bejn il-Binarji ta' Linja Ferrovjarja,7.6.1.2,02010R1089-20231119
+NumberOfTracks,mt,Għadd ta' Linji Ferrovjarji,7.6.1.3,02010R1089-20231119
+RailwayArea,mt,Erja Ferrovjarja,7.6.1.4,02010R1089-20231119
+RailwayElectrification,mt,Elettrifikazzjoni Ferrovjarja,7.6.1.5,02010R1089-20231119
+RailwayLine,mt,Rotta Ferrovjarja,7.6.1.6,02010R1089-20231119
+RailwayLink,mt,Link Ferrovjarju,7.6.1.7,02010R1089-20231119
+RailwayLinkSequence,mt,Sekwenza ta' Links Ferrovjarji,7.6.1.8,02010R1089-20231119
+RailwayNode,mt,Nodu Ferrovjarju,7.6.1.9,02010R1089-20231119
+RailwayStationArea,mt,Erja ta' Stazzjon Ferrovjarju,7.6.1.10,02010R1089-20231119
+RailwayStationCode,mt,Kodiċi ta' Stazzjon Ferrovjarju,7.6.1.11,02010R1089-20231119
+RailwayStationNode,mt,Nodu ta' Stazzjon Ferrovjarju,7.6.1.12,02010R1089-20231119
+RailwayType,mt,Tip Ferrovjarju,7.6.1.13,02010R1089-20231119
+RailwayUse,mt,Użu Ferrovjarju,7.6.1.14,02010R1089-20231119
+RailwayYardArea,mt,Erja ta' Depost Ferrovjarju,7.6.1.15,02010R1089-20231119
+RailwayYardNode,mt,Nodu ta' Depost Ferrovjarju,7.6.1.16,02010R1089-20231119
+FormOfRailwayNodeValue,mt,Nodu tal-Forma Ferrovjarja,7.6.3.1,02010R1089-20231119
+RailwayTypeValue,mt,Tip Ferrovjarju,7.6.3.2,02010R1089-20231119
+RailwayUseValue,mt,Użu Ferrovjarju,7.6.3.3,02010R1089-20231119
+MinMaxTrackValue,mt,Għadd Minimu jew Massimu tal-Linji Ferrovjarji,7.6.3.4,02010R1089-20231119
+TrackGaugeCategoryValue,mt,Kategorija tal-Wisa’ Bejn il-Binarji tal-Linja Ferrovjarja,7.6.3.5,02010R1089-20231119
+ERoad,mt,Triq-E,7.7.1.1,02010R1089-20231119
+FormOfWay,mt,Forma Tal-Mogħdija,7.7.1.2,02010R1089-20231119
+FunctionalRoadClass,mt,Klassi tat-Triq Funzjonali,7.7.1.3,02010R1089-20231119
+NumberOfLanes,mt,Għadd Ta’ Korsiji,7.7.1.4,02010R1089-20231119
+Road,mt,Triq,7.7.1.5,02010R1089-20231119
+RoadArea,mt,Erja tat-Triq,7.7.1.6,02010R1089-20231119
+RoadLink,mt,Link tat-Toroq,7.7.1.7,02010R1089-20231119
+RoadLinkSequence,mt,Sekwenza ta' Links tat-toroq,7.7.1.8,02010R1089-20231119
+RoadName,mt,Isem it-Triq,7.7.1.9,02010R1089-20231119
+RoadNode,mt,Nodu tat-Triq,7.7.1.10,02010R1089-20231119
+RoadServiceArea,mt,Erja ta' Servizz fit-Triq,7.7.1.11,02010R1089-20231119
+RoadServiceType,mt,Tip ta' Servizz fit-Triq,7.7.1.12,02010R1089-20231119
+RoadSurfaceCategory,mt,Kategorija ta' Superfiċje tat-Triq,7.7.1.13,02010R1089-20231119
+RoadWidth,mt,Il-Wisa’ tat-Triq,7.7.1.14,02010R1089-20231119
+SpeedLimit,mt,Limitu tal-Veloċità,7.7.1.15,02010R1089-20231119
+VehicleTrafficArea,mt,Erja tat-Traffiku tal-Vetturi,7.7.1.16,02010R1089-20231119
+AreaConditionValue,mt,Kundizzjoni taż-Żona,7.7.3.1,02010R1089-20231119
+FormOfRoadNodeValue,mt,Nodu tal-Forma tat-Triq,7.7.3.2,02010R1089-20231119
+FormOfWayValue,mt,Forma tal-Mogħdija,7.7.3.3,02010R1089-20231119
+RoadPartValue,mt,Parti tat-Triq,7.7.3.4,02010R1089-20231119
+RoadServiceTypeValue,mt,Tip ta’ Servizz tat-Triq,7.7.3.5,02010R1089-20231119
+RoadSurfaceCategoryValue,mt,Kategorija tas-Superfiċje tat-Triq,7.7.3.6,02010R1089-20231119
+ServiceFacilityValue,mt,Faċilità ta’ Servizz,7.7.3.7,02010R1089-20231119
+SpeedLimitSourceValue,mt,Sors tal-Limitu tal-Veloċità,7.7.3.8,02010R1089-20231119
+VehicleTypeValue,mt,Tip ta’ Vettura,7.7.3.9,02010R1089-20231119
+WeatherConditionValue,mt,Kundizzjoni tat-Temp,7.7.3.10,02010R1089-20231119
+FunctionalRoadClassValue,mt,Klassi tat-Triq Funzjonali,7.7.3.11,02010R1089-20231119
+MinMaxLaneValue,mt,Għadd Minimu Jew Massimu ta’ Korsiji,7.7.3.12,02010R1089-20231119
+SpeedLimitMinMaxValue,mt,Natura tal-Limitu tal-Veloċità,7.7.3.13,02010R1089-20231119
+Buoy,mt,Baga,7.8.1.2,02010R1089-20231119
+CEMTClass,mt,Klassi tas-CEMT,7.8.1.3,02010R1089-20231119
+ConditionOfWaterFacility,mt,Kundizzjoni tal-Faċilità tal-Ilma,7.8.1.4,02010R1089-20231119
+FairwayArea,mt,Erja tal-Kanali Navigabbli,7.8.1.5,02010R1089-20231119
+FerryCrossing,mt,Qsim b'mezz ta' trasport tul korp tal-ilma,7.8.1.6,02010R1089-20231119
+FerryUse,mt,Użu ta' mezz ta' trasport tul korp tal-ilma,7.8.1.7,02010R1089-20231119
+InlandWaterway,mt,Passaġġ fuq l-Ilma Intern,7.8.1.8,02010R1089-20231119
+MarineWaterway,mt,Passaġġ fuq l-Ilma Baħar,7.8.1.9,02010R1089-20231119
+PortArea,mt,Erja tal-Port,7.8.1.10,02010R1089-20231119
+PortNode,mt,Nodu tal-Port,7.8.1.11,02010R1089-20231119
+RestrictionForWaterVehicles,mt,Restrizzjoni Għal Vetturi tal-Ilma,7.8.1.12,02010R1089-20231119
+TrafficSeparationScheme,mt,Skema ta' Separazzjoni tat-Traffiku,7.8.1.13,02010R1089-20231119
+TrafficSeparationSchemeArea,mt,Erja ta' Skema ta' Separazzjoni tat-Traffiku,7.8.1.14,02010R1089-20231119
+TrafficSeparationSchemeCrossing,mt,Qsim ta' Skema ta' Separazzjoni tat-Traffiku,7.8.1.15,02010R1089-20231119
+TrafficSeparationSchemeLane,mt,Korsija ta' Skema ta' Separazzjoni tat-Traffiku,7.8.1.16,02010R1089-20231119
+TrafficSeparationSchemeRoundabout,mt,Roundabout ta' Skema ta' Separazzjoni tat-Traffiku,7.8.1.17,02010R1089-20231119
+TrafficSeparationSchemeSeparator,mt,Separatur ta' Skema ta' Separazzjoni tat-Traffiku,7.8.1.18,02010R1089-20231119
+WaterLinkSequence,mt,Sekwenza ta' Links tal-Ilma,7.8.1.19,02010R1089-20231119
+WaterNode,mt,Nodu tal-Ilma,7.8.1.20,02010R1089-20231119
+WaterTrafficFlowDirection,mt,Direzzjoni tal-Fluss tat-Traffiku fl-Ilma,7.8.1.21,02010R1089-20231119
+Waterway,mt,Passaġġ fuq l-Ilma,7.8.1.22,02010R1089-20231119
+WaterwayLink,mt,Link ta' Passaġġ fuq l-Ilma,7.8.1.23,02010R1089-20231119
+WaterwayNode,mt,Nodu ta' Passaġġi fuq l-Ilma,7.8.1.24,02010R1089-20231119
+FerryUseValue,mt,Użu tal-Laneċ,7.8.3.1,02010R1089-20231119
+FormOfWaterwayNodeValue,mt,Nodu tal-Forma tal-Passaġġ fuq l-Ilma,7.8.3.2,02010R1089-20231119
+CEMTClassValue,mt,Klassi tas-CEMT,7.8.3.3,02010R1089-20231119
+HydroObject,mt,Oġġett Idro,8.3.1.1,02010R1089-20231119
+HydroIdentifier,mt,Identifikatur Idro,8.3.2.1,02010R1089-20231119
+HydroNode,mt,Nodu Idro,8.4.1.1,02010R1089-20231119
+WatercourseLink,mt,Link ta' Kanal tal-Ilma,8.4.1.2,02010R1089-20231119
+WatercourseLinkSequence,mt,Sekwenza ta' Links ta' Kanali tal-Ilma,8.4.1.3,02010R1089-20231119
+WatercourseSeparatedCrossing,mt,Qsim Separat ta' Kanali tal-Ilma,8.4.1.4,02010R1089-20231119
+HydroNodeCategoryValue,mt,Kategorija Nodu Idro,8.4.2.1,02010R1089-20231119
+Crossing,mt,Qsim,8.5.1.1,02010R1089-20231119
+DamOrWeir,mt,Diga jew Ilqugħ,8.5.1.2,02010R1089-20231119
+DrainageBasin,mt,Baċir tal-Iskular,8.5.1.3,02010R1089-20231119
+Embankment,mt,Imbankment,8.5.1.4,02010R1089-20231119
+Falls,mt,Kaskati,8.5.1.5,02010R1089-20231119
+FluvialPoint,mt,Punt tax-Xmajjar,8.5.1.6,02010R1089-20231119
+Ford,mt,Baxxfond,8.5.1.7,02010R1089-20231119
+HydroPointOfInterest,mt,Punt ta' Interess Idro,8.5.1.8,02010R1089-20231119
+LandWaterBoundary,mt,Limitu bejn l-Art u l-Ilma,8.5.1.11,02010R1089-20231119
+Lock,mt,Xatba,8.5.1.12,02010R1089-20231119
+ManMadeObject,mt,Oġġett Magħmul mill-Bniedem,8.5.1.13,02010R1089-20231119
+Rapids,mt,Rapidi,8.5.1.17,02010R1089-20231119
+RiverBasin,mt,Baċir tax-Xmara,8.5.1.18,02010R1089-20231119
+Shore,mt,Plajja,8.5.1.19,02010R1089-20231119
+ShorelineConstruction,mt,Bini mal-Linja tal-Kosta,8.5.1.20,02010R1089-20231119
+Sluice,mt,Sieqja,8.5.1.21,02010R1089-20231119
+StandingWater,mt,Ilma Qiegħed,8.5.1.22,02010R1089-20231119
+SurfaceWater,mt,Ilma tas-Superfiċje,8.5.1.23,02010R1089-20231119
+Watercourse,mt,Kanal tal-ilma,8.5.1.24,02010R1089-20231119
+Wetland,mt,Art Mistagħdra,8.5.1.25,02010R1089-20231119
+HydroOrderCode,mt,Kodiċi tal-Ordni Idro,8.5.2.1,02010R1089-20231119
+WidthRange,mt,Il-Firxa tal-Wisa’,8.5.2.2,02010R1089-20231119
+CrossingTypeValue,mt,Tip ta’ Qsim,8.5.4.1,02010R1089-20231119
+HydrologicalPersistenceValue,mt,Persistenza Idroloġika,8.5.4.2,02010R1089-20231119
+ShoreTypeValue,mt,Tip ta’ Plajja,8.5.4.4,02010R1089-20231119
+WaterLevelValue,mt,Livell tal-Ilma,8.5.4.5,02010R1089-20231119
+OriginValue,mt,Oriġini,8.5.4.6,02010R1089-20231119
+ProtectedSite,mt,Sit Protett,9.1.1,02010R1089-20231119
+DesignationType,mt,Tip ta' Deżinjazzjoni,9.2.1,02010R1089-20231119
+DesignationSchemeValue,mt,Skema ta’ Deżinjazzjoni,9.4.1,02010R1089-20231119
+DesignationValue,mt,Deżinjazzjoni,9.4.2,02010R1089-20231119
+IUCNDesignationValue,mt,Deżinjazzjoni tal-IUCN,9.4.3,02010R1089-20231119
+NationalMonumentsRecordDesignationValue,mt,Deżinjazzjoni tar-Reġistru tal-Monumenti Nazzjonali,9.4.4,02010R1089-20231119
+Natura2000DesignationValue,mt,Deżinjazzjoni Natura2000,9.4.5,02010R1089-20231119
+RamsarDesignationValue,mt,Deżinjazzjoni ta’ Ramsar,9.4.6,02010R1089-20231119
+UNESCOManAndBiosphereProgrammeDesignationValue,mt,Deżinjazzjoni tal-Programm tal-Unesco dwar il-Bniedem u l-Bijosfera,9.4.7,02010R1089-20231119
+UNESCOWorldHeritageDesignationValue,mt,Deżinjazzjoni ta’ Wirt Dinji tal-Unesco,9.4.8,02010R1089-20231119
+ProtectionClassificationValue,mt,Klassifikazzjoni tal-Protezzjoni,9.4.9,02010R1089-20231119
+ElevationPropertyTypeValue,mt,Tip ta’ Proprjetà tal-Elevazzjoni,1.3.1.1,02010R1089-20231119
+SurfaceTypeValue,mt,Tip ta’ Superfiċje,1.3.1.2,02010R1089-20231119
+ElevationGridCoverage,mt,Elevazzjoni Kopertura ta’ Grilja,1.4.1.1,02010R1089-20231119
+ElevationGridCoverageAggregation,mt,Aggregazzjoni ta’ Elevazzjoni Kopertura ta’ Grilja,1.4.2.1,02010R1089-20231119
+ElevationVectorObject,mt,Oġġett ta’ Vettur ta’ Elevazzjoni,1.5.1.1,02010R1089-20231119
+SpotElevation,mt,Elevazzjoni fil-Post,1.5.1.2,02010R1089-20231119
+ContourLine,mt,Linja ta’ Kontorn,1.5.1.3,02010R1089-20231119
+BreakLine,mt,Linja ta’ Qsim,1.5.1.4,02010R1089-20231119
+VoidArea,mt,Żona Nulla,1.5.1.5,02010R1089-20231119
+IsolatedArea,mt,Żona Iżolata,1.5.1.6,02010R1089-20231119
+ChartDatum,mt,Datum ta’ Ċart,1.5.2.1,02010R1089-20231119
+BreakLineTypeValue,mt,Tip ta’ Linja ta’ Qsim,1.5.4.1,02010R1089-20231119
+SpotElevationClassValue,mt,Klassifikazzjoni ta’ Elevazzjonijiet fil-Post,1.5.4.2,02010R1089-20231119
+SpotElevationTypeValue,mt,Tip ta’ Elevazzjoni fil-Post,1.5.4.3,02010R1089-20231119
+ContourLineTypeValue,mt,Tip ta’ Linja ta’ Kontorn,1.5.4.4,02010R1089-20231119
+ElevationTIN,mt,Elevazzjoni TIN,1.6.1.1,02010R1089-20231119
+LandCoverNomenclature,mt,Nomenklatura ta’ Kopertura tal-Art,2.3.1.1,02010R1089-20231119
+LandCoverClassValue,mt,Klassi ta’ Kopertura tal-Art,2.3.2.1,02010R1089-20231119
+LandCoverDataset,mt,Sett ta’ Dejta ta’ Kopertura tal-Art,2.4.1.1,02010R1089-20231119
+LandCoverUnit,mt,Unità ta’ Kopertura tal-Art,2.4.1.2,02010R1089-20231119
+LandCoverObservation,mt,Osservazzjoni ta’ Kopertura tal-Art,2.4.2.1,02010R1089-20231119
+LandCoverValue,mt,Kopertura tal-Art,2.4.2.2,02010R1089-20231119
+LandCoverGridCoverage,mt,Kopertura ta’ Grilja ta’ Kopertura tal-Art,2.5.1.1,02010R1089-20231119
+OrthoimageCoverage,mt,Kopertura ta’ Ortoimmaġni,3.2.1,02010R1089-20231119
+MosaicElement,mt,Element ta’ Mużajk,3.2.2,02010R1089-20231119
+SingleMosaicElement,mt,Element ta’ Mużajk Wieħed,3.2.3,02010R1089-20231119
+AggregatedMosaicElement,mt,Element ta’ Mużajk Aggregat,3.2.4,02010R1089-20231119
+OrthoimageAggregation,mt,Aggregazzjoni ta’ Ortoimmaġnijiet,3.3.1,02010R1089-20231119
+InterpolationMethodValue,mt,Metodu ta’ Interpolazzjoni,3.4.1,02010R1089-20231119
+AnthropogenicGeomorphologicFeature,mt,Karatteristika Ġeomorfoloġika Antropoġenika,4.2.1.1,02010R1089-20231119
+Borehole,mt,Spiera,4.2.1.2,02010R1089-20231119
+Fold,mt,Tinja,4.2.1.3,02010R1089-20231119
+GeologicCollection,mt,Ġabra Ġeoloġika,4.2.1.4,02010R1089-20231119
+GeologicEvent,mt,Avveniment Ġeoloġiku,4.2.1.5,02010R1089-20231119
+GeologicFeature,mt,Karatteristika Ġeoloġika,4.2.1.6,02010R1089-20231119
+GeologicStructure,mt,Struttura Ġeoloġika,4.2.1.7,02010R1089-20231119
+GeologicUnit,mt,Unità Ġeoloġika,4.2.1.8,02010R1089-20231119
+GeomorphologicFeature,mt,Karatteristika Ġeomorfoloġika,4.2.1.9,02010R1089-20231119
+MappedFeature,mt,Karatteristika Mmappjata,4.2.1.10,02010R1089-20231119
+MappedInterval,mt,Intervall Immappjat,4.2.1.11,02010R1089-20231119
+NaturalGeomorphologicFeature,mt,Karatteristika Ġeomorfoloġika Naturali,4.2.1.12,02010R1089-20231119
+CompositionPart,mt,Parti minn Kompożizzjoni,4.2.2.1,02010R1089-20231119
+ThematicClass,mt,Klassi Tematika,4.2.2.2,02010R1089-20231119
+AnthropogenicGeomorphologicFeatureTypeValue,mt,Tip ta’ Karatteristika Ġeomorfoloġika Antropoġenika,4.2.3.1,02010R1089-20231119
+BoreholePurposeValue,mt,Skop ta’ Spiera,4.2.3.2,02010R1089-20231119
+CollectionTypeValue,mt,Tip ta’ Ġabra,4.2.3.3,02010R1089-20231119
+CompositionPartRoleValue,mt,Rwol ta’ Parti minn Kompożizzjoni,4.2.3.4,02010R1089-20231119
+EventEnvironmentValue,mt,Ambjent ta’ Avveniment,4.2.3.5,02010R1089-20231119
+EventProcessValue,mt,Proċess ta’ Avveniment,4.2.3.6,02010R1089-20231119
+FaultTypeValue,mt,Tip ta’ Kisra Ġeoloġika,4.2.3.7,02010R1089-20231119
+FoldProfileTypeValue,mt,Tip ta’ Profil ta’ Tinja,4.2.3.8,02010R1089-20231119
+GeochronologicEraValue,mt,Era Ġeokronoloġika,4.2.3.9,02010R1089-20231119
+GeologicUnitTypeValue,mt,Tip ta’ Unità Ġeoloġika,4.2.3.10,02010R1089-20231119
+GeomorphologicActivityValue,mt,Attività Ġeomorfoloġika,4.2.3.11,02010R1089-20231119
+LithologyValue,mt,Litoloġija,4.2.3.12,02010R1089-20231119
+MappingFrameValue,mt,Qafas ta’ Mmappjar,4.2.3.13,02010R1089-20231119
+NaturalGeomorphologicFeatureTypeValue,mt,Tip ta’ Karatteristika Ġeomorfoloġika Naturali,4.2.3.14,02010R1089-20231119
+ThematicClassValue,mt,Klassi Tematika,4.2.3.15,02010R1089-20231119
+ThematicClassificationValue,mt,Klassifikazzjoni Tematika,4.2.3.16,02010R1089-20231119
+Campaign,mt,Kampanja,4.3.1.1,02010R1089-20231119
+GeophObject,mt,Oġġet Ġeofiżiku,4.3.1.2,02010R1089-20231119
+GeophMeasurement,mt,Kejl Ġeofiżiku,4.3.1.3,02010R1089-20231119
+GeophObjectSet,mt,Sett ta’ Oġġetti Ġeofiżiċi,4.3.1.4,02010R1089-20231119
+GeophProfile,mt,Profil Ġeofiżiku,4.3.1.5,02010R1089-20231119
+GeophStation,mt,Stazzjon Ġeofiżiku,4.3.1.6,02010R1089-20231119
+GeophSwath,mt,Radda Ġeofiżika,4.3.1.7,02010R1089-20231119
+CampaignTypeValue,mt,Tip ta’ Kampanja,4.3.2.1,02010R1089-20231119
+NetworkNameValue,mt,Isem ta’ Network,4.3.2.2,02010R1089-20231119
+PlatformTypeValue,mt,Tip ta’ Pjattaforma,4.3.2.3,02010R1089-20231119
+ProfileTypeValue,mt,Tip ta’ Profil,4.3.2.4,02010R1089-20231119
+StationRankValue,mt,Grad ta’ Stazzjon,4.3.2.5,02010R1089-20231119
+StationTypeValue,mt,Tip ta’ Stazzjon,4.3.2.6,02010R1089-20231119
+SurveyTypeValue,mt,Tip ta’ Stħarriġ,4.3.2.7,02010R1089-20231119
+SwathTypeValue,mt,Tip ta’ Radda,4.3.2.8,02010R1089-20231119
+ActiveWell,mt,Bir Attiv,4.4.1.1,02010R1089-20231119
+Aquiclude,mt,Akwiklud,4.4.1.2,02010R1089-20231119
+Aquifer,mt,Akwifer,4.4.1.3,02010R1089-20231119
+AquiferSystem,mt,Sistema ta’ Akwiferi,4.4.1.4,02010R1089-20231119
+Aquitard,mt,Akwitard,4.4.1.5,02010R1089-20231119
+GroundWaterBody,mt,Korp ta’ Ilma ta’ Taħt l-Art,4.4.1.6,02010R1089-20231119
+HydrogeologicalObject,mt,Oġġett Idroġeoloġiku,4.4.1.7,02010R1089-20231119
+HydrogeologicalObjectManMade,mt,Oġġett Idroġeoloġiku Magħmul mill-Bniedem,4.4.1.8,02010R1089-20231119
+HydrogeologicalObjectNatural,mt,Oġġett Idroġeoloġiku Naturali,4.4.1.9,02010R1089-20231119
+HydrogeologicalUnit,mt,Unità Idroġeoloġika,4.4.1.10,02010R1089-20231119
+HydrogeologicalSurface,mt,Superfiċje Idroġeoloġika,4.4.2.1,02010R1089-20231119
+PiezometricState,mt,Stat Pjeżometriku,4.4.2.2,02010R1089-20231119
+QuantityValue,mt,Valur ta’ Kwantità,4.4.2.3,02010R1089-20231119
+ActiveWellTypeValue,mt,Tip ta’ Bir Attiv,4.4.3.1,02010R1089-20231119
+AquiferMediaTypeValue,mt,Tip ta’ Midja ta’ Akwifer,4.4.3.2,02010R1089-20231119
+AquiferTypeValue,mt,Tip ta’ Akwifer,4.4.3.3,02010R1089-20231119
+ConditionOfGroundwaterValue,mt,Kundizzjoni tal-Ilma ta’ Taħt l-Art,4.4.3.4,02010R1089-20231119
+HydroGeochemicalRockTypeValue,mt,Tip Idroġeokimiku ta’ Blat,4.4.3.5,02010R1089-20231119
+NaturalObjectTypeValue,mt,Tip ta’ Oġġett Naturali,4.4.3.6,02010R1089-20231119
+StatusCodeTypeValue,mt,Tip ta’ Kodiċi ta’ Status,4.4.3.7,02010R1089-20231119
+WaterPersistenceValue,mt,Persistenza tal-Ilma,4.4.3.8,02010R1089-20231119
+WaterSalinityValue,mt,Salinità tal-Ilma,4.4.3.9,02010R1089-20231119
+StatisticalUnit,mt,Unità Statistika,1.2.1.1,02010R1089-20231119
+VectorStatisticalUnit,mt,Unità Statistika ta’ Vettur,1.3.1.1,02010R1089-20231119
+AreaStatisticalUnit,mt,Unità Statistika ta’ Erja,1.3.1.2,02010R1089-20231119
+StatisticalTessellation,mt,Tassellazzjoni Statistika,1.3.1.3,02010R1089-20231119
+Evolution,mt,Evoluzzjoni,1.3.1.4,02010R1089-20231119
+VectorStatisticalUnitGeometry,mt,Ġeometrija ta’ Unità Statistika ta’ Vettur,1.3.2.1,02010R1089-20231119
+GeometryDescriptor,mt,Deskrittur ta’ Ġeometrija,1.3.2.2,02010R1089-20231119
+GeometryTypeValue,mt,Tip ta’ Ġeometrija,1.3.3.1,02010R1089-20231119
+EvolutionTypeValue,mt,Tip ta’ Evoluzzjoni,1.3.3.2,02010R1089-20231119
+StatisticalGridCell,mt,Ċellula ta’ Grilja Statistika,1.4.1.1,02010R1089-20231119
+StatisticalGrid,mt,Grilja Statistika,1.4.1.2,02010R1089-20231119
+GridPosition,mt,Pożizzjoni fil-Grilja,1.4.2.1,02010R1089-20231119
+StatisticalGridResolution,mt,Riżoluzzjoni ta’ Grilja Statistika,1.4.2.2,02010R1089-20231119
+AbstractConstruction,mt,Kostruzzjoni Astratta,2.3.1.1,02010R1089-20231119
+AbstractBuilding,mt,Bini Astratt,2.3.1.2,02010R1089-20231119
+Building,mt,Bini,2.3.1.3,02010R1089-20231119
+BuildingPart,mt,Parti ta’ Bini,2.3.1.4,02010R1089-20231119
+CurrentUse,mt,Użu Kurrenti,2.3.2.1,02010R1089-20231119
+DateOfEvent,mt,Data Ta’ Avveniment,2.3.2.2,02010R1089-20231119
+Elevation,mt,Elevazzjoni,2.3.2.3,02010R1089-20231119
+ExternalReference,mt,Referenza Esterna,2.3.2.4,02010R1089-20231119
+HeightAboveGround,mt,Għoli ’L Fuq mill-Art,2.3.2.5,02010R1089-20231119
+BuildingGeometry2D,mt,Ġeometrija 2D ta’ Bini,2.3.2.6,02010R1089-20231119
+BuildingNatureValue,mt,Natura ta’ Bini,2.3.3.1,02010R1089-20231119
+ConditionOfConstructionValue,mt,Kundizzjoni Ta’ Kostruzzjoni,2.3.3.2,02010R1089-20231119
+CurrentUseValue,mt,Użu Kurrenti,2.3.3.3,02010R1089-20231119
+ElevationReferenceValue,mt,Referenza ta’ Elevazzjoni,2.3.3.4,02010R1089-20231119
+HeightStatusValue,mt,Status tal-Għoli,2.3.3.5,02010R1089-20231119
+HorizontalGeometryReferenceValue,mt,Referenza ta’ Ġeometrija Orizzontali,2.3.3.6,02010R1089-20231119
+BuildingGeometry3DLoD,mt,LoD Geometry3D ta’ Bini,2.5.2.1,02010R1089-20231119
+BuildingGeometry3DLoD1,mt,LoD1 Geometry3D ta’ Bini,2.5.2.2,02010R1089-20231119
+BuildingGeometry3DLoD2,mt,LoD2 Geometry3D ta’ Bini,2.5.2.3,02010R1089-20231119
+DerivedSoilProfile,mt,Profil tal-Ħamrija Derivat,3.1.1,02010R1089-20231119
+ObservedSoilProfile,mt,Profil Osservat ta’ Ħamrija,3.1.2,02010R1089-20231119
+ProfileElement,mt,Element ta’ Profil,3.1.3,02010R1089-20231119
+SoilBody,mt,Korp ta’ Ħamrija,3.1.4,02010R1089-20231119
+SoilDerivedObject,mt,Oġġett Derivat mill-Ħamrija,3.1.5,02010R1089-20231119
+SoilHorizon,mt,Orizzont ta’ Ħamrija,3.1.6,02010R1089-20231119
+SoilLayer,mt,Saff ta’ Ħamrija,3.1.7,02010R1089-20231119
+SoilPlot,mt,Roqgħa Ħamrija,3.1.8,02010R1089-20231119
+SoilProfile,mt,Profil ta’ Ħamrija,3.1.9,02010R1089-20231119
+SoilSite,mt,Sit ta’ Ħamrija,3.1.10,02010R1089-20231119
+SoilThemeCoverage,mt,Kopertura tat-Tema tal-Ħamrija,3.1.11,02010R1089-20231119
+SoilThemeDescriptiveCoverage,mt,Kopertura Deskrittiva tat-Tema tal-Ħamrija,3.1.12,02010R1089-20231119
+DerivedProfilePresenceInSoilBody,mt,Preżenza ta’ Profil Derivat fil-Korp ta’ Ħamrija,3.2.1,02010R1089-20231119
+FAOHorizonNotationType,mt,Tip ta’ Notazzjoni tal-Orizzonti tal-FAO,3.2.2,02010R1089-20231119
+OtherHorizonNotationType,mt,Tip Ieħor ta’ Notazzjoni tal-Orizzonti,3.2.3,02010R1089-20231119
+OtherSoilNameType,mt,Tip Ieħor ta’ Isem ta’ Ħamrija,3.2.4,02010R1089-20231119
+ParticleSizeFractionType,mt,Tip ta’ Frazzjoni ta’ Daqs ta’ Partiċella,3.2.5,02010R1089-20231119
+SoilThemeDescriptiveParameterType,mt,Tip ta’ Parametru Deskrittiv tat-Tema tal-Ħamrija,3.2.7,02010R1089-20231119
+SoilThemeParameterType,mt,Tip ta’ Parametru tat-Tema tal-Ħamrija,3.2.8,02010R1089-20231119
+WRBQualifierGroupType,mt,Tip ta’ Grupp Kwalifikatur tad-WRB,3.2.9,02010R1089-20231119
+WRBSoilNameType,mt,Tip ta’ Isem ta’ Ħamrija tad-WRB,3.2.10,02010R1089-20231119
+FAOHorizonMasterValue,mt,Prinċipali tal-Orizzont tal-FAO,3.3.1,02010R1089-20231119
+FAOHorizonSubordinateValue,mt,Subordinat tal-Orizzont tal-FAO,3.3.2,02010R1089-20231119
+FAOPrimeValue,mt,Prim tal-FAO,3.3.3,02010R1089-20231119
+OtherHorizonNotationTypeValue,mt,Tip Ieħor ta’ Notazzjoni tal-Orizzonti,3.3.4,02010R1089-20231119
+OtherSoilNameTypeValue,mt,Tip Ieħor ta’ Isem ta’ Ħamrija,3.3.5,02010R1089-20231119
+LayerGenesisProcessStateValue,mt,Stat ta’ Proċess ta’ Ġenesi ta’ Saff,3.3.6,02010R1089-20231119
+LayerTypeValue,mt,Tip ta’ Saff,3.3.7,02010R1089-20231119
+ProfileElementParameterNameValue,mt,Isem ta’ Parametru ta’ Element tal-Profil,3.3.8,02010R1089-20231119
+SoilDerivedObjectParameterNameValue,mt,Isem ta’ Parametru ta’ Oġġett Derivat mill-Ħamrija,3.3.9,02010R1089-20231119
+SoilInvestigationPurposeValue,mt,Skop ta’ Investigazzjoni ta’ Ħamrija,3.3.10,02010R1089-20231119
+SoilPlotTypeValue,mt,Tip ta’ Roqgħa Ħamrija,3.3.11,02010R1089-20231119
+SoilProfileParameterNameValue,mt,Isem ta’ Parametru ta’ Profil tal-Ħamrija,3.3.12,02010R1089-20231119
+SoilSiteParameterNameValue,mt,Isem ta’ Parametru ta’ Sit tal-Ħamrija,3.3.13,02010R1089-20231119
+WRBQualifierPlaceValue,mt,Post ta’ Kwalifikatur tad-WRB,3.3.14,02010R1089-20231119
+WRBQualifierValue,mt,Kwalifikaturi tad-WRB,3.3.15,02010R1089-20231119
+WRBReferenceSoilGroupValue,mt,Grupp ta’ Referenza dwar il-Ħamrija tad-WRB (RSG),3.3.16,02010R1089-20231119
+WRBSpecifierValue,mt,Speċifikaturi tad-WRB,3.3.17,02010R1089-20231119
+HILUCSPercentage,mt,Perċentwal tal-HILUCS,4.3.1.1,02010R1089-20231119
+HILUCSPresence,mt,Preżenza tal-HILUCS,4.3.1.2,02010R1089-20231119
+SpecificPercentage,mt,Perċentwal Speċifiku,4.3.1.3,02010R1089-20231119
+SpecificPresence,mt,Preżenza Speċifika,4.3.1.4,02010R1089-20231119
+LandUseClassificationValue,mt,Klassifikazzjoni tal-Użi tal-Art,4.3.2.2,02010R1089-20231119
+ExistingLandUseDataSet,mt,Sett ta’ Dejta tal-Użu Eżistenti tal-Art,4.4.1.1,02010R1089-20231119
+ExistingLandUseObject,mt,Oġġett tal-Użu Eżistenti tal-Art,4.4.1.2,02010R1089-20231119
+ExistingLandUseGrid,mt,Grilja tal-Użu Eżistenti tal-Art,4.5.1.1,02010R1089-20231119
+ExistingLandUseSample,mt,Kampjun tal-Użu Eżistenti tal-Art,4.6.1.1,02010R1089-20231119
+SampledExistingLandUseDataSet,mt,Sett ta’ Dejta tal-Użu Eżistenti tal-Art li Minnu Ttieħdu Kampjuni,4.6.1.2,02010R1089-20231119
+OfficialDocumentation,mt,Dokumentazzjoni Uffiċjali,4.7.1.1,02010R1089-20231119
+SpatialPlan,mt,Pjan Ġeografiku,4.7.1.2,02010R1089-20231119
+SupplementaryRegulation,mt,Regolament Supplimentari,4.7.1.3,02010R1089-20231119
+ZoningElement,mt,Element ta’ Tqassim f’Żoni,4.7.1.4,02010R1089-20231119
+BackgroundMapValue,mt,Mappa tal-Isfond,4.7.2.1,02010R1089-20231119
+DimensioningIndicationCharacterValue,mt,Indikazzjoni ta’ Dimensjonar b’Karattri bħala Valuri,4.7.2.2,02010R1089-20231119
+DimensioningIndicationIntegerValue,mt,Indikazzjoni ta’ Dimensjonar b’Intiġers bħala Valuri,4.7.2.3,02010R1089-20231119
+DimensioningIndicationMeasureValue,mt,Indikazzjoni ta’ Dimensjonar b’Kejl bħala Valuri,4.7.2.4,02010R1089-20231119
+DimensioningIndicationRealValue,mt,Indikazzjoni ta’ Dimensjonar b’Valuri Reali,4.7.2.5,02010R1089-20231119
+DimensioningIndicationValue,mt,Indikazzjoni ta’ Dimensjonar,4.7.2.6,02010R1089-20231119
+OrdinanceValue,mt,Ordinanza,4.7.2.7,02010R1089-20231119
+LevelOfSpatialPlanValue,mt,Livell ta’ Pjan Ġeografiċi,4.7.3.1,02010R1089-20231119
+ProcessStepGeneralValue,mt,Ġenerali ta’ Fażi ta’ Proċess,4.7.3.2,02010R1089-20231119
+RegulationNatureValue,mt,Natura ta’ Regolament,4.7.3.3,02010R1089-20231119
+PlanTypeNameValue,mt,Isem ta’ Tip ta’ Pjan,4.7.3.4,02010R1089-20231119
+SpecificSupplementaryRegulationValue,mt,Regolament Supplimentari Speċifiku,4.7.3.5,02010R1089-20231119
+SupplementaryRegulationValue,mt,Regolament Supplimentari,4.7.3.6,02010R1089-20231119
+HealthStatisticalData,mt,Dejta Statistika dwar is-Saħħa,5.1.1,02010R1089-20231119
+Biomarker,mt,Bijomarkatur,5.1.2,02010R1089-20231119
+Disease,mt,Marda,5.1.3,02010R1089-20231119
+GeneralHealthStatistics,mt,Statistika dwar is-Saħħa Ġenerali,5.1.4,02010R1089-20231119
+HealthServicesStatistic,mt,Statistika dwar is-Servizzi tas-Saħħa,5.1.5,02010R1089-20231119
+EnvHealthDeterminantMeasure,mt,Kejl ta’ Determinant tas-Saħħa Ambjentali,5.1.6,02010R1089-20231119
+EnvHealthDeterminantStatisticalData,mt,Dejta Statistika dwar Determinanti tas-Saħħa Ambjentali,5.1.7,02010R1089-20231119
+Age,mt,Età,5.2.1,02010R1089-20231119
+AgeRangeType,mt,Medda ta’ Etajiet,5.2.2,02010R1089-20231119
+BiomarkerStatisticalParameterType,mt,Parametru Statistiku ta’ Bijomarkatur,5.2.3,02010R1089-20231119
+BiomarkerThematicMetadata,mt,Metadejta Tematika ta’ Bijomarkatur,5.2.4,02010R1089-20231119
+BiomarkerType,mt,Tip ta’ Bijomarkatur,5.2.5,02010R1089-20231119
+DiseaseMeasure,mt,Kejl ta’ Mard,5.2.6,02010R1089-20231119
+ReferencePeriodType,mt,Perjodu ta’ Referenza,5.2.7,02010R1089-20231119
+CODValue,mt,Kawża Tal-Mewt,5.3.1,02010R1089-20231119
+ChemicalValue,mt,Kimika,5.3.2,02010R1089-20231119
+ComponentTypeValue,mt,Tip ta’ Komponent tas-Saħħa Ambjentali,5.3.3,02010R1089-20231119
+DiseaseMeasureTypeValue,mt,Tip ta’ Kejl tal-Mard,5.3.4,02010R1089-20231119
+EnvHealthDeterminantTypeValue,mt,Tip ta’ Determinant tas-Saħħa Ambjentali,5.3.5,02010R1089-20231119
+GeneralHealthTypeValue,mt,Tip ta’ Saħħa Ġenerali,5.3.6,02010R1089-20231119
+HealthServicesTypeValue,mt,Tip ta’ Servizzi tas-Saħħa,5.3.7,02010R1089-20231119
+ICDValue,mt,Klassifikazzjoni Internazzjonali Tal-Mard,5.3.8,02010R1089-20231119
+MatrixValue,mt,Matriċi,5.3.9,02010R1089-20231119
+MediaTypeValue,mt,Tip ta’ Media tas-Saħħa Ambjentali,5.3.10,02010R1089-20231119
+NoiseSourceTypeValue,mt,Tip ta’ Sors ta’ Storbju,5.3.11,02010R1089-20231119
+StatisticalAggregationMethodValue,mt,Metodu ta’ Aggregazzjoni Statistika,5.3.12,02010R1089-20231119
+UtilityNetwork,mt,Netwerk ta’ Utilità,6.2.1.1,02010R1089-20231119
+UtilityNetworkElement,mt,Element ta’ Netwerk ta’ Utilità,6.2.1.2,02010R1089-20231119
+UtilityLinkSet,mt,Sett ta’ Links ta’ Utilità,6.2.1.3,02010R1089-20231119
+UtilityLink,mt,Link ta’ Utilità,6.2.1.4,02010R1089-20231119
+UtilityLinkSequence,mt,Sekwenza ta' Link ta’ Utilità,6.2.1.5,02010R1089-20231119
+UtilityNode,mt,Nodu ta’ Utilità,6.2.1.6,02010R1089-20231119
+UtilityNodeContainer,mt,Kontenitur ta’ Nodu ta’ Utilità,6.2.1.7,02010R1089-20231119
+Appurtenance,mt,Tagħmir,6.2.1.8,02010R1089-20231119
+Cabinet,mt,Kabinett,6.2.1.9,02010R1089-20231119
+Cable,mt,Kejbil,6.2.1.10,02010R1089-20231119
+Duct,mt,Katusa,6.2.1.11,02010R1089-20231119
+Manhole,mt,Tappiera,6.2.1.12,02010R1089-20231119
+Pipe,mt,Pajp,6.2.1.13,02010R1089-20231119
+Pole,mt,Arblu,6.2.1.14,02010R1089-20231119
+Tower,mt,Torri,6.2.1.15,02010R1089-20231119
+AppurtenanceTypeValue,mt,Tip ta’ Tagħmir,6.2.2.1,02010R1089-20231119
+SpecificAppurtenanceTypeValue,mt,Tip ta’ Tagħmir Speċifiku,6.2.2.2,02010R1089-20231119
+UtilityDeliveryTypeValue,mt,Tip ta’ Twassil ta’ Utilità,6.2.2.3,02010R1089-20231119
+UtilityNetworkTypeValue,mt,Tip ta’ Network ta’ Utilità,6.2.2.4,02010R1089-20231119
+WarningTypeValue,mt,Tip ta’ Twissija,6.2.2.5,02010R1089-20231119
+ElectricityCable,mt,Kejbil tal-Elettriku,6.3.1.1,02010R1089-20231119
+ElectricityAppurtenanceTypeValue,mt,Tip ta’ Tagħmir tal-Elettriku,6.3.2.1,02010R1089-20231119
+OilGasChemicalsPipe,mt,"Pajp taż-Żejt, tal-Gass u tal-Kimiċi",6.4.1.1,02010R1089-20231119
+OilGasChemicalsAppurtenanceTypeValue,mt,"Tip ta’ Tagħmir taż-Żejt, tal-Gass jew tal-Kimiċi",6.4.2.1,02010R1089-20231119
+OilGasChemicalsProductTypeValue,mt,"Tip ta’ Prodott taż-Żejt, tal-Gass u tal-Kimiċi",6.4.2.2,02010R1089-20231119
+SewerPipe,mt,Pajp tad-Drenaġġ,6.5.1.1,02010R1089-20231119
+SewerAppurtenanceTypeValue,mt,Tip ta’ Tagħmir tad-Drenaġġ,6.5.2.1,02010R1089-20231119
+SewerWaterTypeValue,mt,Tip ta’ Ilma tad-Drenaġġ,6.5.2.2,02010R1089-20231119
+ThermalPipe,mt,Pajp Termali,6.6.1.1,02010R1089-20231119
+ThermalAppurtenanceTypeValue,mt,Tip ta’ Tagħmir Termali,6.6.2.1,02010R1089-20231119
+ThermalProductTypeValue,mt,Tip ta’ Prodott Termali,6.6.2.2,02010R1089-20231119
+WaterPipe,mt,Pajp tal-Ilma,6.7.1.1,02010R1089-20231119
+WaterAppurtenanceTypeValue,mt,Tip ta’ Tagħmir tal-Ilma,6.7.2.1,02010R1089-20231119
+WaterTypeValue,mt,Tip ta’ Ilma,6.7.2.2,02010R1089-20231119
+EnvironmentalManagementFacility,mt,Faċilità ta’ Ġestjoni Ambjentali,6.8.1.1,02010R1089-20231119
+EnvironmentalManagementFacilityTypeValue,mt,Klassifikazzjoni ta’ Faċilitajiet Ambjentali,6.8.2.1,02010R1089-20231119
+GovernmentalService,mt,Servizz tal-Gvern,6.9.1.1,02010R1089-20231119
+AreaOfResponsibilityType,mt,Tip ta’ Qasam Ta’ Responsabbiltà,6.9.2.1,02010R1089-20231119
+ServiceLocationType,mt,Tip ta’ Post tas-Servizz,6.9.2.2,02010R1089-20231119
+ServiceTypeValue,mt,Tip ta’ Servizz,6.9.3.1,02010R1089-20231119
+AbstractMonitoringFeature,mt,Karatteristika Astratta ta’ Monitoraġġ,7.1.1,02010R1089-20231119
+AbstractMonitoringObject,mt,Oġġett Astratt ta’ Monitoraġġ,7.1.2,02010R1089-20231119
+EnvironmentalMonitoringActivity,mt,Attività ta’ Monitoraġġ Ambjentali,7.1.3,02010R1089-20231119
+ObservingCapability,mt,Kapaċità ta’ Osservazzjoni,7.1.7,02010R1089-20231119
+AnyDomainLink,mt,Kwalunkwe Link ta' Dominju,7.2.1,02010R1089-20231119
+Hierarchy,mt,Ġerarkija,7.2.2,02010R1089-20231119
+NetworkFacility,mt,Faċilità ta’ Netwerk,7.2.3,02010R1089-20231119
+ReportToLegalAct,mt,Rapport Għall-Att Legali,7.2.4,02010R1089-20231119
+MeasurementRegimeValue,mt,Sistema ta’ Kejl,7.3.1,02010R1089-20231119
+MediaValue,mt,Midja,7.3.2,02010R1089-20231119
+ProcessTypeValue,mt,Tip ta’ Proċess,7.3.3,02010R1089-20231119
+PurposeOfCollectionValue,mt,Skop Ta’ Ġabra,7.3.4,02010R1089-20231119
+ResultAcquisitionSourceValue,mt,Sors ta’ Kisba ta’ Riżultat,7.3.5,02010R1089-20231119
+ResultNatureValue,mt,Natura ta’ Riżultat,7.3.6,02010R1089-20231119
+SpecialisedEMFTypeValue,mt,Tip Speċjalizzat tal-EMF,7.3.7,02010R1089-20231119
+ProductionFacility,mt,Faċilità ta' Produzzjoni,8.2.1,02010R1089-20231119
+ProductionInstallation,mt,Installazzjoni ta’ Produzzjoni,8.2.2,02010R1089-20231119
+ProductionInstallationPart,mt,Parti minn Installazzjoni ta’ Produzzjoni,8.2.3,02010R1089-20231119
+ProductionSite,mt,Sit ta’ Produzzjoni,8.2.4,02010R1089-20231119
+ProductionPlot,mt,Biċċa Art ta’ Produzzjoni,8.2.5,02010R1089-20231119
+ProductionBuilding,mt,Bini ta’ Produzzjoni,8.2.6,02010R1089-20231119
+StatusType,mt,Tip ta’ Status,8.3.1,02010R1089-20231119
+PollutionAbatementTechniqueValue,mt,Teknika ta’ Tnaqqis tat-Tniġġis,8.4.1,02010R1089-20231119
+InstallationTypeValue,mt,Tip ta’ Installazzjoni,8.4.2,02010R1089-20231119
+InstallationPartTypeValue,mt,Tip ta’ Parti minn Installazzjoni,8.4.3,02010R1089-20231119
+RiverBasinDistrictValue,mt,Distrett ta’ Baċir Idrografiku,8.4.4,02010R1089-20231119
+TypeOfProductionBuildingValue,mt,Tip ta’ Bini ta’ Produzzjoni,8.4.5,02010R1089-20231119
+Holding,mt,Azjenda,9.2.1,02010R1089-20231119
+Site,mt,Sit,9.2.1.1,02010R1089-20231119
+FarmAnimalSpecies,mt,Speċijiet ta’ Annimali tal-Azjendi Agrikoli,9.3.1,02010R1089-20231119
+LivestockSpeciesValue,mt,Speċijiet ta’ Bhejjem,9.4.1,02010R1089-20231119
+AquacultureSpeciesValue,mt,Speċijiet tal-Akkwakultura,9.4.2,02010R1089-20231119
+StatisticalDistribution,mt,Distribuzzjoni Statistika,10.1.1,02010R1089-20231119
+Classification,mt,Klassifikazzjoni,10.2.1,02010R1089-20231119
+ClassificationItem,mt,Oġġett ta’ Klassifikazzjoni,10.2.2,02010R1089-20231119
+StatisticalValue,mt,Valur Statistiku,10.2.3,02010R1089-20231119
+Dimensions,mt,Dimensjonijiet,10.2.4,02010R1089-20231119
+ClassificationTypeValue,mt,Tip ta’ Klassifikazzjoni,10.3.1,02010R1089-20231119
+ClassificationItemTypeValue,mt,Tip ta’ Oġġett ta’ Klassifikazzjoni,10.3.2,02010R1089-20231119
+VariableValue,mt,Varjabbli,10.3.3,02010R1089-20231119
+StatisticsMeasurementMethodValue,mt,Metodu ta’ Kejl tal-Istatistika,10.3.4,02010R1089-20231119
+StatisticalDataStatusValue,mt,Status ta’ Data Statistika,10.3.5,02010R1089-20231119
+SpecialValue,mt,Valur Speċjali,10.3.6,02010R1089-20231119
+ManagementRestrictionOrRegulationZone,mt,Żona ta’ Ġestjoni ta’ Restrizzjoni jew ta’ Regolazzjoni,11.2.1,02010R1089-20231119
+ZoneTypeCode,mt,Kodiċi ta’ Tip ta’ Żona,11.3.1,02010R1089-20231119
+SpecialisedZoneTypeCode,mt,Kodiċi ta’ Tip ta’ Żona Speċjalizzat,11.3.2,02010R1089-20231119
+EnvironmentalDomain,mt,Dominju Ambjentali,11.3.3,02010R1089-20231119
+AbstractExposedElement,mt,Element Espost Astratt,12.2.1,02010R1089-20231119
+AbstractHazardArea,mt,Żona ta’ Periklu Astratta,12.2.2,02010R1089-20231119
+AbstractObservedEvent,mt,Avveniment Osservat Astratt,12.2.3,02010R1089-20231119
+AbstractRiskZone,mt,Żona ta’ Riskju Astratta,12.2.4,02010R1089-20231119
+ExposedElementCoverage,mt,Kopertura ta’ Element Espost,12.2.5,02010R1089-20231119
+ExposedElement,mt,Element Espost,12.2.6,02010R1089-20231119
+HazardArea,mt,Żona ta’ Periklu,12.2.7,02010R1089-20231119
+HazardCoverage,mt,Kopertura ta’ Periklu,12.2.8,02010R1089-20231119
+ObservedEventCoverage,mt,Kopertura ta’ Avveniment Osservat,12.2.9,02010R1089-20231119
+ObservedEvent,mt,Avveniment Osservat,12.2.10,02010R1089-20231119
+RiskCoverage,mt,Kopertura ta’ riskju,12.2.11,02010R1089-20231119
+RiskZone,mt,Żona ta’ Riskju,12.2.12,02010R1089-20231119
+ExposedElementClassification,mt,Klassifikazzjoni ta’ Elementi Espost,12.3.1,02010R1089-20231119
+LevelOrIntensity,mt,Livell Jew Intensità,12.3.2,02010R1089-20231119
+LikelihoodOfOccurrence,mt,Possibbiltà Ta’ Okkorrenza,12.3.3,02010R1089-20231119
+NaturalHazardClassification,mt,Klassifikazzjoni ta’ Perikli Naturali,12.3.4,02010R1089-20231119
+QuantitativeLikelihood,mt,Possibbiltà Kwantitattiva,12.3.5,02010R1089-20231119
+VulnerabilityAssessment,mt,Valutazzjoni tal-Vulnerabbiltà,12.3.6,02010R1089-20231119
+ExposedElementCategoryValue,mt,Kategorija ta’ Elementi Esposti,12.5.1,02010R1089-20231119
+NaturalHazardCategoryValue,mt,Kategorija ta’ Periklu Naturali,12.5.2,02010R1089-20231119
+SpecificExposedElementTypeValue,mt,Tip ta’ Element Espost Speċifiku,12.5.3,02010R1089-20231119
+SpecificHazardTypeValue,mt,Tip ta’ Periklu Speċifiku,12.5.4,02010R1089-20231119
+DeterminationMethodValue,mt,Metodu ta’ Determinazzjoni,12.5.5,02010R1089-20231119
+SeaArea,mt,Żona ta' Baħar,15.1.1,02010R1089-20231119
+Sea,mt,Baħar,15.1.2,02010R1089-20231119
+MarineCirculationZone,mt,Żona ta’ Ċirkolazzjoni Tal-Baħar,15.1.3,02010R1089-20231119
+InterTidalArea,mt,Żona Intermareali,15.1.4,02010R1089-20231119
+Shoreline,mt,Linja tax-Xatt,15.1.5,02010R1089-20231119
+Coastline,mt,Linja tal-kosta,15.1.7,02010R1089-20231119
+MarineContour,mt,Kontorn Tal-baħar,15.1.8,02010R1089-20231119
+MarineLayer,mt,Saff Tal-baħar,15.1.9,02010R1089-20231119
+SeaBedArea,mt,Żona ta’ Qiegħ il-Baħar,15.1.10,02010R1089-20231119
+SeaSurfaceArea,mt,Żona ta’ Superfiċje ta’ Baħar,15.1.11,02010R1089-20231119
+MarineExtent,mt,Firxa tal-Baħar,15.2.1,02010R1089-20231119
+MarineIsoline,mt,Isolinja Tal-Baħar,15.2.2,02010R1089-20231119
+ParameterValuePair,mt,Par ta’ Valuri ta’ Parametru,15.2.3,02010R1089-20231119
+ShoreSegment,mt,Segment mix-Xatt,15.2.4,02010R1089-20231119
+SeaAreaTypeClassificationValue,mt,Klassifikazzjoni ta’ Tipi ta’ Żoni ta’ Baħar,15.3.1,02010R1089-20231119
+SeaBedCoverValue,mt,Kopertura ta’ Qiegħ il-Baħar,15.3.2,02010R1089-20231119
+SeaSurfaceClassificationValue,mt,Klassifikazzjoni ta’ Superfiċji ta’ Baħar,15.3.3,02010R1089-20231119
+ShoreStabilityValue,mt,Stabbiltà mix-Xatt,15.3.4,02010R1089-20231119
+ShoreTypeClassificationValue,mt,Klassifikazzjoni ta’ Tipi ta’ Xatt,15.3.5,02010R1089-20231119
+ZoneTypeValue,mt,Tip ta’ Żona,15.3.6,02010R1089-20231119
+RegionClassificationLevelValue,mt,Livell ta’ Klassifikazzjoni ta’ Reġjuni,16.2.1,02010R1089-20231119
+RegionClassificationSchemeValue,mt,Skema ta’ Klassifikazzjoni ta’ Reġjuni,16.2.2,02010R1089-20231119
+RegionClassificationValue,mt,Klassifikazzjoni ta’ Reġjuni,16.2.3,02010R1089-20231119
+Habitat,mt,Ħabitat,17.2.1,02010R1089-20231119
+HabitatSpeciesType,mt,Tip ta’ Speċi ta’ Ħabitat,17.3.1,02010R1089-20231119
+HabitatTypeCoverType,mt,Tip ta’ Kopertura ta’ Tip ta’ Ħabitat,17.3.2,02010R1089-20231119
+HabitatVegetationType,mt,Tip ta’ Veġetazzjoni ta’ Ħabitat,17.3.3,02010R1089-20231119
+LocalNameType,mt,Tip ta’ Isem Lokali,17.3.4,02010R1089-20231119
+QualifierLocalNameValue,mt,Isem Lokali Kwalifikatur,17.4.1,02010R1089-20231119
+ReferenceHabitatTypeSchemeValue,mt,Skema tat-Tipi ta’ Ħabitats ta’ Referenza,17.4.3,02010R1089-20231119
+LocalNameCodeValue,mt,Kodiċi ta’ Isem Lokali,17.4.4,02010R1089-20231119
+SpeciesDistributionDataSet,mt,Sett ta’ Dejta tad-Distribuzzjoni tal-Ispeċi,18.2.1,02010R1089-20231119
+SpeciesDistributionUnit,mt,Unità tad-Distribuzzjoni tal-Ispeċi,18.2.2,02010R1089-20231119
+DistributionInfoType,mt,Tip ta’ Informazzjoni dwar id-Distribuzzjoni,18.3.1,02010R1089-20231119
+PopulationSizeType,mt,Tip ta’ Daqs ta’ Popolazzjoni,18.3.2,02010R1089-20231119
+SpeciesNameType,mt,Tip ta’ Isem ta’ Speċi,18.3.4,02010R1089-20231119
+CountingMethodValue,mt,Metodu tal-Għadd,18.4.1,02010R1089-20231119
+CountingUnitValue,mt,Unità ta’ Għadd,18.4.2,02010R1089-20231119
+LocalSpeciesNameCodeValue,mt,Kodiċi ta’ Isem ta’ Speċi Lokali,18.4.3,02010R1089-20231119
+OccurrenceCategoryValue,mt,Kategorija ta’ Okkorrenzi,18.4.4,02010R1089-20231119
+PopulationTypeValue,mt,Tip ta’ Popolazzjoni,18.4.5,02010R1089-20231119
+QualifierValue,mt,Kwalifikatur,18.4.6,02010R1089-20231119
+ReferenceSpeciesCodeValue,mt,Kodiċi ta’ Speċi ta’ Referenza,18.4.7,02010R1089-20231119
+ReferenceSpeciesSchemeValue,mt,Skema ta’ Speċijiet ta’ Referenza,18.4.8,02010R1089-20231119
+ResidencyStatusValue,mt,Status ta’ Residenza,18.4.9,02010R1089-20231119
+VerticalExtentRangeType,mt,Tip ta’ Medda ta’ Firxa Vertikali,19.3.1.1,02010R1089-20231119
+VerticalExtentType,mt,Tip ta’ Firxa Vertikali,19.3.1.2,02010R1089-20231119
+VerticalExtentValue,mt,Valur tal-Firxa Vertikali,19.3.1.3,02010R1089-20231119
+ClassificationAndQuantificationFrameworkValue,mt,Qafas ta’ Klassifikazzjoni u ta’ Kwantifikazzjoni,19.3.2.1,02010R1089-20231119
+FossilFuelClassValue,mt,Klassi ta’ Karburanti Fossili,19.3.2.2,02010R1089-20231119
+RenewableAndWasteValue,mt,Rinnovabbli u Skart,19.3.2.3,02010R1089-20231119
+FossilFuelValue,mt,Fjuwil Fossili,19.3.2.4,02010R1089-20231119
+VerticalReferenceValue,mt,Referenza Vertikali,19.3.2.5,02010R1089-20231119
+VectorEnergyResource,mt,Riżorsa ta' Enerġija Vettur,19.4.1.1,02010R1089-20231119
+FossilFuelResource,mt,Riżorsa ta’ Karburant Fossili,19.4.1.2,02010R1089-20231119
+RenewableAndWasteResource,mt,Riżorsa Rinnovabbli U ta’ Skart,19.4.1.3,02010R1089-20231119
+CalorificRangeType,mt,Tip ta’ Medda Kalorifika,19.4.2.1,02010R1089-20231119
+CalorificValueType,mt,Tip ta’ Valur Kalorifiku,19.4.2.2,02010R1089-20231119
+ExploitationPeriodType,mt,Tip ta’ Perjodu ta’ Esplojtazzjoni,19.4.2.3,02010R1089-20231119
+FossilFuelMeasure,mt,Kejl ta’ Karburant Fossili,19.4.2.4,02010R1089-20231119
+FossilFuelResourceType,mt,Tip ta’ Riżorsa ta’ Karburant Fossili,19.4.2.5,02010R1089-20231119
+RenewableAndWastePotentialCoverage,mt,Kopertura tal-Potenzjal tar-Rinnovabbli U tal-Iskart,19.5.1.1,02010R1089-20231119
+PotentialTypeValue,mt,Tip ta’ Potenzjal,19.5.2.1,02010R1089-20231119
+EarthResource,mt,Riżorsa tad-Dinja,20.3.1.1,02010R1089-20231119
+MineralOccurrence,mt,Okkorrenza Minerali,20.3.1.2,02010R1089-20231119
+Commodity,mt,Komodità,20.3.1.3,02010R1089-20231119
+ExplorationActivity,mt,Attività ta’ Esplorazzjoni,20.3.1.4,02010R1089-20231119
+MiningFeature,mt,Karatteristika ta’ Tħaffir f’Minjiera,20.3.1.5,02010R1089-20231119
+MiningFeatureOccurrence,mt,Okkorrenza ta’ Karatteristika ta’ Tħaffir f’Minjiera,20.3.1.6,02010R1089-20231119
+Mine,mt,Minjiera,20.3.1.7,02010R1089-20231119
+MiningActivity,mt,Attività ta’ Tħaffir f’Minjiera,20.3.1.8,02010R1089-20231119
+CommodityMeasure,mt,Kejl ta’ Komodità,20.3.2.1,02010R1089-20231119
+EarthResourceDimension,mt,Dimensjoni ta’ Riżorsa tad-Dinja,20.3.2.2,02010R1089-20231119
+Endowment,mt,Dotazzjoni,20.3.2.3,02010R1089-20231119
+MineName,mt,Isem ta’ Minjiera,20.3.2.4,02010R1089-20231119
+MineralDepositModel,mt,Mudell ta’ Depożitu Minerali,20.3.2.5,02010R1089-20231119
+OreMeasure,mt,Kejl ta’ Mineral Mhux Maħdum,20.3.2.6,02010R1089-20231119
+Reserve,mt,Riżerva,20.3.2.7,02010R1089-20231119
+Resource,mt,Riżorsa,20.3.2.8,02010R1089-20231119
+ClassificationMethodUsedValue,mt,Metodu ta’ Klassifikazzjoni Użat,20.3.3.1,02010R1089-20231119
+CommodityCodeValue,mt,Kodiċi ta’ Komodità,20.3.3.2,02010R1089-20231119
+EndusePotentialValue,mt,Potenzjal ta’ Użu Finali,20.3.3.3,02010R1089-20231119
+ExplorationActivityTypeValue,mt,Tip ta’ Attività tal-Esplorazzjoni,20.3.3.4,02010R1089-20231119
+ExplorationResultValue,mt,Riżultat tal-Esplorazzjoni,20.3.3.5,02010R1089-20231119
+ImportanceValue,mt,Importanza,20.3.3.6,02010R1089-20231119
+MineStatusValue,mt,Status ta’ Minjiera,20.3.3.7,02010R1089-20231119
+MineralDepositGroupValue,mt,Grupp ta’ Depożiti Minerali,20.3.3.8,02010R1089-20231119
+MineralDepositTypeValue,mt,Tip ta’ Depożitu Minerali,20.3.3.9,02010R1089-20231119
+MineralOccurrenceTypeValue,mt,Tip ta’ Okkorrenza Minerali,20.3.3.10,02010R1089-20231119
+MiningActivityTypeValue,mt,Tip ta’ Attività tat-Tħaffir f’Minjiera,20.3.3.11,02010R1089-20231119
+ProcessingActivityTypeValue,mt,Tip ta’ Attività tal-Ipproċessar,20.3.3.12,02010R1089-20231119
+ReserveCategoryValue,mt,Kategorija ta’ Riżerva,20.3.3.13,02010R1089-20231119
+ResourceCategoryValue,mt,Kategorija ta’ Riżorsa,20.3.3.14,02010R1089-20231119

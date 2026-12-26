@@ -14,7 +14,8 @@
   (Commission Decision 2011/833/EU; EUR-Lex legal notice). Laws, regulations and their official
   translations are excluded from copyright under Norwegian (åndsverkloven § 14) and Icelandic
   (höfundalög, art. 9) law.
-- **Retrieved:** 2026-11-13.
+- **Retrieved:** 2026-11-13; Maltese 2026-12-25, from the same consolidated version, by the scrapping-gis project
+  (`tools/extract_eu_acts.py`).
 - **Changes:** headings that end with a technical name, such as "Hydro Node (HydroNode)", are
   extracted by `tools/extract_inspire_reg.py`: one row per technical name and language, with the
   section number and act. The technical name is the key across languages. Definitions are not

@@ -58,6 +58,8 @@ Counts from the build of 2026-11-12.
 | NGII Spatial Information Glossary (Korea)⁴ | KOGL Type 1 | 1,781 | 1,774 | English |
 | LX cadastral glossary (Korea)⁴ | no restriction | 596 | 520 | English, attach-only |
 | ASPRS glossary, Arabic translation⁵ | none stated; credit; vetted term pairs only | 187 | 186 | English, attach-only |
+| EU acts on geodata and space, Maltese and Irish⁶ | EU legal texts; reuse with acknowledgement | 175 | 88 | English, attach-only |
+| TERMCAT physical geography and meteorology⁶ | CC BY 3.0 (HTML edition) | 2,357 | 2,357 | English, one concept per entry |
 | CORINE Land Cover nomenclature (NIBIO) | NLOD 1.0 (dataset legend) | 64 | 63 | English; keyed by CLC code |
 | ISLEX (is → da nb nn sv fo fi) | CC BY-SA 4.0 | 80,489 | 910 | Icelandic |
 | Icelandic-French dictionary | CC BY-SA 4.0 | 51,094 | 916 | Icelandic |
@@ -85,6 +87,12 @@ Both have Korean and English only, so a homonym cannot be detected (*cell*: 셀 
 the right context and meaning are loaded, as unreviewed candidates; no specialist has checked them. Terms
 whose English name mainly has another sense here (*meter*, *track*) are left out.
 
+⁶ Added 2026-12-26 (`dec-add-eu-acts-termcat`), handed over by the scrapping-gis project. EU terms whose legal
+definition does not fit the concept of the same English name are left out (*legend*, *end point*). TERMCAT gives several
+English synonyms per entry (*source*, *spring*), which would join concepts that other sources keep apart. So each
+entry goes to one existing concept, the one whose French, Spanish and Catalan names agree best (863 entries), or
+starts its own (1,494, of which 126 share an English term with another concept and are marked ambiguous).
+
 ### The 34 languages
 
 Since 2026-12-16 the glossary and the search lexicon cover the 34 languages of langid-32
@@ -92,12 +100,12 @@ Since 2026-12-16 the glossary and the search lexicon cover the 34 languages of l
 
 | Language | Concepts | Language | Concepts | Language | Concepts |
 |---|---:|---|---:|---|---:|
-| Portuguese | 11,266 | Chinese, Simplified | 8,508 | Croatian | 8,055 |
-| Finnish | 10,420 | Lithuanian | 8,324 | Maltese | 7,920 |
-| Czech | 10,145 | Russian | 8,241 | Irish | 7,507 |
-| Hungarian | 9,784 | Turkish | 8,233 | Catalan | 6,077 |
-| Dutch | 9,468 | Latvian | 8,196 | Japanese | 3,798 |
-| Estonian | 8,920 | Arabic | 8,298 | Korean | 5,279 |
+| Portuguese | 11,296 | Chinese, Simplified | 8,508 | Croatian | 8,068 |
+| Finnish | 10,432 | Lithuanian | 8,334 | Maltese | 8,098 |
+| Czech | 10,183 | Russian | 8,282 | Irish | 7,520 |
+| Hungarian | 9,800 | Turkish | 8,274 | Catalan | 8,099 |
+| Dutch | 9,484 | Latvian | 8,206 | Japanese | 3,807 |
+| Estonian | 8,931 | Arabic | 8,298 | Korean | 5,279 |
 
 Traditional Chinese: 1,127 concepts. Since 2026-12-24 (`dec-split-chinese-variants`) Chinese has two codes,
 `zh-Hans` (Simplified, mainland vocabulary) and `zh-Hant` (Traditional, mostly Taiwanese vocabulary), because the
@@ -107,9 +115,9 @@ Hong Kong vocabulary has its own code, `zh-Hant-HK` (1,040 concepts, OpenStreetM
 OpenStreetMap supplies almost all the Traditional terms. Terms are never converted between the two.
 
 IATE has no terms in the seven non-EU languages, and GEMET none in Japanese or Korean. None of
-these 18 languages is in the acceptance test yet. The INSPIRE regulation is loaded in Croatian
-only; nine more languages wait for a run of `extract-inspire-reg.yml`, and it has no Irish
-version. The INSPIRE registry gives the feature type names in those nine.
+these 18 languages is in the acceptance test yet. The INSPIRE regulation is loaded in Croatian and Maltese
+only; eight more languages wait for a run of `extract-inspire-reg.yml`, and it has no Irish
+version. The INSPIRE registry gives the feature type names in those eight.
 
 Totals (public build of 2026-12-17): 52,672 concepts, of which 6,322 ambiguous. Most dictionary entries reach no concept:
 they are general vocabulary, kept for later linking.

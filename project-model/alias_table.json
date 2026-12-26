@@ -137,6 +137,12 @@
     "status": "recorded",
     "type": "dec"
   },
+  "dec-add-eu-acts-termcat": {
+    "active": true,
+    "id": "0f87-6b30-22d2-8921",
+    "status": "recorded",
+    "type": "dec"
+  },
   "dec-add-hong-kong-chinese": {
     "active": true,
     "id": "0f87-6b2c-f3b3-6798",

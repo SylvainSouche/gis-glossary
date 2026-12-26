@@ -27,6 +27,8 @@ Run from any directory.
 | `extract_ngii.py LIST TERMS` | Publishes NGII Korean-English pairs for the terms in that list |
 | `extract_lx.py FILE` | Publishes the LX cadastral pairs from the data.go.kr CSV (0.4 MB) |
 | `extract_asprs_ar.py VERDICTS OUTPUT` | Publishes the ASPRS Arabic terms that vetting supports; the verdict file is private |
+| `extract_eu_acts.py FILE` | Publishes the Maltese and Irish terms of EU acts, and the Maltese INSPIRE names |
+| `extract_termcat.py FILE` | Publishes TERMCAT physical geography and meteorology from the CC BY 3.0 HTML edition |
 | `keywords.py` | Splits text into comparable words for keyword search, script by script; tested by `tests/unit/test_keywords.py` |
 | `chinese.py` | Tells Simplified from Traditional Chinese and compares across the two, with the OpenCC tables in `opencc/` |
 | `extract_inspire_reg.py pdf\|cellar` | Official INSPIRE names keyed by technical name: Bokmål and Icelandic from EEA Supplement PDFs, EU languages from the Cellar API (run on Actions) |

@@ -15,6 +15,7 @@ import re
 import sqlite3
 import unicodedata
 from collections import defaultdict
+from difflib import SequenceMatcher
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -405,6 +406,40 @@ def load_asprs_ar(db):
         (row["english"], row["arabic"]) for row in read(ASPRS_AR) if normalize(row["english"]) in known], "ar")
 
 
+EU_ACTS = ROOT / "published" / "eu-acts" / "eu_acts_terms.csv"
+TERMCAT = ROOT / "published" / "termcat" / "termcat_terms.csv.xz"
+
+
+def load_eu_acts(db):
+    """Load Maltese and Irish terms defined in EU acts (attach-only), except those marked left_out."""
+    db.execute("INSERT INTO source VALUES (?,?,?,?,?)", (
+        "eu-acts", "Terms defined in EU acts on geodata and space, Maltese and Irish versions",
+        "https://eur-lex.europa.eu", "EU legal texts, reuse with acknowledgement (Decision 2011/833/EU); "
+        "consolidated texts CC BY 4.0", "2026-12-25"))
+    labels = defaultdict(lambda: defaultdict(list))
+    for row in read(EU_ACTS):
+        if not row["left_out"]:
+            key = normalize(row["english"])
+            labels[key]["en"] = [(row["english"], "preferred")]
+            if normalize(row["term"]) not in {normalize(text) for text, _ in labels[key][row["language"]]}:
+                labels[key][row["language"]].append((row["term"], "preferred"))
+    load_concepts(db, "eu-acts", {}, labels)
+
+
+def load_termcat(db):
+    """Load TERMCAT entries that have an English term; abbreviations stay in the published file."""
+    db.execute("INSERT INTO source VALUES (?,?,?,?,?)", (
+        "termcat", "TERMCAT, Centre de Terminologia: Geografia física; Meteorologia (Terminologia Oberta)",
+        "https://www.termcat.cat/ca/terminologia-oberta", "CC BY 3.0 (HTML edition); credit TERMCAT", "2026-12-26"))
+    labels, subjects = defaultdict(lambda: defaultdict(list)), {}
+    with lzma.open(TERMCAT, "rt", encoding="utf8", newline="") as f:
+        for row in csv.DictReader(f):
+            if row["kind"] != "abbreviation":
+                labels[row["id"]][row["language"]].append((row["term"], row["kind"]))
+                subjects[row["id"]] = row["subject"]
+    load_concepts(db, "termcat", subjects, {key: terms for key, terms in labels.items() if "en" in terms})
+
+
 EUROVOC = ROOT / "published" / "eurovoc" / "eurovoc_terms.csv.xz"
 
 
@@ -708,7 +743,7 @@ def load(db, source_id, name, address, licence, retrieved, rows, key, subject, s
         )
 
 
-ATTACH_ONLY = {"arnastofnun-en-is-glossary", "agrovoc", "eurovoc", "lx-cadastral", "asprs-arabic"}
+ATTACH_ONLY = {"arnastofnun-en-is-glossary", "agrovoc", "eurovoc", "lx-cadastral", "asprs-arabic", "eu-acts"}
 
 
 def link_exact_english(db):
@@ -755,6 +790,68 @@ def link_exact_english(db):
             "INSERT INTO concept_entry (concept_id, entry_id, method) VALUES (?,?,'english-exact')",
             [(concept, entry_id) for entry_id in members],
         )
+
+
+def alike(names, others):
+    """Do two sets of names in one language hold the same or a similar name?"""
+    names, others = ({normalize_label(name) for name in group} for group in (names, others))
+    return any(a == b or {w for w in a.split() if len(w) > 4} & {w for w in b.split() if len(w) > 4}
+               or SequenceMatcher(None, a, b).ratio() >= 0.75 for a in names for b in others)
+
+
+def link_termcat(db):
+    """Attach each TERMCAT entry to one concept with the same English term, or start a concept for it.
+
+    TERMCAT gives several English synonyms per entry (source, spring). Linking on all of them would join
+    concepts that other sources keep apart, so an entry goes to a single concept: the one whose names agree in
+    most other languages. If names can be compared in two or more languages and none agree, it is another sense.
+    A concept takes one entry, the best match; the others start their own, marked ambiguous.
+    """
+    source = dict(db.execute("SELECT id, source_id FROM entry"))
+    concept_of = defaultdict(list)
+    for concept, entry in db.execute("SELECT concept_id, entry_id FROM concept_entry"):
+        concept_of[entry].append(concept)
+    names, by_english, order = defaultdict(lambda: defaultdict(set)), defaultdict(set), defaultdict(list)
+    for entry, language, text, normalized in db.execute(
+            "SELECT entry_id, language, text, normalized FROM term WHERE term_type = 'term'"
+            " AND status NOT IN ('deprecated', 'superseded') ORDER BY id"):
+        if source[entry] == "termcat":
+            order[entry].append((language, text, normalized))
+        for concept in concept_of[entry]:
+            names[concept][language].add(text)
+            if language == "en":
+                by_english[normalized].add(concept)
+    choices, shared = [], defaultdict(int)
+    for entry, terms in order.items():
+        own = defaultdict(set)
+        for language, text, _ in terms:
+            own[language].add(text)
+        english = [normalized for language, _, normalized in terms if language == "en"]
+        for normalized in set(english):
+            shared[normalized] += 1
+        for position, normalized in enumerate(english):
+            for concept in by_english[normalized]:
+                compared = [l for l in own if l != "en" and l in names[concept]]
+                agreeing = sum(alike(own[l], names[concept][l]) for l in compared)
+                if agreeing or len(compared) < 2:
+                    choices.append((-agreeing, position, entry, concept))
+    attached, taken = {}, set()
+    for _, _, entry, concept in sorted(choices):
+        if entry not in attached and concept not in taken:
+            attached[entry] = concept
+            taken.add(concept)
+    homonyms = 0
+    for entry, terms in order.items():
+        concept = attached.get(entry)
+        if concept is None:
+            english = [(text, normalized) for language, text, normalized in terms if language == "en"]
+            homonym = any(by_english[n] or shared[n] > 1 for _, n in english)
+            homonyms += homonym
+            concept = db.execute("INSERT INTO concept (label, ambiguous) VALUES (?,?)",
+                                 (english[0][0], int(homonym))).lastrowid
+        db.execute("INSERT INTO concept_entry (concept_id, entry_id, method) VALUES (?,?,'english-exact')",
+                   (concept, entry))
+    return len(attached), len(order) - len(attached), homonyms
 
 
 CHECKED_SENSES = ("inspire-registry", "cgi-vocabularies", "eurovoc")
@@ -826,7 +923,10 @@ def main():
     load_eurovoc(db)
     load_lx(db)
     load_asprs_ar(db)
+    load_eu_acts(db)
     link_exact_english(db)
+    load_termcat(db)
+    print("termcat: attached, own concepts, of which homonyms", link_termcat(db))
     loaded = load_arnastofnun(db)
     print("icelandic pivot: links, concepts, ambiguous", link_icelandic_pivot(db, loaded))
     print("same English, no other name in common", mark_homonyms(db))

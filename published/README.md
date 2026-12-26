@@ -7,7 +7,7 @@ scripts rather than editing them by hand. Each folder has an `ATTRIBUTION.md`.
 |---|---|---|
 | `iso-mlgt/` | Placeholder: permission asked of ISO/TC 211; data held pending their answer | `tools/publish_mlgt.sh` (local) |
 | `corine-land-cover-no/` | CORINE Land Cover nomenclature, 64 classes, Bokmål and English, keyed by CLC code | extracted from the NIBIO CLC2006 report |
-| `inspire-regulation/` | Official names of INSPIRE spatial object types, data types and code lists, keyed by technical name, 16 languages | `tools/extract_inspire_reg.py` |
+| `inspire-regulation/` | Official names of INSPIRE spatial object types, data types and code lists, keyed by technical name, 17 languages | `tools/extract_inspire_reg.py` |
 | `inspire-registry/` | INSPIRE registry names: feature concepts, code lists and values, 2,279 entries in 23 EU languages; no definitions; CC BY 4.0 | `tools/extract_inspire_registry.py` |
 | `cgi-vocabularies/` | CGI-IUGS geoscience vocabulary labels, 502 concepts in 11 languages including Chinese, Japanese and Korean; CC BY 4.0 | `tools/extract_cgi.py` |
 | `eurovoc/` | EuroVoc preferred terms in the fields near GIS, 2,919 concepts in 24 EU languages; reuse with acknowledgement | `tools/extract_eurovoc.py` |
@@ -15,6 +15,8 @@ scripts rather than editing them by hand. Each folder has an `ATTRIBUTION.md`.
 | `ngii-glossary/` | NGII Spatial Information Glossary (Korea), 1,900 Korean terms with English; KOGL Type 1 | `tools/extract_ngii.py` |
 | `lx-cadastral/` | LX cadastral glossary (Korea), 1,468 Korean terms with English; no restriction on use | `tools/extract_lx.py` |
 | `asprs-arabic/` | ASPRS Glossary of the Mapping Sciences, 194 vetted English-Arabic pairs; no licence stated | `tools/extract_asprs_ar.py` |
+| `eu-acts/` | Maltese and Irish terms of seven EU acts on geodata and space, 258 rows; reuse with acknowledgement | `tools/extract_eu_acts.py` |
+| `termcat/` | TERMCAT physical geography and meteorology, 12,919 terms, mainly Catalan, English, Spanish and French; CC BY 3.0 | `tools/extract_termcat.py` |
 | `osm-tagging-schema/` | OpenStreetMap preset names, field labels and value labels keyed by tag, 33 languages, pinned commit; ISC | `tools/extract_osm_schema.py` |
 | `gemet/` | GEMET labels (EEA environmental thesaurus), 5,609 concepts and groups in 31 target languages; CC BY 4.0 | `tools/extract_gemet.py` |
 | `agrovoc/` | AGROVOC labels (FAO thesaurus), 32,078 concepts without taxa and chemicals, 33 target languages; CC BY 3.0 IGO | `tools/extract_agrovoc.py` |
