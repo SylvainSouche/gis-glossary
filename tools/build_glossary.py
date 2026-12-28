@@ -799,6 +799,15 @@ def alike(names, others):
                or SequenceMatcher(None, a, b).ratio() >= 0.75 for a in names for b in others)
 
 
+# TERMCAT entries whose English term names another thing in the glossary, found by reading the 227 links that no
+# other language confirmed (2026-12-28): key is a small island, not a map legend; slump a landslide, not
+# the concrete test. Without an agreeing name in another language they start their own concept.
+TERMCAT_OTHER_SENSE = {f"geografia-fisica/{n}" for n in (
+    43, 158, 214, 221, 243, 284, 416, 455, 529, 585, 640, 648, 698, 723, 778, 1151, 1402, 1435, 1503, 1574, 1579,
+    1580, 1641, 1646, 1711, 1712, 1723,
+    1735)} | {f"meteorologia/{n}" for n in (8, 99, 208)}
+
+
 def link_termcat(db):
     """Attach each TERMCAT entry to one concept with the same English term, or start a concept for it.
 
@@ -821,6 +830,7 @@ def link_termcat(db):
             names[concept][language].add(text)
             if language == "en":
                 by_english[normalized].add(concept)
+    keys = dict(db.execute("SELECT id, source_key FROM entry WHERE source_id = 'termcat'"))
     choices, shared = [], defaultdict(int)
     for entry, terms in order.items():
         own = defaultdict(set)
@@ -833,7 +843,7 @@ def link_termcat(db):
             for concept in by_english[normalized]:
                 compared = [l for l in own if l != "en" and l in names[concept]]
                 agreeing = sum(alike(own[l], names[concept][l]) for l in compared)
-                if agreeing or len(compared) < 2:
+                if agreeing or len(compared) < 2 and keys[entry] not in TERMCAT_OTHER_SENSE:
                     choices.append((-agreeing, position, entry, concept))
     attached, taken = {}, set()
     for _, _, entry, concept in sorted(choices):
@@ -852,6 +862,44 @@ def link_termcat(db):
         db.execute("INSERT INTO concept_entry (concept_id, entry_id, method) VALUES (?,?,'english-exact')",
                    (concept, entry))
     return len(attached), len(order) - len(attached), homonyms
+
+
+LANDSLIDES_NO = ROOT / "published" / "landslide-terms-no" / "landslide_terms.csv"
+# Concepts of the article that match a TERMCAT entry in sense. Its debris avalanche does not: in Catalan
+# and Spanish that is an avalanche of rock.
+LANDSLIDE_LINKS = {"3": "geografia-fisica/698", "6": "geografia-fisica/426"}
+
+
+def load_landslides_no(db):
+    """Load the landslide terms proposed for Norwegian, linked by hand (LANDSLIDE_LINKS) or as own concepts."""
+    db.execute("INSERT INTO source VALUES (?,?,?,?,?)", (
+        "landslide-terms-no", "Bondevik & Rüther 2025, new terms for debris slides, avalanches, flows and floods",
+        "https://dx.doi.org/10.17850/njgsp3-1", "CC BY 4.0; credit the authors and the journal", "2026-12-28"))
+    concepts = defaultdict(list)
+    for row in read(LANDSLIDES_NO):
+        if row["status"] != "unused":
+            concepts[row["concept"]].append(row)
+    for key, rows in concepts.items():
+        entry = db.execute("INSERT INTO entry (source_id, source_key, subject) VALUES (?,?,?)",
+                           ("landslide-terms-no", key, "landslides")).lastrowid
+        english = [row["term"] for row in rows if row["language"] == "en"]
+        homonym = db.execute(
+            "SELECT 1 FROM term t JOIN entry e ON e.id = t.entry_id WHERE t.language = 'en' AND t.normalized = ?"
+            " AND t.term_type = 'term' AND e.source_id != 'landslide-terms-no'", (normalize(english[0]),)).fetchone()
+        for row in rows:
+            search = row["status"] == "search"
+            db.execute("INSERT INTO term (entry_id, language, text, normalized, term_type, status)"
+                       " VALUES (?,?,?,?,?,?)", (entry, row["language"], row["term"], normalize(row["term"]),
+                                                 "search" if search else "term",
+                                                 "unknown" if search else row["status"]))
+        if key in LANDSLIDE_LINKS:
+            concept, = db.execute(
+                "SELECT ce.concept_id FROM entry e JOIN concept_entry ce ON ce.entry_id = e.id"
+                " WHERE e.source_id = 'termcat' AND e.source_key = ?", (LANDSLIDE_LINKS[key],)).fetchone()
+        else:
+            concept = db.execute("INSERT INTO concept (label, ambiguous) VALUES (?,?)",
+                                 (english[0], int(bool(homonym)))).lastrowid
+        db.execute("INSERT INTO concept_entry (concept_id, entry_id, method) VALUES (?,?,'manual')", (concept, entry))
 
 
 CHECKED_SENSES = ("inspire-registry", "cgi-vocabularies", "eurovoc")
@@ -927,6 +975,7 @@ def main():
     link_exact_english(db)
     load_termcat(db)
     print("termcat: attached, own concepts, of which homonyms", link_termcat(db))
+    load_landslides_no(db)
     loaded = load_arnastofnun(db)
     print("icelandic pivot: links, concepts, ambiguous", link_icelandic_pivot(db, loaded))
     print("same English, no other name in common", mark_homonyms(db))

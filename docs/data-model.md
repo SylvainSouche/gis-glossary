@@ -60,6 +60,7 @@ Counts from the build of 2026-11-12.
 | ASPRS glossary, Arabic translation⁵ | none stated; credit; vetted term pairs only | 187 | 186 | English, attach-only |
 | EU acts on geodata and space, Maltese and Irish⁶ | EU legal texts; reuse with acknowledgement | 175 | 88 | English, attach-only |
 | TERMCAT physical geography and meteorology⁶ | CC BY 3.0 (HTML edition) | 2,357 | 2,357 | English, one concept per entry |
+| Norwegian landslide terms, Bondevik & Rüther 2025⁷ | CC BY 4.0 | 9 | 9 | by hand |
 | CORINE Land Cover nomenclature (NIBIO) | NLOD 1.0 (dataset legend) | 64 | 63 | English; keyed by CLC code |
 | ISLEX (is → da nb nn sv fo fi) | CC BY-SA 4.0 | 80,489 | 910 | Icelandic |
 | Icelandic-French dictionary | CC BY-SA 4.0 | 51,094 | 916 | Icelandic |
@@ -90,8 +91,13 @@ whose English name mainly has another sense here (*meter*, *track*) are left out
 ⁶ Added 2026-12-26 (`dec-add-eu-acts-termcat`), handed over by the scrapping-gis project. EU terms whose legal
 definition does not fit the concept of the same English name are left out (*legend*, *end point*). TERMCAT gives several
 English synonyms per entry (*source*, *spring*), which would join concepts that other sources keep apart. So each
-entry goes to one existing concept, the one whose French, Spanish and Catalan names agree best (863 entries), or
-starts its own (1,494, of which 126 share an English term with another concept and are marked ambiguous).
+entry goes to one existing concept, the one whose French, Spanish and Catalan names agree best (833 entries), or
+starts its own (1,524, of which 156 share an English term with another concept and are marked ambiguous). Links that
+no other language confirms were read one by one on 2026-12-28; 31 entries of another sense (*key*, an island or a
+map legend) are kept apart by `TERMCAT_OTHER_SENSE`.
+
+⁷ Added 2026-12-28 (`dec-add-norwegian-landslide-terms`). Terms the authors propose have status `proposed`; older words
+they call ambiguous (*flaumskred*: debris flow or debris flood) are search terms, never exported as translations.
 
 ### The 34 languages
 

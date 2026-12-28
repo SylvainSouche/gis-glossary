@@ -37,6 +37,7 @@ excluded).
 | ASPRS glossary, Arabic translation (2026-12-24) | 381 | none stated | included by project decision: term pairs only, not treated as a derived work | credit M. A. Tarabzouni and ASPRS |
 | EU acts on geodata and space, Maltese and Irish (2026-12-26) | 190 | EU legal texts, Decision 2011/833/EU; consolidated texts CC BY 4.0 | cleared | credit "© European Union, https://eur-lex.europa.eu", state changes |
 | TERMCAT physical geography and meteorology (2026-12-26) | 11,501 | CC BY 3.0, HTML edition only (XML is CC BY-ND) | cleared | credit TERMCAT and both titles, state changes |
+| Norwegian landslide terms (2026-12-28) | 28 | CC BY 4.0 | cleared | credit Bondevik & Rüther 2025, Norwegian Journal of Geology, state changes |
 | AGROVOC (FAO) (2026-12-16) | 85,390 | CC BY 3.0 IGO | cleared | credit the FAO |
 | CORINE Land Cover nomenclature (NIBIO) | not yet exported | NLOD 1.0 | cleared | credit NIBIO |
 

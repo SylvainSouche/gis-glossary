@@ -1,0 +1,42 @@
+concept,number_in_article,language,term,status,status_in_article
+1,,en,debris,preferred,international term
+1,,nn,jordmassar,preferred,"in use, defined here"
+2,1,en,debris slide,preferred,international term
+2,1,nn,jordmasseutgliding,proposed,proposed 2025
+2,1,nn,utgliding,search,"older term, ambiguous"
+3,1.1,en,rotational slide,preferred,international term
+3,1.1,en,slump,admitted,"international term, synonym"
+3,1.1,nn,kurva jordmasseutgliding,proposed,proposed 2025
+3,1.1,nn,rotasjonsskred,admitted,synonym in the heading; also older term
+3,1.1,nb,kurva jordmasseutglidning,proposed,proposed 2025
+3,1.1,nn,grunne jordskred,search,"older term, ambiguous"
+4,1.2,en,translational slide,preferred,international term
+4,1.2,en,planar slide,admitted,"international term, synonym"
+4,1.2,nn,plan jordmasseutgliding,proposed,proposed 2025
+4,1.2,nn,translasjonsskred,admitted,synonym in the heading
+4,1.2,nb,plan jordmasseutglidning,proposed,proposed 2025
+4,1.2,nn,utgliding,search,"older term, ambiguous"
+4,1.2,nn,grunne jordskred,search,"older term, ambiguous"
+5,2,en,debris avalanche,preferred,international term
+5,2,nn,jordmasseskred,proposed,proposed 2025
+5,2,nb,jordmasseskred,proposed,proposed 2025
+5,2,nn,ikkje-kanaliserte jordskred,search,"older term, ambiguous"
+5,2,nn,lausmasseskred,search,"older term, ambiguous"
+5,2,nn,jordskred,search,"older term, ambiguous"
+6,3,en,debris flow,preferred,international term
+6,3,nn,jordmassestraum,proposed,proposed 2025
+6,3,nb,jordmassestrøm,proposed,proposed 2025
+6,3,nn,kanaliserte jordskred,search,"older term, ambiguous"
+6,3,nn,flaumskred,search,"older term, ambiguous"
+7,4,en,debris flood,preferred,international term
+7,4,nn,jordmasseflaum,proposed,proposed 2025
+7,4,nb,jordmasseflom,proposed,proposed 2025
+7,4,nn,flaumskred,search,"older term, ambiguous"
+8,4.1,en,debris flood,unused,international term
+8,4.1,nn,grov jordmasseflaum,unused,proposed 2025
+8,4.1,nb,grov jordmasseflom,unused,proposed 2025
+9,4.2,en,watery stream flow,preferred,international term
+9,4.2,nn,fin jordmasseflaum,proposed,proposed 2025
+9,4.2,nb,fin jordmasseflom,proposed,proposed 2025
+10,,en,hyperconcentrated flow,preferred,international term
+10,,nn,hyperkonsentrert straum,unknown,used in the text only
