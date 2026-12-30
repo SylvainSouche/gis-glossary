@@ -64,6 +64,8 @@ Counts from the build of 2026-11-12.
 | Norwegian landslide terms, Bondevik & Rüther 2025⁷ | CC BY 4.0 | 9 | 9 | by hand |
 | French-English cartography glossary, C. Cauvin-Reymond⁸ | CC BY 4.0 | 432 | 432 | English, checked by the French name |
 | Glossaire de cartographie, Comité français de cartographie⁹ | CC BY-SA 4.0 | 848 | 90 | French name, read one by one |
+| Slovenian geoinformatics dictionary, V2-2133¹⁰ | CC BY 4.0 | 210 | 209 | English, Slovenian and German names, read one by one |
+| GeoERA Keyword Thesaurus¹¹ | CC BY 4.0 | 1,934 | 1,934 | English name, then agreement in other languages |
 | CORINE Land Cover nomenclature (NIBIO) | NLOD 1.0 (dataset legend) | 64 | 63 | English; keyed by CLC code |
 | ISLEX (is → da nb nn sv fo fi) | CC BY-SA 4.0 | 80,489 | 910 | Icelandic |
 | Icelandic-French dictionary | CC BY-SA 4.0 | 51,094 | 916 | Icelandic |
@@ -109,6 +111,17 @@ The author's advice (*jamais foundation*) is in the table `note`, kind `usage`.
 ⁹ Added 2026-12-30. French only, so an entry joins a concept when a single concept has its French name and the sense is
 the same; 26 others were read and refused (`CFC_OTHER_SENSE`). The rest have no concept and are not exported. The
 definitions are in the table `note`, kind `definition`, each with the address of its page.
+
+¹⁰ Added 2026-12-30 (`dec-add-geoinformatics-sl`). One entry per sense, with the definition in `note`. 135 senses joined a
+concept and 74 started 71 concepts of their own; one has no foreign name and is not linked. All 134 candidate links by
+English name were read: 9 name another thing (*nivelir*, a surveying level, not a storey) and are in
+`GEOINFORMATICS_SL_OTHER`. 11 senses join a concept under another English name (`GEOINFORMATICS_SL_SAME`).
+
+¹¹ Added 2026-12-30 (`dec-add-geoera-keywords`). 1,601 of the 2,598 concepts joined one of ours and 333 started their own;
+664 stay in the published file only: eras, commodity and status codes, other qualifiers, and concepts with too few
+languages. The matches the thesaurus declares were read and not trusted alone (*yttrium* is matched to ytterbium): 32
+are accepted under another English name (`GEOERA_SAME`). 634 concepts
+point to GEMET, and 88 % of the labels that can be compared there are GEMET's own.
 
 ### The 34 languages
 

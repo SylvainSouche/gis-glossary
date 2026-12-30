@@ -1002,6 +1002,191 @@ def load_cfc(db):
     return linked, len(rows) - linked
 
 
+GEOINFORMATICS_SL = ROOT / "published" / "geoinformatics-sl" / "geoinformatics_terms.csv"
+GEOINFORMATICS_SL_ADDRESS = "https://podatki.gov.si/dataset/vecjezicni-slovar-za-podrocje-geoinformatike-studija"
+# Senses whose English name means something else in the glossary, found by reading all 134 candidate links
+# (2026-12-30): nivelir is the surveying level, not a storey; prostor is not outer space; mejnik is a boundary
+# stone, not a landmark; topografski popravki correct an image for relief, not a gravity measurement.
+GEOINFORMATICS_SL_OTHER = {
+    "indeks#1", "kompozit#1", "mejnik#1", "nivelir#1", "prostor#1", "prostor#2",
+    "topografski popravki#1", "zemljišče#1", "čas ponovnega obiska#1"}
+# Same concept under another English name or spelling, read by hand among those with the same Slovenian or German name.
+GEOINFORMATICS_SL_SAME = {
+    "aritmetično središče#1": "mean center", "geoinformatika#1": "geo-informatics",
+    "kartografski znak#1": "cartographic symbols", "kataster#1": "cadastre", "nitni križ#1": "crosshair",
+    "nivelman#1": "topographical levelling", "parametri zunanje orientacije#1": "exterior orientation parameter",
+    "spektralni pas#1": "spectral band", "stereopar#1": "stereo pair",
+    "zemljiški kataster#1": "land and property register", "časovni prostorski podatek#1": "spatio temporal data"}
+
+
+def load_geoinformatics_sl(db):
+    """Load the Slovenian geoinformatics dictionary (sl, en, de) and link each sense to one concept, or start one.
+
+    Among concepts with the same English name, one whose Slovenian or German name agrees comes first. Senses
+    of a term with the same English names share a concept: the names do not tell them apart.
+    """
+    db.execute("INSERT INTO source VALUES (?,?,?,?,?)", (
+        "geoinformatics-sl", "Večjezični slovar za področje geoinformatike (V2-2133), UL FGG and ZRC SAZU, 2023",
+        GEOINFORMATICS_SL_ADDRESS, "CC BY 4.0; credit the authors and Geodetska uprava RS", "2026-12-30"))
+    names, by_english, size = defaultdict(lambda: defaultdict(set)), defaultdict(set), defaultdict(int)
+    for concept, language, text, normalized in db.execute(
+            "SELECT ce.concept_id, t.language, t.text, t.normalized FROM term t"
+            " JOIN concept_entry ce ON ce.entry_id = t.entry_id"
+            " WHERE t.term_type = 'term' AND t.language IN ('en', 'sl', 'de')"):
+        size[concept] += 1
+        if language == "en":
+            by_english[normalized].add(concept)
+        else:
+            names[language][concept].add(text)
+    own, shared = {}, defaultdict(set)
+    rows = read(GEOINFORMATICS_SL)
+    for row in rows:
+        for text in filter(None, row["en"].split(" | ")):
+            shared[normalize(text)].add(row["sl"])
+    attached = unlinked = 0
+    for row in rows:
+        slovenian = [row["sl"], *filter(None, row["synonyms"].split(" | "))]
+        english, german = (list(filter(None, row[language].split(" | "))) for language in ("en", "de"))
+        entry = db.execute("INSERT INTO entry (source_id, source_key, subject) VALUES (?,?,?)",
+                           ("geoinformatics-sl", row["key"], "geoinformatics")).lastrowid
+        for language, texts in (("sl", slovenian), ("en", english), ("de", german)):
+            for position, text in enumerate(texts):
+                status = "unknown" if language != "sl" else "admitted" if position else "preferred"
+                db.execute("INSERT INTO term (entry_id, language, text, normalized, term_type, status)"
+                           " VALUES (?,?,?,?,?,?)", (entry, language, text, normalize(text),
+                                                     "abbreviation" if text.isupper() else "term", status))
+        db.execute("INSERT INTO note (entry_id, kind, language, text, address) VALUES (?,'definition','sl',?,?)",
+                   (entry, row["definition"], GEOINFORMATICS_SL_ADDRESS))
+        if not english and not german:
+            unlinked += 1
+            continue
+        choices = []
+        if row["key"] not in GEOINFORMATICS_SL_OTHER:
+            same = GEOINFORMATICS_SL_SAME.get(row["key"])
+            for position, text in enumerate([same] if same else english):
+                for concept in by_english[normalize(text)]:
+                    agrees = any(names[language][concept] and alike(texts, names[language][concept])
+                                 for language, texts in (("sl", slovenian), ("de", german)))
+                    choices.append((not agrees, position, -size[concept], concept))
+        if choices:
+            concept = min(choices)[-1]
+            attached += 1
+        elif (row["sl"], row["en"]) in own:
+            concept = own[row["sl"], row["en"]]
+        else:
+            homonym = any(by_english[normalize(text)] or len(shared[normalize(text)]) > 1 for text in english)
+            label = next((text for text in english if not text.isupper()), row["sl"])
+            concept = db.execute("INSERT INTO concept (label, ambiguous) VALUES (?,?)", (label, int(homonym))).lastrowid
+            own[row["sl"], row["en"]] = concept
+        db.execute("INSERT INTO concept_entry (concept_id, entry_id, method) VALUES (?,?,'english-exact')",
+                   (concept, entry))
+    return attached, len(own), unlinked
+
+
+GEOERA = ROOT / "published" / "geoera-keywords"
+# Thesaurus ids, decided by reading (2026-12-30). SAME: the declared match is the same thing under another English
+# name (opencast, open pit mining). BY_MATCH: the match fits better than the concept with the same name.
+GEOERA_SAME = {10, 12, 14, 19, 34, 37, 40, 498, 801, 802, 1128, 1129, 1141, 1168, 1175, 1176, 1182, 1187, 1240, 1673,
+               1704, 1892, 1921, 1958, 1966, 1967, 1968, 1970, 1971, 1978, 1999, 2370}
+GEOERA_BY_MATCH = {4, 472, 506}
+# Same English name, another thing: joint and layering in rock, mica (elsewhere isinglass), rainfall under "fall".
+GEOERA_OTHER = {303, 307, 914, 2354, 2422, 2500, 2529}
+# Left out: words too general to link (impact, supply), and labels that qualify or name an organisation or document.
+GEOERA_SKIP = {580, 1117, 1165, 1472, 1478, 1483, 1520, 1597, 2345, 2346, 2349, 2449, 2495}
+GEOERA_SKIP_NEW = set("""
+    intermittent|seasonal|ephemeral|lithic|argillic|micaceous|pelitic|polymictic|monomictic|bioclastic|intraclastic|
+    mono mineralic|volcanic lithic|quartz feldspar pelitic|sediment-hosted|secondary|epithermal|ultramafic|mafic|
+    subaluminous|carbonaceous|calcsilicate bearing|petroliferous|carbonate bearing|metaluminous|feldspathic|dolomitic|
+    asphaltic|metallic oxide bearing|sulfide bearing|phosphatic|ferruginous|ferromagnesian|peraluminous|peralkaline|
+    silicic|calcsilicate|impure calcsilicate or carbonate|monomineralic carbonate|social|active|inactive|economic|
+    injured|isolated|stabilised|dormant|evacuated|reactivated|fatalities|sustainable|transboundary|cross-border|geogenic|
+    conformant|not conformant|anomalies|gases|european|national|global|IMS|WDC|INTERMAGNET|GSN|UEGN|WFD|TCA|TCE|
+    PCE - perchloroethylene|HSRCL|structural geology elements|key geological features|earth resource material role|
+    raw material role|treshold|overuse|scarcity|best practice|harmonization|governance|controlled activity|
+    electronic European Minerals Yearbook|Pan-European net-precipitation map|common utility network elements|
+    dwelling area setting|annotated R2R model|natural pathway|anthropogenic pathway|end use potential|mineral project|
+    geological objects collection|catalogue of methods""".replace("\n    ", "").strip().split("|"))
+GEOERA_SKIP_PATTERN = re.compile(r"\(category|[,/]|gemstone|chemistry$|detrital mode|hydrogeochemical type|[Cc]ode$|Guide$"
+                                 r"|Alpine$|Variscan$|hydrogeological object|^[A-Z][a-z]+an$")
+GEOERA_SERVICE_LISTS = {"SpatialDataServiceCategory", "SpatialDataServiceType"}
+
+
+def load_geoera(db):
+    """Load the GeoERA Keyword Thesaurus and link each concept to one concept of the glossary, or start one.
+
+    A concept goes to the one with the same English name whose other names agree best; the matches the thesaurus
+    declares only decide between equals, since many are loose (erosion hazard to erosion). What is left starts a
+    concept if it has names in five languages and is not a value of an INSPIRE code list left out above, an era
+    or a qualifier. The rest stays in the published file, with Ukrainian.
+    """
+    source = "geoera-keywords"
+    db.execute("INSERT INTO source VALUES (?,?,?,?,?)", (
+        source, "GeoERA Keyword Thesaurus, European Geological Data Infrastructure (EuroGeoSurveys)",
+        "https://data.geoscience.earth/ncl/geoera/keyword", "CC BY 4.0; credit GeoERA and EuroGeoSurveys", "2026-12-30"))
+    names, by_english, by_key = defaultdict(lambda: defaultdict(set)), defaultdict(set), {}
+    for concept, origin, key, language, text, normalized in db.execute(
+            "SELECT ce.concept_id, e.source_id, e.source_key, t.language, t.text, t.normalized FROM term t"
+            " JOIN entry e ON e.id = t.entry_id JOIN concept_entry ce ON ce.entry_id = e.id"
+            " WHERE t.term_type = 'term'"):
+        by_key[origin, key] = concept
+        if language == "en":
+            by_english[normalized].add(concept)
+        else:
+            names[concept][language].add(text)
+    labels = defaultdict(lambda: defaultdict(list))
+    with lzma.open(GEOERA / "geoera_labels.csv.xz", "rt", encoding="utf8", newline="") as f:
+        for row in csv.DictReader(f):
+            language = {"no": "nb"}.get(row["language"], row["language"])
+            if language != "uk":
+                labels[int(row["id"])][language].append((re.sub(r" \([A-Z]{2,5}\)$", "", row["label"]), row["status"]))
+    attached = own = left = 0
+    for row in read(GEOERA / "geoera_concepts.csv"):
+        key, terms, matches, lists = int(row["id"]), labels[int(row["id"])], set(), set()
+        for address in filter(None, row["matches"].split(" | ")):
+            path = address.rstrip("/").split("/")
+            if "eionet.europa.eu/gemet" in address:
+                matches.add(by_key.get(("gemet", "/".join(path[-2:]))))
+            elif "geosciml.org" in address:
+                matches.add(by_key.get(("cgi-vocabularies", "/".join(path[-2:]))))
+                if path[-2] == "ischart":
+                    lists.add("ischart")
+            elif "inspire.ec.europa.eu" in address:
+                matches.add(by_key.get(("inspire-registry", "/".join(path[3:]))))
+                if len(path) > 5:
+                    lists |= {path[4]} - INSPIRE_VALUE_LISTS - GEOERA_SERVICE_LISTS
+        matches.discard(None)
+
+        def fit(concept):
+            shared = [l for l in terms if l != "en" and names[concept].get(l)]
+            agree = sum(alike({text for text, _ in terms[l]}, names[concept][l]) for l in shared)
+            return agree / len(shared) if shared else 0, concept in matches, len(shared), -concept
+
+        english = terms["en"][0][0]
+        same = set() if key in GEOERA_OTHER else by_english[normalize(english)]
+        if key in GEOERA_SAME | GEOERA_BY_MATCH:
+            same = matches
+        if key in GEOERA_SKIP or len(terms) < 2 or not same and (
+                len(terms) < 5 or lists or "Geochronology" in row["categories"] or english in GEOERA_SKIP_NEW
+                or GEOERA_SKIP_PATTERN.search(english)):
+            left += 1
+            continue
+        if same:
+            concept = max(same, key=fit)
+            attached += 1
+        else:
+            concept = db.execute("INSERT INTO concept (label, ambiguous) VALUES (?,?)",
+                                 (english, int(bool(by_english[normalize(english)])))).lastrowid
+            own += 1
+        entry = db.execute("INSERT INTO entry (source_id, source_key, subject) VALUES (?,?,?)",
+                           (source, str(key), row["categories"] or None)).lastrowid
+        db.execute("INSERT INTO concept_entry (concept_id, entry_id, method) VALUES (?,?,?)",
+                   (concept, entry, "english-exact"))
+        db.executemany("INSERT INTO term (entry_id, language, text, normalized, status) VALUES (?,?,?,?,?)",
+                       [(entry, language, text, normalize(text), "preferred" if status == "preferred" else "admitted")
+                        for language in sorted(terms) for text, status in terms[language]])
+    return attached, own, left
+
+
 CHECKED_SENSES = ("inspire-registry", "cgi-vocabularies", "eurovoc")
 
 
@@ -1010,12 +1195,13 @@ def mark_homonyms(db):
 
     An entry of CHECKED_SENSES that can be compared with the other sources of its concept in two or
     more languages, and agrees in none, is probably another sense: canopy, of a roof or of a forest.
+    GeoERA is left out: its links are checked in load_geoera, and it often words the same thing a little differently.
     """
     concepts = defaultdict(lambda: defaultdict(lambda: defaultdict(set)))
     for concept, entry, source, language, text in db.execute(
             "SELECT ce.concept_id, e.id, e.source_id, t.language, t.normalized FROM concept_entry ce"
             " JOIN entry e ON e.id = ce.entry_id JOIN term t ON t.entry_id = e.id"
-            " WHERE t.language != 'en' AND t.term_type != 'search'"):
+            " WHERE t.language != 'en' AND t.term_type != 'search' AND e.source_id != 'geoera-keywords'"):
         concepts[concept][(source, entry)][language].add(text)
     marked = set()
     for concept, entries in concepts.items():
@@ -1080,6 +1266,8 @@ def main():
     load_landslides_no(db)
     print("cauvin: attached, own concepts", load_cauvin(db))
     print("cfc: linked by French name, unlinked", load_cfc(db))
+    print("geoinformatics-sl: attached, own concepts, unlinked", load_geoinformatics_sl(db))
+    print("geoera-keywords: attached, own concepts, left in the file", load_geoera(db))
     loaded = load_arnastofnun(db)
     print("icelandic pivot: links, concepts, ambiguous", link_icelandic_pivot(db, loaded))
     print("same English, no other name in common", mark_homonyms(db))

@@ -40,6 +40,8 @@ excluded).
 | Norwegian landslide terms (2026-12-28) | 28 | CC BY 4.0 | cleared | credit Bondevik & Rüther 2025, Norwegian Journal of Geology, state changes |
 | French-English cartography glossary, C. Cauvin-Reymond (2026-12-30) | 903 | CC BY 4.0 | cleared | credit the author, Cybergeo and doi:10.7910/DVN/KGZTIT, state changes |
 | Glossaire de cartographie, CFC, as given to Wiktionary (2026-12-30) | 90 | CC BY-SA 4.0 | cleared | credit the CFC and the Wiktionary contributors; share alike |
+| Slovenian geoinformatics dictionary, V2-2133 (2026-12-30) | 653 | CC BY 4.0 | cleared; the later entries in the ZRC yearly volumes are CC BY-NC-ND and not used | credit the authors and Geodetska uprava RS, state changes |
+| GeoERA Keyword Thesaurus (2026-12-30) | 25,103 | CC BY 4.0 | cleared | credit GeoERA and EuroGeoSurveys, state changes |
 | AGROVOC (FAO) (2026-12-16) | 85,390 | CC BY 3.0 IGO | cleared | credit the FAO |
 | CORINE Land Cover nomenclature (NIBIO) | not yet exported | NLOD 1.0 | cleared | credit NIBIO |
 

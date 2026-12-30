@@ -149,6 +149,18 @@
     "status": "recorded",
     "type": "dec"
   },
+  "dec-add-geoera-keywords": {
+    "active": true,
+    "id": "0f87-6b35-1a03-1ef5",
+    "status": "recorded",
+    "type": "dec"
+  },
+  "dec-add-geoinformatics-sl": {
+    "active": true,
+    "id": "0f87-6b35-0fd7-4624",
+    "status": "recorded",
+    "type": "dec"
+  },
   "dec-add-hong-kong-chinese": {
     "active": true,
     "id": "0f87-6b2c-f3b3-6798",
