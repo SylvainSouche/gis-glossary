@@ -35,6 +35,16 @@ CREATE TABLE term (
 );
 CREATE INDEX term_lookup ON term (language, normalized);
 
+-- What an openly licensed source says of its own entry: a definition, or advice on usage ("jamais foundation").
+CREATE TABLE note (
+    id        INTEGER PRIMARY KEY,
+    entry_id  INTEGER NOT NULL REFERENCES entry(id),
+    kind      TEXT NOT NULL CHECK (kind IN ('definition', 'usage')),
+    language  TEXT NOT NULL,
+    text      TEXT NOT NULL,
+    address   TEXT NOT NULL      -- the exact page, needed for the credit
+);
+
 -- The project's unit of meaning: one sense, however many sources describe it.
 CREATE TABLE concept (
     id          INTEGER PRIMARY KEY,
@@ -54,6 +64,7 @@ CREATE TABLE concept_entry (
                 CHECK (status IN ('candidate', 'confirmed', 'rejected')),
     PRIMARY KEY (concept_id, entry_id)
 );
+CREATE INDEX concept_entry_entry ON concept_entry (entry_id);
 
 -- The term chosen for a concept in a language, by review.
 CREATE TABLE preferred_term (

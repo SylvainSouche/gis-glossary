@@ -18,6 +18,8 @@ scripts rather than editing them by hand. Each folder has an `ATTRIBUTION.md`.
 | `eu-acts/` | Maltese and Irish terms of seven EU acts on geodata and space, 258 rows; reuse with acknowledgement | `tools/extract_eu_acts.py` |
 | `termcat/` | TERMCAT physical geography and meteorology, 12,919 terms, mainly Catalan, English, Spanish and French; CC BY 3.0 | `tools/extract_termcat.py` |
 | `landslide-terms-no/` | Norwegian landslide terms proposed in 2025, 41 terms in Nynorsk, Bokmål and English; CC BY 4.0 | `tools/extract_landslides_no.py` |
+| `cybergeo-cartography/` | French-English cartography glossary of Colette Cauvin-Reymond, 465 lines; CC BY 4.0 | `tools/extract_cauvin.py` |
+| `cfc-glossaire/` | 848 French definitions of the Comité français de cartographie, from Wiktionary; **CC BY-SA 4.0** | `tools/extract_cfc.py` |
 | `osm-tagging-schema/` | OpenStreetMap preset names, field labels and value labels keyed by tag, 33 languages, pinned commit; ISC | `tools/extract_osm_schema.py` |
 | `gemet/` | GEMET labels (EEA environmental thesaurus), 5,609 concepts and groups in 31 target languages; CC BY 4.0 | `tools/extract_gemet.py` |
 | `agrovoc/` | AGROVOC labels (FAO thesaurus), 32,078 concepts without taxa and chemicals, 33 target languages; CC BY 3.0 IGO | `tools/extract_agrovoc.py` |

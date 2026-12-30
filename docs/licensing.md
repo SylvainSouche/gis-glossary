@@ -38,6 +38,8 @@ excluded).
 | EU acts on geodata and space, Maltese and Irish (2026-12-26) | 190 | EU legal texts, Decision 2011/833/EU; consolidated texts CC BY 4.0 | cleared | credit "© European Union, https://eur-lex.europa.eu", state changes |
 | TERMCAT physical geography and meteorology (2026-12-26) | 11,501 | CC BY 3.0, HTML edition only (XML is CC BY-ND) | cleared | credit TERMCAT and both titles, state changes |
 | Norwegian landslide terms (2026-12-28) | 28 | CC BY 4.0 | cleared | credit Bondevik & Rüther 2025, Norwegian Journal of Geology, state changes |
+| French-English cartography glossary, C. Cauvin-Reymond (2026-12-30) | 903 | CC BY 4.0 | cleared | credit the author, Cybergeo and doi:10.7910/DVN/KGZTIT, state changes |
+| Glossaire de cartographie, CFC, as given to Wiktionary (2026-12-30) | 90 | CC BY-SA 4.0 | cleared | credit the CFC and the Wiktionary contributors; share alike |
 | AGROVOC (FAO) (2026-12-16) | 85,390 | CC BY 3.0 IGO | cleared | credit the FAO |
 | CORINE Land Cover nomenclature (NIBIO) | not yet exported | NLOD 1.0 | cleared | credit NIBIO |
 

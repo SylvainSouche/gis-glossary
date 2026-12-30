@@ -30,6 +30,8 @@ Run from any directory.
 | `extract_eu_acts.py FILE` | Publishes the Maltese and Irish terms of EU acts, and the Maltese INSPIRE names |
 | `extract_termcat.py FILE` | Publishes TERMCAT physical geography and meteorology from the CC BY 3.0 HTML edition |
 | `extract_landslides_no.py FILE` | Publishes the Norwegian landslide terms of Bondevik & Rüther (2025) |
+| `extract_cauvin.py FILE` | Publishes Colette Cauvin-Reymond's French-English cartography glossary, with corrections |
+| `extract_cfc.py [fetch] FILE` | Reads the pages Wiktionary received from the Comité français de cartographie and publishes the definitions |
 | `keywords.py` | Splits text into comparable words for keyword search, script by script; tested by `tests/unit/test_keywords.py` |
 | `chinese.py` | Tells Simplified from Traditional Chinese and compares across the two, with the OpenCC tables in `opencc/` |
 | `extract_inspire_reg.py pdf\|cellar` | Official INSPIRE names keyed by technical name: Bokmål and Icelandic from EEA Supplement PDFs, EU languages from the Cellar API (run on Actions) |

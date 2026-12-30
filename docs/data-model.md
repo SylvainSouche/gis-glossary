@@ -19,7 +19,8 @@ multilingual search, where an English query must find metadata written in other 
 3. **Automatic links are candidates.** Only review confirms them.
 4. **GUI labels are not terminology.** They are copied exactly, per application
    version, and never chosen.
-5. **No definitions from restricted sources.** `sense_note` is written by this project.
+5. **No definitions from restricted sources.** `sense_note` is written by this project. Definitions from
+   openly licensed sources go in `note`, with their address, and are not part of the lexicon.
 
 ## Tables
 
@@ -61,6 +62,8 @@ Counts from the build of 2026-11-12.
 | EU acts on geodata and space, Maltese and Irish⁶ | EU legal texts; reuse with acknowledgement | 175 | 88 | English, attach-only |
 | TERMCAT physical geography and meteorology⁶ | CC BY 3.0 (HTML edition) | 2,357 | 2,357 | English, one concept per entry |
 | Norwegian landslide terms, Bondevik & Rüther 2025⁷ | CC BY 4.0 | 9 | 9 | by hand |
+| French-English cartography glossary, C. Cauvin-Reymond⁸ | CC BY 4.0 | 432 | 432 | English, checked by the French name |
+| Glossaire de cartographie, Comité français de cartographie⁹ | CC BY-SA 4.0 | 848 | 90 | French name, read one by one |
 | CORINE Land Cover nomenclature (NIBIO) | NLOD 1.0 (dataset legend) | 64 | 63 | English; keyed by CLC code |
 | ISLEX (is → da nb nn sv fo fi) | CC BY-SA 4.0 | 80,489 | 910 | Icelandic |
 | Icelandic-French dictionary | CC BY-SA 4.0 | 51,094 | 916 | Icelandic |
@@ -98,6 +101,14 @@ map legend) are kept apart by `TERMCAT_OTHER_SENSE`.
 
 ⁷ Added 2026-12-28 (`dec-add-norwegian-landslide-terms`). Terms the authors propose have status `proposed`; older words
 they call ambiguous (*flaumskred*: debris flow or debris flood) are search terms, never exported as translations.
+
+⁸ Added 2026-12-30 (`dec-add-cauvin-cfc-glossaries`). 172 lines joined a concept, 260 started their own. A line joins when
+the French names agree or the concept had none; the exceptions read by hand are in `CAUVIN_SAME` and `CAUVIN_OTHER`.
+The author's advice (*jamais foundation*) is in the table `note`, kind `usage`.
+
+⁹ Added 2026-12-30. French only, so an entry joins a concept when a single concept has its French name and the sense is
+the same; 26 others were read and refused (`CFC_OTHER_SENSE`). The rest have no concept and are not exported. The
+definitions are in the table `note`, kind `definition`, each with the address of its page.
 
 ### The 34 languages
 

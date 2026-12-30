@@ -14,7 +14,7 @@ import tarfile
 import re
 import sqlite3
 import unicodedata
-from collections import defaultdict
+from collections import Counter, defaultdict
 from difflib import SequenceMatcher
 from pathlib import Path
 
@@ -902,6 +902,106 @@ def load_landslides_no(db):
         db.execute("INSERT INTO concept_entry (concept_id, entry_id, method) VALUES (?,?,'manual')", (concept, entry))
 
 
+CAUVIN = ROOT / "published" / "cybergeo-cartography" / "cartography_terms.csv"
+CAUVIN_ADDRESS = "https://doi.org/10.7910/DVN/KGZTIT"
+# Lines of the glossary read by hand on 2026-12-30. SAME: the concept's French name differs but the sense is the
+# same (tablette, table à numériser). OTHER: the concept has no French name and is something else (tie, dressing).
+CAUVIN_SAME = {41, 94, 104, 127, 216, 275, 299, 300, 338, 351, 361, 373, 376, 397, 424, 440, 444, 445, 455, 456}
+CAUVIN_OTHER = {210, 237, 422, 443, 463}
+
+
+def load_cauvin(db):
+    """Load Colette Cauvin-Reymond's French-English glossary and link each line to one concept, or start one."""
+    db.execute("INSERT INTO source VALUES (?,?,?,?,?)", (
+        "cybergeo-cartography", "Bilingual glossary for cartography, Colette Cauvin-Reymond (CybergeoNet)",
+        CAUVIN_ADDRESS, "CC BY 4.0; credit the author and Cybergeo", "2026-12-30"))
+    names, by_english, size = defaultdict(set), defaultdict(set), defaultdict(int)
+    for concept, language, text, normalized in db.execute(
+            "SELECT ce.concept_id, t.language, t.text, t.normalized FROM term t"
+            " JOIN concept_entry ce ON ce.entry_id = t.entry_id"
+            " WHERE t.term_type = 'term' AND t.language IN ('en', 'fr')"):
+        size[concept] += 1
+        if language == "en":
+            by_english[normalized].add(concept)
+        else:
+            names[concept].add(text)
+    lines = [row for row in read(CAUVIN) if not row["left_out"]]
+    shared = defaultdict(int)
+    for row in lines:
+        for text in row["en"].split(" | "):
+            shared[normalize(text)] += 1
+    attached = 0
+    for row in lines:
+        line, french, english = int(row["line"]), row["fr"].split(" | "), row["en"].split(" | ")
+        entry = db.execute("INSERT INTO entry (source_id, source_key, subject) VALUES (?,?,?)", (
+            "cybergeo-cartography", row["line"], "cartography" + (row["context"] and ": " + row["context"]))).lastrowid
+        for language, texts in (("fr", french), ("en", english)):
+            for text in texts:
+                db.execute("INSERT INTO term (entry_id, language, text, normalized, term_type) VALUES (?,?,?,?,?)", (
+                    entry, language, text, normalize(text), "abbreviation" if text.isupper() else "term"))
+        if row["comment"]:
+            db.execute("INSERT INTO note (entry_id, kind, language, text, address) VALUES (?,'usage','fr',?,?)",
+                       (entry, row["comment"], CAUVIN_ADDRESS))
+        choices = []
+        for position, text in enumerate(english):
+            for concept in by_english[normalize(text)]:
+                agrees = bool(names[concept]) and alike(french, names[concept])
+                if agrees or line in CAUVIN_SAME or not names[concept] and line not in CAUVIN_OTHER:
+                    choices.append((not agrees, position, -size[concept], concept))
+        if choices:
+            concept = min(choices)[-1]
+            attached += 1
+        else:
+            homonym = any(by_english[normalize(text)] or shared[normalize(text)] > 1 for text in english)
+            concept = db.execute("INSERT INTO concept (label, ambiguous) VALUES (?,?)",
+                                 (english[0], int(homonym))).lastrowid
+        db.execute("INSERT INTO concept_entry (concept_id, entry_id, method) VALUES (?,?,'english-exact')",
+                   (concept, entry))
+    return attached, len(lines) - attached
+
+
+CFC = ROOT / "published" / "cfc-glossaire" / "cfc_definitions.csv"
+# Definitions whose French term names something else in the glossary, found by reading the 116 links
+# (2026-12-30): a compass rose is not the flower, nor an écart (outlying hamlet) a deviation.
+CFC_OTHER_SENSE = {f"{term}#1" for term in (
+    "calage", "carte magnétique", "cartographie", "creux", "espacement", "feuillet", "index", "isarithme", "isoplèthe",
+    "latitude astronomique", "plan", "pli", "préparateur", "publication", "pôle", "représentation", "rose",
+    "réfection", "saumon", "schéma", "scène", "segment", "système de référence", "valeur", "écart", "îlot")}
+
+
+def load_cfc(db):
+    """Load the French definitions of the Comité français de cartographie.
+
+    They have no English, so an entry joins a concept only if a single concept has its French name and the
+    CFC gives the term one sense. The others stay unlinked: kept with their definition, not exported.
+    """
+    db.execute("INSERT INTO source VALUES (?,?,?,?,?)", (
+        "cfc-glossaire", "Glossaire de cartographie, Comité français de cartographie (1990), as given to Wiktionary",
+        "https://fr.wiktionary.org/wiki/Projet:Importation_du_lexique_du_Comité_français_de_cartographie",
+        "CC BY-SA 4.0; credit the Comité français de cartographie and the Wiktionary contributors", "2026-12-30"))
+    by_french = defaultdict(set)
+    for concept, normalized in db.execute(
+            "SELECT ce.concept_id, t.normalized FROM term t JOIN concept_entry ce ON ce.entry_id = t.entry_id"
+            " WHERE t.term_type = 'term' AND t.language = 'fr'"):
+        by_french[normalized].add(concept)
+    rows = read(CFC)
+    senses = Counter(row["fr"] for row in rows)
+    linked = 0
+    for row in rows:
+        entry = db.execute("INSERT INTO entry (source_id, source_key, subject) VALUES (?,?,?)",
+                           ("cfc-glossaire", row["key"], "cartography")).lastrowid
+        db.execute("INSERT INTO term (entry_id, language, text, normalized) VALUES (?,'fr',?,?)",
+                   (entry, row["fr"], normalize(row["fr"])))
+        db.execute("INSERT INTO note (entry_id, kind, language, text, address) VALUES (?,'definition','fr',?,?)",
+                   (entry, row["definition"], row["source_address"]))
+        concepts = by_french[normalize(row["fr"])]
+        if len(concepts) == 1 and senses[row["fr"]] == 1 and row["key"] not in CFC_OTHER_SENSE:
+            db.execute("INSERT INTO concept_entry (concept_id, entry_id, method) VALUES (?,?,'french-exact')",
+                       (*concepts, entry))
+            linked += 1
+    return linked, len(rows) - linked
+
+
 CHECKED_SENSES = ("inspire-registry", "cgi-vocabularies", "eurovoc")
 
 
@@ -938,6 +1038,8 @@ def main():
     DATABASE.parent.mkdir(exist_ok=True)
     DATABASE.unlink(missing_ok=True)
     db = sqlite3.connect(DATABASE)
+    # The file is rebuilt from scratch each time: keep it in memory rather than guard against a crash.
+    db.executescript("PRAGMA cache_size = -400000; PRAGMA journal_mode = MEMORY; PRAGMA synchronous = OFF;")
     db.executescript(SCHEMA.read_text(encoding="utf8"))
 
     # The MLGT extract is held back until ISO confirms the reuse terms (published/iso-mlgt/README.md).
@@ -976,6 +1078,8 @@ def main():
     load_termcat(db)
     print("termcat: attached, own concepts, of which homonyms", link_termcat(db))
     load_landslides_no(db)
+    print("cauvin: attached, own concepts", load_cauvin(db))
+    print("cfc: linked by French name, unlinked", load_cfc(db))
     loaded = load_arnastofnun(db)
     print("icelandic pivot: links, concepts, ambiguous", link_icelandic_pivot(db, loaded))
     print("same English, no other name in common", mark_homonyms(db))

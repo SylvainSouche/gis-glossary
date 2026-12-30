@@ -137,6 +137,12 @@
     "status": "recorded",
     "type": "dec"
   },
+  "dec-add-cauvin-cfc-glossaries": {
+    "active": true,
+    "id": "0f87-6b34-fa53-f999",
+    "status": "recorded",
+    "type": "dec"
+  },
   "dec-add-eu-acts-termcat": {
     "active": true,
     "id": "0f87-6b30-22d2-8921",
