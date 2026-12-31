@@ -638,3 +638,25 @@ with INSPIRE names are complete; without them, Slovak, Slovenian and Swedish are
 - Confirmed by run 51639078971 (commit 432c839), the first with parallel jobs, complete in 1 h 26: every
   EU-language and theme score is the same to 0.01; Bokmål 0.87 on 135 records. Without the INSPIRE names the
   EU directive scores are 0.00 to 0.01 lower in all 12 languages, Slovak, Slovenian and Swedish included.
+
+## Results, seven more sources (2026-12-30)
+
+Run 52842737506 on `main` (commit f3dd60e), complete in 1 h 33, against run 51639078971 of 2026-12-24. Added in
+between: terms of EU acts, TERMCAT, Norwegian landslide terms, the two French cartography glossaries, the Slovenian
+geoinformatics dictionary and the GeoERA thesaurus.
+
+| Test (hybrid; R@10, themes P@10) | 24 December | Now | BGE-M3 now |
+|---|---:|---:|---:|
+| INSPIRE concepts, mean of 12 EU languages | 0.52 | 0.52 | 0.60 |
+| EU directives, mean of 12 EU languages | 0.706 | 0.705 | 0.90 |
+| Bokmål records | 0.87 (135) | 0.93 (128) | 0.94 |
+| Icelandic records | 0.93 (207) | 0.93 (207) | 0.93 |
+| Norwegian themes (18) | 0.59 | 0.58 | 0.56 |
+| Icelandic themes (3) | 0.11 | 0.11 | 0.06 |
+
+- No change beyond noise, and no language changes verdict. EU directives move by 0.013 at most (Polish, down).
+  With the INSPIRE names their mean is 0.002 below the mean without; in December it was 0.003 above.
+- The Bokmål gain comes from the draw of records: potion without the glossary rises as much (0.81 to 0.88).
+- Norwegian themes: *Elevation* and *Pollution* lose one result out of ten each. *Geology* stays at 0.6.
+- The test does not cover Czech, Finnish, Hungarian, Dutch, Portuguese, Catalan, Maltese or Irish, so it cannot show what
+  most of the new names bring. Slovenian, which is tested, stays at 0.45 and 0.65.
