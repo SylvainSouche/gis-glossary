@@ -36,7 +36,7 @@ Run from any directory.
 | `extract_geoera.py KEYWORD.ttl` | Publishes the labels and declared matches of the GeoERA Keyword Thesaurus |
 | `fetch_ekilex.py DATASET` | Downloads a termbase of Ekilex (Sõnaveeb) into `cache/ekilex/`; needs a free API key |
 | `extract_termframe.py FILE` | Publishes the karst terms chosen by hand from TermFrame, in English, Slovenian and Croatian |
-| `extract_ekilex.py` | Publishes the Estonian geoinformatics, remote sensing and geomorphology termbases downloaded by `fetch_ekilex.py`, with corrections |
+| `extract_ekilex.py` | Publishes the Estonian geoinformatics, remote sensing, geomorphology and spatial planning termbases downloaded by `fetch_ekilex.py`, with corrections |
 | `keywords.py` | Splits text into comparable words for keyword search, script by script; tested by `tests/unit/test_keywords.py` |
 | `chinese.py` | Tells Simplified from Traditional Chinese and compares across the two, with the OpenCC tables in `opencc/` |
 | `extract_inspire_reg.py pdf\|cellar` | Official INSPIRE names keyed by technical name: Bokmål and Icelandic from EEA Supplement PDFs, EU languages from the Cellar API (run on Actions) |

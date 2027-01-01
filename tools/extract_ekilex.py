@@ -5,6 +5,7 @@ extract_ekilex.py - publish the Estonian termbases of Sõnaveeb near our field (
     python3 tools/fetch_ekilex.py geoinf
     python3 tools/fetch_ekilex.py kas
     python3 tools/fetch_ekilex.py gmt
+    python3 tools/fetch_ekilex.py plan
     python3 tools/extract_ekilex.py
 
 Writes the terms and the definitions, keyed by Ekilex concept number. A definition quoted from another author is
@@ -16,13 +17,15 @@ from collections import Counter
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-DATASETS = {"geoinf": "geoinformaatika-et", "kas": "kaugseire-et", "gmt": "geomorfoloogia-et"}
+DATASETS = {"geoinf": "geoinformaatika-et", "kas": "kaugseire-et", "gmt": "geomorfoloogia-et",
+            "plan": "planeerimine-et"}
 LANGUAGE = {"est": "et", "eng": "en", "rus": "ru", "deu": "de"}
 # Ekilex's marks: proposal, preferred, avoid, former, tolerated, questionable.
 STATUS = {"ettepanek": "proposed", "eelistatud": "preferred", "väldi": "deprecated", "endine": "superseded",
           "mööndav": "admitted", "küsitav": "unknown", None: "unknown"}
 # Geoinformatics: the termbase's own committee (GIS) and the textbook by its three members. Remote sensing: its experts.
-OWN = {"GIS", "Roosaare jt, 2019", "kaugseire ekspert", "kosmosetehnoloogia ekspert", "Ekspert. TÜ Tartu ob..."}
+# Spatial planning: its working group (Plan).
+OWN = {"Plan", "GIS", "Roosaare jt, 2019", "kaugseire ekspert", "kosmosetehnoloogia ekspert", "Ekspert. TÜ Tartu ob..."}
 # Misspellings, and capitals that are not part of the name.
 FIX = {
     "Analytical Hierarechy Process": "analytical hierarchy process",
@@ -31,6 +34,12 @@ FIX = {
     "koropleetkaaart": "koropleetkaart",
     "dimensional synthesis (of measurements)": "dimensional synthesis",
     "radiometrical resolution": "radiometric resolution",
+    "Spatial planning": "spatial planning",
+    "cadastral unit intended puropse": "cadastral unit intended purpose",
+    "katastriüksuse sihtotsarve": "katastriüksuse sihtotstarve",
+    "Kuurortlinn": "kuurortlinn",
+    "Ruumiline visioon": "ruumiline visioon",
+    "Planeeringu seletuskiri": "planeeringu seletuskiri",
     "crescentric gouge": "crescentic gouge",
     "crescentric striae": "crescentic striae",
     "scerry": "skerry",

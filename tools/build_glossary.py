@@ -1090,16 +1090,26 @@ EKILEX = [
     ("kaugseire-et", "Kaugseire terminibaas. Eesti Keele Instituut, Sõnaveeb 2026", "https://sonaveeb.ee/ds/kas",
      "remote sensing"),
     ("geomorfoloogia-et", "Geomorfoloogia terminibaas. Eesti Keele Instituut, Sõnaveeb 2026", "https://sonaveeb.ee/ds/gmt",
-     "geomorphology")]
-# Ekilex concepts whose English name means something else in the glossary, found by reading all 397 candidate links
+     "geomorphology"),
+    ("planeerimine-et", "Ruumilise keskkonna planeerimise terminibaas. Eesti Keele Instituut, Sõnaveeb 2026",
+     "https://sonaveeb.ee/ds/plan", "spatial planning")]
+# Ekilex concepts whose English name means something else in the glossary, found by reading all 452 candidate links
 # (2027-01-01): a table is not furniture, a spline no cord clamp, sill and drift and range are terms of kriging.
 EKILEX_OTHER = {
     1143758, 1143866, 1144044, 1144053, 1144164, 1144185, 1144205, 1144217, 1144365, 1144411, 1144457, 1144484,
     1144508, 1144727, 1144755, 1144786, 1144819, 1144832, 1144837, 1144891, 1144899, 1144982, 1158210, 1185926,
-    464253, 464254, 464255, 464261, 464283, 464291, 464317, 464355, 464361, 464365, 464374, 464378}
+    464253, 464254, 464255, 464261, 464283, 464291, 464317, 464355, 464361, 464365, 464374, 464378,
+    525112, 580846, 583655, 634286, 656374, 1201748}
+# Left in the published file: social mobility, crime and poverty, which are not about space; an entry without an
+# Estonian name; and translations that do not fit (veekogude maa, land under water, as "adjacent land areas").
+EKILEX_SKIP = {
+    525146, 580844, 580845, 583631, 583632, 583634, 583639, 583641, 583644, 583647, 583649, 583667, 583668, 583669, 583670,
+    583671, 583672, 616012, 616015, 616016, 616017, 616018, 616020, 616026, 616027, 616604, 616605, 634284, 1127304}
 # Same concept under another English name or spelling, or a better one among several with that name,
 # or the source and key of an entry to join.
 EKILEX_SAME = {
+    583638: "urban sprawl", 634272: "foot path", 634279: "motorway", 634283: "primary road", 634289: "road",
+    1152603: "rural settlement", 1201788: "ecosystem services",
     464257: "glacial stria", 464271: "beach cusp", 464276: ('termcat', 'geografia-fisica/545'), 464299: ("termframe-karst", "A2.0046"),
     464300: "peat bog", 464309: "pingo", 464330: "ventifact", 464367: "river valley",
     629388: "interferometric synthetic aperture radar", 629389: "radar satellite", 629391: "synthetic aperture radar",
@@ -1135,7 +1145,8 @@ def load_ekilex(db, source, name, address, subject):
             estonian[concept].add(text)
     entries = defaultdict(list)
     for row in read(ROOT / "published" / source / "terms.csv"):
-        entries[int(row["key"])].append(row)
+        if int(row["key"]) not in EKILEX_SKIP:
+            entries[int(row["key"])].append(row)
     shared = Counter(name for rows in entries.values()
                      for name in {normalize(r["text"]) for r in rows if r["language"] == "en"})
     entry_of, attached, own, unlinked = {}, 0, 0, 0
@@ -1172,7 +1183,8 @@ def load_ekilex(db, source, name, address, subject):
                    (concept, entry))
     db.executemany("INSERT INTO note (entry_id, kind, language, text, address) VALUES (?,'definition',?,?,?)",
                    [(entry_of[int(r["key"])], r["language"], r["text"], address)
-                    for r in read(ROOT / "published" / source / "definitions.csv") if r["text"]])
+                    for r in read(ROOT / "published" / source / "definitions.csv")
+                    if r["text"] and int(r["key"]) in entry_of])
     return attached, own, unlinked
 
 
@@ -1349,7 +1361,7 @@ def mark_homonyms(db):
             " JOIN entry e ON e.id = ce.entry_id JOIN term t ON t.entry_id = e.id"
             " WHERE t.language != 'en' AND t.term_type != 'search'"
             " AND e.source_id NOT IN ('geoera-keywords', 'geoinformaatika-et', 'kaugseire-et',"
-            " 'geomorfoloogia-et', 'termframe-karst')"):
+            " 'geomorfoloogia-et', 'planeerimine-et', 'termframe-karst')"):
         concepts[concept][(source, entry)][language].add(text)
     marked = set()
     for concept, entries in concepts.items():
