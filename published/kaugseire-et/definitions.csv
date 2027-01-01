@@ -1,0 +1,88 @@
+key,language,text,source
+629361,et,,Encyclopedia of Life... | kaugseire ekspert
+629361,en,,Encyclopedia of Life... | kaugseire ekspert
+629388,et,,ESA sõnastik
+629388,en,,ESA sõnastik
+629389,en,"satelliit, millel kasutatakse radarsensoreid",
+629391,et,,SpaceAng
+629391,en,,SpaceAng
+629401,et,,Fundamentals of remote sensing | kaugseire ekspert
+629401,en,,Fundamentals of remote sensing | kaugseire ekspert
+629402,et,,Fundamentals of remote sensing
+629402,en,,Fundamentals of remote sensing
+629403,et,"elektromagnetkiirguse lainepikkuse väikseim erinevus, mida on võimalik mõttekalt eristada",kosmosetehnoloogia ekspert
+629403,en,,Lubin & Massom 2006
+629407,et,,Geoinformaatika 2019
+629407,en,,Geoinformaatika 2019
+629408,et,pinnalt peegeldunud kiirguse ja pinnale langenud kiirguse suhe valitud lainepikkustel,kaugseire ekspert
+629408,en,the ratio of reflected surface radiation to received surface radiation at selected wavelengths,kaugseire ekspert
+629409,et,lainepikkuste vahemik elektromagnetkiirguse spektris,kosmosetehnoloogia ekspert
+629409,en,wavelength range in the electromagnetic spectrum,kosmosetehnoloogia ekspert
+629410,et,kiirguse (kiiritustiheduse) mõõtmine erinevatel lainepikkustel,kaugseire ekspert
+629410,en,measurement of radiation (radiation density) at different wavelengths,kaugseire ekspert
+629412,et,,Eesti kiirguskliima teatmik
+629413,et,"segupiksli spekter, kus on korraga esindatud kaks või enam maapealse objekti klassi (nt rukkipõld, lehtmets, veekogu, jms)",kaugseire ekspert
+629413,en,"mixed pixel spectrum, where two or more terrestrial object classes are represented simultaneously (e.g. rye field, deciduous forest, water body, etc.)",kaugseire ekspert
+629414,et,,"Research methods in RS, 2013 | kaugseire ekspert"
+629414,en,,"Research methods in RS, 2013"
+629415,et,"kiirgustugevus kiirguri ühikuliselt pinnalt ruuminurga ja lainepikkuse kohta, ühikuks on Wm−2·sr−1nm−1",kaugseire ekspert
+629415,en,"the radiance of a unit area of the emitter surface per solid angle and wavelength, the unit is Wm−2 ·sr−1 nm−1",kaugseire ekspert
+629416,et,"kiirgustugevus kiirguri ühikuliselt pinnalt kõikides suundades, s.t ruuminurga 2π sr (sterradiaan) piires",kaugseire ekspert
+629416,en,"the radiance of a unit area of the emitter surface per all directions, i.e. including all solid angles of 2π sr (steradian)",kaugseire ekspert
+629417,et,,Geoinformaatika 2019
+629418,et,"maapealsed mõõtmised, millega võrreldakse satelliidiandmeid",kaugseire ekspert
+629418,en,terrestrial measurements to which satellite data are compared,kaugseire ekspert
+629421,et,"atmosfääri mõju arvestavate mudelite ebatäiuslikkusest tulenevate parandite määramine ja rakendamine satelliitkaugseire mõõteandmetele, kasutades maapealsete (in situ) tugimõõtmiste andmeid",kosmosetehnoloogia ekspert
+629421,en,identifying and applying the corrections (that are needed due to the imperfection of the atmospheric models) to satellite remote sensing data using in situ ground measurements.,kosmosetehnoloogia ekspert
+629422,et,kalibreerimine (elektromagnet-)kiirgust iseloomustavate radiomeetriliste suuruste suhtes,kosmosetehnoloogia ekspert
+629422,en,calibration of radiometric parameters of electromagnetic radiation,kosmosetehnoloogia ekspert
+629426,et,kotis kaasas kantav lidar,Ekspert. TÜ Tartu ob...
+629428,et,lidar käest mõõtmiseks,Ekspert. TÜ Tartu ob...
+629428,en,lidar for hand measurements,Ekspert. TÜ Tartu ob...
+629430,et,"satelliit, millega viiakse läbi seiret",
+629432,et,,Environmental Satellites | kaugseire ekspert
+629432,en,,Environmental Satellites
+629447,et,,Kosmoseterminoloogia sõnastik
+629447,en,,Gartner Glossary
+629451,et,,kaugseire ekspert | Ørka et al. 2023
+629451,en,,Ørka et al. 2023
+629452,et,digitaalse kaardi või aerofoto koordinaatide sidumine maapealsete geograafiliste koordinaatidega,kaugseire ekspert
+629452,en,,Sommer & Wade 2006
+629453,et,digitaalse kaardi või aerofoto koordinaatide seotus maapealsete geograafiliste koordinaatidega,kaugseire ekspert
+629453,en,,Wikipedia. Georeferencing
+629476,et,dünaamikavõrranditel põhinev atmosfääri liikumise matemaatiline mudel,kaugseire ekspert
+629476,en,,Wikipedia. Atmospheric model
+629477,et,kaugseire meetodil mõõdetud aluspinna peegeldumisparameetritest atmosfääri mõju eemaldamine,kaugseire ekspert
+629477,en,,GISGeography 2022
+629479,et,objektilt peegeldunud ja sellele langenud kiirgusvoo suhe kindlal lainepikkusel,kaugseire ekspert
+629479,en,ratio of radiant flux reflected from an object and falling to it at a specific wavelength,kaugseire ekspert
+629482,et,,Introduction to RS 2022 | kaugseire ekspert
+629482,en,,Introduction to RS 2022
+629490,et,objektilt peegeldunud ja sellele langenud kiirgusvoo suhe,kaugseire ekspert
+629490,en,,Encyclopedia of Anal...
+629520,et,,Copernicus DIAS et | IATE | kaugseire ekspert
+629520,en,,Copernicus DIAS
+629523,et,,ESA 2022 | kaugseire ekspert
+629523,en,,ESA 2022 | kaugseire ekspert
+629526,et,"ajavahemik, mis jääb mingi kindla piirkonna satelliidivaatluste vahele",kaugseire ekspert
+629526,en,,Wikipedia. Revisit period
+629529,et,,Airborne RS | kaugseire ekspert
+629529,en,,Airborne RS
+629532,et,,IATE
+629532,en,,IATE
+629552,et,,Geoinformaatika 2019
+629552,et,Seda näitajat kirjeldatakse eristatavate heldusastmete arvuga.,
+629552,en,,"Research methods in RS, 2013"
+629553,et,,Geoinformaatika 2019
+629553,en,,"Research methods in RS, 2013"
+629561,et,"kaugseire, mis kasutab nähtavat, lähisinfrapuna ja lühilaine infrapuna sensoreid, et saada pilte ja punktmõõtmisi maapinnalt peegelduva päikesekiirguse tuvastamise abil",kaugseire ekspert
+629561,en,,"Research methods in RS, 2013"
+629579,et,,Kaidi 2013
+629579,en,,Kaidi 2013
+630924,et,"tegevus, mille eesmärgiks on segupiksli spekter lahutada komponentideks ja anda komponentidele kaal (nt pikslis on 50% rukkipõldu, 20% lehtmetsa, 20% veekogu ja 10% mingit määratlemata objekti klassi)",kaugseire ekspert
+630924,en,,Keshava 2003
+630926,et,,Opacity (optics)
+630926,en,,Opacity (optics)
+645842,et,,GIS Dictionary
+645842,en,,GIS Dictionary
+646434,en,,NASA RS Term

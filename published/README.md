@@ -22,6 +22,8 @@ scripts rather than editing them by hand. Each folder has an `ATTRIBUTION.md`.
 | `cfc-glossaire/` | 848 French definitions of the Comité français de cartographie, from Wiktionary; **CC BY-SA 4.0** | `tools/extract_cfc.py` |
 | `geoinformatics-sl/` | Slovenian geoinformatics dictionary, 210 senses with English, German and definitions; CC BY 4.0 | `tools/extract_geoinformatics_sl.py` |
 | `geoera-keywords/` | GeoERA geoscience thesaurus, 2,598 concepts in 23 languages; CC BY 4.0 | `tools/extract_geoera.py` |
+| `geoinformaatika-et/` | Estonian geoinformatics termbase of Sõnaveeb, 500 concepts with English names and 443 definitions; CC BY 4.0 | `tools/extract_ekilex.py` |
+| `kaugseire-et/` | Estonian remote sensing termbase of Sõnaveeb, 46 concepts with English names and 35 definitions; CC BY 4.0 | `tools/extract_ekilex.py` |
 | `osm-tagging-schema/` | OpenStreetMap preset names, field labels and value labels keyed by tag, 33 languages, pinned commit; ISC | `tools/extract_osm_schema.py` |
 | `gemet/` | GEMET labels (EEA environmental thesaurus), 5,609 concepts and groups in 31 target languages; CC BY 4.0 | `tools/extract_gemet.py` |
 | `agrovoc/` | AGROVOC labels (FAO thesaurus), 32,078 concepts without taxa and chemicals, 33 target languages; CC BY 3.0 IGO | `tools/extract_agrovoc.py` |

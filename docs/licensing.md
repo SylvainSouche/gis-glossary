@@ -42,6 +42,8 @@ excluded).
 | Glossaire de cartographie, CFC, as given to Wiktionary (2026-12-30) | 90 | CC BY-SA 4.0 | cleared | credit the CFC and the Wiktionary contributors; share alike |
 | Slovenian geoinformatics dictionary, V2-2133 (2026-12-30) | 653 | CC BY 4.0 | cleared; the later entries in the ZRC yearly volumes are CC BY-NC-ND and not used | credit the authors and Geodetska uprava RS, state changes |
 | GeoERA Keyword Thesaurus (2026-12-30) | 25,103 | CC BY 4.0 | cleared | credit GeoERA and EuroGeoSurveys, state changes |
+| Estonian geoinformatics termbase, Sõnaveeb (2027-01-01) | 1,205 | CC BY 4.0 | cleared; definitions quoted from other authors not published | credit Eesti Keele Instituut, Sõnaveeb and the termbase, state changes |
+| Estonian remote sensing termbase, Sõnaveeb (2027-01-01) | 110 | CC BY 4.0 | cleared; definitions quoted from other works not published | credit Eesti Keele Instituut, Sõnaveeb and the termbase, state changes |
 | AGROVOC (FAO) (2026-12-16) | 85,390 | CC BY 3.0 IGO | cleared | credit the FAO |
 | CORINE Land Cover nomenclature (NIBIO) | not yet exported | NLOD 1.0 | cleared | credit NIBIO |
 

@@ -1,0 +1,525 @@
+key,language,text,source
+1143570,et,"kiirgavate valgusallikate puhul rakendatav, värvikomponentide liitmisel põhinev süntees","Roosaare jt, 2019"
+1143572,et,"koordinaatide alusel paiga koha-, posti- jm -aadressi leidmine","Roosaare jt, 2019"
+1143574,et,"andmestik, mille oluliseks atribuudiks on aeg ja mis on tavaliselt järjestatud aja atribuudi alusel",GIS
+1143576,et,"rasterandmestiku aegrida; tüüpiliselt rakslite 3D (x,y,t) andmekogum, mille elemendiks on tiksel",GIS
+1143576,et,"andmekogum, miille elementidel on nii aega kui ka ruumi kajastavad atribuudid",GIS
+1143576,en,,ESRI Dict
+1143579,et,"punkt aerofoto tasapinnal, mida läbib tasapinnaga risti olev kaamera optiline telg; viimane läbib ka perspektiivi tsentri.","Roosaare jt, 2019"
+1143581,et,"kaugseire aktiivmeetod, mis kasutab laserimpulsi tagasipeegeldumist maapinnalt ja sellel paiknevatelt objektidelt - hoonetelt ja taimkattelt -, et saadava kolmedimensionaalse punktipilve alusel arvutada aluspinna mudel",GIS
+1143582,et,"koordinaatimisel kasutatud lineaarne teisendus: nihutamine, pööramine, peegeldamine, mõõtkava muutmine või nende kombinatsioon","Roosaare jt, 2019"
+1143591,et,ühest punktist teise jõudmiseks kuluv aeg,"Roosaare jt, 2019"
+1143597,et,,"Liiber, 2004"
+1143598,et,,"Pragi jt, 2009"
+1143599,et,"geodeetiliste nurgamõõteriistade detail, mis pöörleb ümber telje, on ühendatud gradueeritud skaalaga ja viseerimisseadmega",GIS
+1143602,et,"kaart, mille taustal kuvatakse mingit uut teemat või mille pealt digitakse mingit infot","Roosaare jt, 2019"
+1143604,et,Kaugseires ja fotogramm-meetrias koordinaatimiseks kasutatav ankurpunkt,GIS
+1143605,et,"stereokujutis, mis tekib stereopaari kahe eri värvi (tavaliselt punane ja sinine) kujutise kohakuti asetamisel: erivate värvifiltritega eri silmade ees näeb stereopaari kumbagi kujutist eri silmadega ja tekib ruumiline 3D kujutis; ka anaglüpt","Roosaare jt, 2019"
+1143606,et,,"Võhandu, 1998"
+1143608,et,"korrastatud ja loogiliselt seostatud andmekogum, milles andmeid säilitatakse minimaalse liiasusega ning neid võivad üksteisest sõltumatult kasutada mitu rakendusprogrammi","Roosaare jt, 2019"
+1143610,et,tarkvarakompleks andmebaaside loomiseks ja kasutamiseks - andmete haldamiseks,"Roosaare jt, 2019"
+1143611,et,,"Lorents, 2001a"
+1143619,et,"andmete arvutis hoidmise põhimõtteline kirjeldus, mis määrab ka ära andmete vahetamise teiste andmekogudega",GIS
+1143622,et,"mingit andmehulka tähistav üldmõiste, mis ei täpsusta, kuidas need andmed on omavahel seotud","Roosaare jt, 2019"
+1143626,et,"andmehulga allosa, mida andmete ühetähenduslikkuse nõudest tulenevalt iseloomustavad samasugused piirangud; tuleb teha vahet andmete tüübi, vormingu ja esitusviisi vahel",GIS
+1143628,et,andmete erinevatele andmekandjatele salvestamise viis; mõni andmevorming võimaldab või isegi nõuab ka lähteandmete lihtsustamist või andmetüübi muutmist,
+1143629,et,ruumi omaduste sõltuvus ruumis liikumise suunast,"Roosaare jt, 2019"
+1143630,et,,ESRI Dict
+1143631,et,"teadaolevate koordinaatidega kindelpunkt, mida GISides kasutatakse koordinaatimise või koolutamise ümberarvutustes või erinevate märgiste paigutamisel","Roosaare jt, 2019"
+1143636,et,"ülesanne, kus ühtede - lähteareaalide - alusel keskmistatud atribuudiväärtusi on vaja esitada teistsuguste - tulemareaalide - järgi keskmistatuna","Roosaare jt, 2019"
+1143641,et,arvutusmahukate ruumiandmete analüüsi meetodite ühisnimetaja,"Roosaare jt, 2019"
+1143642,et,geomeetriaülesannete efektiivsele numbrilisele lahendamisele keskenduv arvutiteaduse osa,"Roosaare jt, 2019"
+1143643,et,"päring, mis päringukeele sellekohaseid funktsioone kasutades leiab etteantud objektide jaoks nendega kindlas paiknemissuhtes olevad teised objektid","Roosaare jt, 2019"
+1143644,et,"kaardiprojektsioon, mis muudab punktid sfäärist puute- või lõiketasandiks ja säilitab tõelise suuna; kasutatakse keskse punkti (nt pooluse) suhtes koostatavate kaartide jaoks",GIS
+1143646,et,,"Pragi jt, 2009"
+1143649,et,"asukohaga (place) seotud andmed, sündmused või tegevused",
+1143650,et,"erinevad internetirakendused, mis võimaldavad inimesi üksteisele oma asukohast sidusalt teada anda ning sellest vastastikku kasu saada","Roosaare jt, 2019"
+1143651,et,,EstGIS wiki
+1143652,et,"nutiseadmete omadus, mis põhineb GPSile, IPSile või muudele positsioneerimissüsteemidele, mis võimaldab ruumiandmete asjakohast kaasamist erinevate teenuste puhul",GIS
+1143653,et,"isikute või asjade asukohti sisaldavad andmed, mille täpsusmäärad ja kasutatavus on seaduste ja määrustega piiritletud",GIS
+1143654,et,geoprivaatsuse tagamise meetodid ja toimingud,GIS
+1143655,et,"ruumiandmete kvaliteedi aspekt, mis iseloomustab asukoha mõõtmise täpsust ruumilises taustsüsteemis","Roosaare jt, 2019"
+1143656,et,"ruumiline otsustus, mis ruumiandmete analüüsi meetodeid kasutades leiab rajatisele sobiva asukoha, arvestades nii piiravaid kui ka soodustavaid tingimusi","Roosaare jt, 2019"
+1143657,et,"asend koordinaatsüsteemi, kindelpunktide või nendena käsitatavate orientiiride suhtes","Roosaare jt, 2019"
+1143659,et,"teatud põhimõtte järgi koostatud kaartide tervikkogu, kus lisaks kaardilehtedele võib olla ka entsüklopeedia tüüpi selgitusi jm tekstimaterjale",GIS
+1143661,et,,"Jagomägi, 1999"
+1143674,et,1990ndatel välisabiga satelliitpiltide alusel loodud digitaalkaart,GIS
+1143676,et,,ESRI Dict
+1143678,et,"laialt levinud splaini liik, mille nimetus tuleneb Renault’ autotehaste inseneri Pierre Bézier’ nimest, kes kasutas neid esimesena autokerede disainimisel","Roosaare jt, 2019"
+1143682,et,"ortogonaalsetest liikumissuundadest moodustuv kaugus, on tunnuste erinevuste absoluutväärtuste summa","Roosaare jt, 2019"
+1143683,et,"rasterandmete kadudeta pakkimise meetod, sarikodeerimise 2D analoog","Roosaare jt, 2019"
+1143686,et,"maksimaalsele sujuvusele orieteeritud splain, mis ei läbi kõiki oma loomise aluseks olevaid punkte ning mitte kasutamine ruumiobjektide puhul on seetõttu piiratud","Roosaare jt, 2019"
+1143691,et,"horopleet- ja isopleetkaardi sümbioos, kus pindleppemärkidel põhineva kujutusviisiga esitatakse nähtust iseloomustavat kvantitatiivset statistilist andmestikku selle nähtuse esinemise tõenäolistes piirides","Roosaare jt, 2019"
+1143693,et,,"Randjärv, 2006"
+1143694,et,"TINi loomise meetod, mis annab iga tipupunktide hulga korral parima digitaalse kõrgusmudeli, sest sel puhul asub iga TINi punkt keskeltläbi kõige lähemal oma lähimale kolmnurga tipule","Roosaare jt, 2019"
+1143697,et,positsioonide osutamise mehhanismiga lame eripind ruumiandmete vektorkujul sisestuseks,GIS
+1143698,et,andmete viimine digitaalkujule; ruumiobjektide puhul nende viimine vektorkujule (tüüpiliselt kas klaarkoopialt digilaual või rasterpildilt arvutiekraanil),"Roosaare jt, 2019"
+1143699,et,"andmemudeliga kaasas käivad õpetused, kuidas ruumiandmeid tuleb sisestada (nt kuhu paigutada teede telgjoonte sõlmpunkt keerulisel ristmikul)","Roosaare jt, 2019"
+1143700,et,"numbriline kõrgusmudel üldisemas tähenduses: iga teadaolevate horisontaalkoordinaatidega punkti P(x, y) jaoks on meil teada (või väga kergesti leitav) ka vertikaalkoordinaat z, mille esitusviis ja täpsus sõltub kõrgusmudeli tüübist.","Roosaare jt, 2019"
+1143701,et,maakatte kõrgust maa- või merepinnast kajastav andmestik; võib olla esitatud erinevates vormingutes,GIS
+1143702,et,maapinna digitaalne kõrgusmudel,GIS
+1143709,et,"suunanurk ristkoordinaatvõrgus, mida mõõdetakse püsttelje ja antud suuna vahel, eristamaks seda muudest asimuutidest","Roosaare jt, 2019"
+1143711,et,"rasterpildi ruumilise lahutusvõime vähendamisel tekkivad artefaktid - diagonaaljooned, sakid jm mustrid -, mis on tingitud pideva signaali sõrendamisega kaasnevast nn aliase efektist",GIS
+1143717,et,"ruumiandmete puhul joone silumisel kõige sagedamini kasutatav algoritm, mis arvestab lihtsustamisel murdjoone kõigi punktide paigutust","Roosaare jt, 2019"
+1143718,et,"kõrgusmudeli rastripõhine sidumine maapinna aero- või satelliidifotoga, nii et neid saab üheskoos 3D-vaates visualiseerida","Roosaare jt, 2019"
+1143722,et,"joonosundamisel kasutatav viis üh(t)e(de) nähtus(t)e asendi esitamiseks teise, põhinähtuse suhtes","Roosaare jt, 2019"
+1143723,et,"polügoon, millel on mitu kontuuri või mis ei vasta topoloogiareeglitele",GIS
+1143730,et,juhusliku muutuja poolhajuvuse mitteruumiline komponent: normaaljaotusega jääkmüra,"Roosaare jt, 2019"
+1143731,et,"tarkvara, mis imiteerib inimeksperti mingis küllaltki piiratud teadmiste valdkonnas","Roosaare jt, 2019"
+1143732,et,reljeefi iseloomustav näitaja: nõlva orientatsioon ilmakaarte suhtes,"Roosaare jt, 2019"
+1143733,et,,"Kaasik, 1982"
+1143734,et,"Maaellipsoidi ja Maa pöörlemisteljega risti oleva tasapinna lõikejoon ellipsoidi suurima raadiusega kohas.; kokkuleppeliselt loetakse laiuskraadide lähtekohaks, nö null-laiuseks",GIS
+1143748,et,,"Jagomägi, 1999"
+1143752,et,liitpolügooni kui liitobjekti üks eraldi seisev osa,"Roosaare jt, 2019"
+1143753,et,"loogikaviga, mis tekib siis, kui indiviidi tunnused omistatakse rühmale: nt sellest, et eakas persoon A on hea tervise juures, aga keskeas persoon B väga haige, ei järeldu, et ""nooremad inimesed on haigemad""",GIS
+1143755,et,suhe peamõõtkavasse,"Roosaare jt, 2019"
+1143757,et,punktis meridiaanitasandiga ristuv vertikaal,"Roosaare jt, 2019"
+1143758,et,"punkt, mille asukohaga saab siduda ruumiobjekti atribuute jm tärkandmeid, nt kaardikirju; võimaluse korral kasutatakse selleks tsentroidi","Roosaare jt, 2019"
+1143761,et,,Wikipedia
+1143762,et,kaugus eukleidilises ruumis: kaugus kahe punkti vahel on ruutjuur punktide koordinaatide erinevuste ruutude summast,"Roosaare jt, 2019"
+1143764,et,"fokaaloperaatorite alaliik, mille puhul arvutuseeskiri on loodud eesmärgiga mõnd naabruskonna omadust paremini esile tuua või eemaldada","Roosaare jt, 2019"
+1143766,et,"kartograafilisel modelleerimisel üht rasterandmete lähtekihti kasutavad operaatorid, mille puhul igale asupaigale vastava raksli uus väärtus leitakse selle paiga lähiümbruse e naabruskonna omaduste alusel","Roosaare jt, 2019"
+1143768,et,"Füüsiliste objektide ja keskkonna kohta usutava teadmise saamise kunst, teadus ja tehnoloogia fotograafiliste kujutiste ja elektromagneetilise kiirguse ning muude nähtuste mustrite salvestamise, mõõtmise ja interpreteerimise abil","Roosaare jt, 2019"
+1143769,et,"kaart, mille aluskaardiks on koordinaaditud foto","Roosaare jt, 2019"
+1143770,et,"erinevate siinus- ja koosinuslainete summana esitatav funktsioon, mis sobib perioodiliselt muutuvate nähtuste trendpindade jaoks","Roosaare jt, 2019"
+1143779,et,konkreeetse koordinaatsüsteemi aluseks olev Maa lähtepinna ja selle paiknemise matemaatiline mudel,"Roosaare jt, 2019"
+1143780,et,"otseteejoon sferoidi puhul - kahe punkti vaheline lühim kõverjoon, mille igas punktis jäävad sferoidi normaalid piki joont paralleelseks","Roosaare jt, 2019"
+1143781,et,"geograafiliste koordinaatide niisugune süsteem, mis mis matemaatiliselt on määratud ellipsoidil","Roosaare jt, 2019"
+1143782,et,,ESRI Dict
+1143783,et,,ESRI Dict
+1143783,en,,ESRI Dict
+1143784,et,"sihtpunkti koordinaatide leidmine lähtepunkti koordinaatide, suunanurga ja antud pikkuse alusel","Roosaare jt, 2019"
+1143785,et,,ESRI Dict
+1143787,et,kahe punkti koordinaatide alusel nendevahelise kauguse ja suunanurga leidmine,"Roosaare jt, 2019"
+1143788,et,üldmõistena: maapealse punkti nurkkoordinaadid; rangem määratlus nõuab konkreetse geodeetilise aluse täpsustamist,"Roosaare jt, 2019"
+1143792,et,"Maa tegelikku kuju määrav füüsikaline pind, mis igas punktis on risti loodjoonega ning mille kuju ühtib ookeanide häirimatu veepinnaga","Roosaare jt, 2019"
+1143792,en,,ESRI Dict
+1143793,et,geograafiline informaatika - erinevate ruumiandmeid uurivate teadusharude ja ruumiandmeid kasutavate rakenduste üldnimi,"Roosaare jt, 2019"
+1143793,en,,ESRI Dict
+1143794,et,"ruumiandmete haldamise infosüsteem - IKT vahendite kompleks, mis võimaldavab ruumiandmete haldamist ja töötlust, andmaks kasutajatele vajalikku kohateavet sobival viisil",GIS
+1143794,en,,ESRI Dict
+1143796,et,"ruumiandmete hõivet, haldamist, analüüsi ja vajalikul kujul väljastamist tagav seadmete, võtete ja oskuste kompleks","Roosaare jt, 2019"
+1143796,en,,ESRI Dict
+1143797,et,"koha-, posti- jm -aadresside konvertimine koordinaatideks","Roosaare jt, 2019"
+1143798,et,asukoha määramine selleks erinevaid seadmeid ja võtteid kasutades,GIS
+1143801,et,"ruumiandmete eristamine nende mõõtmelisuse järgi – punktobjekt on nullmõõtmeline, joonobjekt ühemõõtmeline, pindobjekt kahemõõtmeline ja ruumobjekt kolmemõõtmeline",GIS
+1143809,et,"ruumiandmeteenuseid  (WMS, WFS, WCS jt) pakkuv internetiportaal",GIS
+1143811,et,"olulisel määral ruumiandmeid kasutav simulatsioon, mis uurimisvõttena tähendab mingi süsteemi niisugust numbrilist modelleerimist, kus jäljendatakse uuritava süsteemi käitumist ajas ja/või ruumis",GIS
+1143812,et,"statistika ruumiandmeid käsitlev osa, mille puhul tuleb arvestada paiknemisest tingitud ruumilist autokorrelatsiooni ning teha järeleandmisi valimi üldnõuete, nt nn i.i.d. osas","Roosaare jt, 2019"
+1143812,en,,ESRI Dict
+1143813,et,"geograafilised koordinaadid, mille keskpunkt on kokku viidud Maa raskuskeskmega ja orienteeritud nii, et horisontaaltelg langeb algmeridiaani tasapinnale ja vertikaaltelg ühtib Maa pöörlemisteljega; geotsentriline laius määratakse teravnurgana ekvaatoritasapinna ja antud punkti ellipsoidi keskpunkti ühendava sirge vahel punkti meridiaani tasapinnal","Roosaare jt, 2019"
+1143814,et,,ESRI Dict
+1143815,et,,ESRI Dict
+1143819,et,"kartograafilise modelleerimise operaatorid, mille puhul väärtused väljundkihil sõltuvad potentsiaalselt kõigist sisendkihi objektide väärtustest","Roosaare jt, 2019"
+1143829,et,gravimeetriliste meetoditega määratud vertikaalne daatum,"Roosaare jt, 2019"
+1143830,et,"ruumiandmete analüüsis mõjude kauguskahanemist kirjeldav seos, mis sisuliselt on Newtoni gravitatsiooniseaduse analoog",GIS
+1143845,et,"värvisüstemaatika üks põhiomadustest, mis määrab ära värvi erinevuse normaalvalgest","Roosaare jt, 2019"
+1143846,et,seitset parameetrit muutev koordinaatide affiinne teisendus eukleidilises kolmemõõtmelises ruumis,GIS
+1143851,et,geograafiliste protsesside skemaatilise visualiseerimisviisi element; nelja algkujundi ja seitsme ruumisuhte kombineerimise tulemusel moodustub 28 horeemi,
+1143852,et,"reljeefi kujutav joon kaardil, mis ühendab samal kõrgusel üle merepinna olevad punktid nõlval, projitseerituna tasapinnale",GIS
+1143854,et,ekspositsiooni muutus gradiendi suunaga risti oleva tasandi suhtes; positiivsed väärtused näitavad kumerust ja negatiivsed nõgusust,"Roosaare jt, 2019"
+1143858,et,"teemakaart, millel kartograafiliselt õigete piiridega pindobjektide omadusi või nende klasse näidatakse erineva värvi või mustriga",GIS
+1143860,et,"aditiivne värvimudel, mille komponentideks on värvitoon: H=hue, küllastus: S=saturation ja heledus: L=lightness; sisuliselt RGB-värvimudeli lihtsustus","Roosaare jt, 2019"
+1143865,et,"rasterkujul pind, mille iga raksli väärtus näitab, kui suur on selle läbimiseks vajalik ressursi kulu baasväärtusega võrreldes","Roosaare jt, 2019"
+1143866,et,maksumusliku kauguse parameeter: ressursi kulu ühe pikkusühiku läbimiseks; mõjutab kauguskahanemist,
+1143868,et,"hulk, mille elementide kuuluvusfunktsioon ei ole binaararv - kuulub / ei kuulu -, vaid reaalarv - tüüpiliselt: tõenäosus","Roosaare jt, 2019"
+1143869,et,"olukord, kus üks nähtus läheb sujuvalt üle teiseks",GIS
+1143870,et,"suure spektraalse lahutusvõimega seade, mis eristab palju - tavaliselt sadu - kanaleid","Roosaare jt, 2019"
+1143872,et,,ESRI Dict
+1143875,et,koordinaatsüsteemi algpunkti nihutamine läände vältimaks kaardi koordinaatväljal negatiivseid väärtusi,"Roosaare jt, 2019"
+1143881,et,"andmete virtuaalne järjestamine, nt abitabelitena, kus on andmed tunnuse konkreetse väärtuse paiknemisest selle tunnuse järjestusreas","Roosaare jt, 2019"
+1143882,et,"kaardile loodud joonvõrk, mille ülesanne on anda kiire asukohamääratlus võrgusilma aadressi abil","Roosaare jt, 2019"
+1143883,et,"meetod risttabeli analüüsiks andmehulga kontekstis, sellleks et leida, kui palju me saame huvipakkuva nähtuse B erinevate seisundite kohta informatsiooni, kui teame indikaatornähtuse A erinevaid seisundeid","Roosaare jt, 2019"
+1143884,et,reaalsuse eesmärgipärane lihtsustus andmebaasi loomisel,"Roosaare jt, 2019"
+1143886,et,"omavahel seotud infotaristu, andmete ja orgvara võrk, mis töötab informatsiooni kogumise, töötlemise, salvestamise ja levitamise eesmärgil planeerimise, juhtimise, koordineerimise ja otsustamise heaks",GIS
+1143887,et,"riistvara, tarkvara, sidevõrgud ning nende toimimist tagav tehnoloogia",GIS
+1143895,et,,"Kaasik, 1982"
+1143907,et,"samajoontekaardi alaliik, kus visuaali kandvad pinnad on samajoonte vahemikud; mis kajastavad samajoonte vaheliste alade mingit kvantitatiivset näitajat",GIS
+1143909,et,"ruum, milles kõik liikumissuunad on võrdväärsed","Roosaare jt, 2019"
+1143918,et,"joone kui ruumiobjekti käänupunktide arvu vähendamine nii, et üldine kuju (haabitus) võimalikult vähe muutuks","Roosaare jt, 2019"
+1143918,et,joone lihtsustamise algoritmide sagedased nimetused,
+1143919,et,joone kuju muutmine sujuvamaks; kasutatakse erinevaid sujuvuse kriteeriumeid ja silumise meetodeid,GIS
+1143920,et,joonosundamise korral joone teatud lõiguga seostatud atribuudid,
+1143921,et,"kaardiväljal esitatava joone paksuse, värvi ja mustri kombinatsioon","Roosaare jt, 2019"
+1143923,et,"asukoha määramise viis võrguandmestikus, mille joonobjektidel (nt teed, vooluveekogud, torujuhtmed jm) paiknevate punktobjektide (nt liiklusmärk, vaatlus- või lekkepunkt) puhul saame nende asukoha kindlaks määrata kaugusega joone alguspunktist","Roosaare jt, 2019"
+1143924,et,korrapäraselt paigutunud joontest moodustunud võrk,"Roosaare jt, 2019"
+1143925,et,reljeefikaardil jämedamalt kujutatud ja tavaliselt ka kõrgusarvuga varustatud samajoon,GIS
+1143929,et,normaaljaotusega juhuslikud vead,"Roosaare jt, 2019"
+1143931,et,,EVS 758:2009
+1143933,et,"vooldigimine, mis automaatselt järgib aluskaardil olevat joont",GIS
+1143936,et,ruumilise lahutusvõime vähendamine andmete üldistamise või analüüsi eesmärgil: nt rasterandmetes raksli suuruse neljakordistamine,"Roosaare jt, 2019"
+1143937,et,"tarkvara, mis otsib teadmusbaasist vajalikku, võttes aluseks kasutaja päringu","Roosaare jt, 2019"
+1143941,et,regressioonanalüüsi alusel leitud hinnangute ja tegelike väärtusete erinevused,"Roosaare jt, 2019"
+1143944,et,komplekshinnangu puhul: mõjurite kaalutud keskmine,GIS
+1143948,et,"kaardil kujutatud nähtuste üldistamise määr, mis esitatakse kaardil oleva lõigu pikkuse ja sama lõigu tegeliku pikkuse suhtena: mida suurem suhe, seda detailsem on kaart","Roosaare jt, 2019"
+1143950,et,"lähenemisviis kartograafilisele modelleerimisele, kus sarnaselt algebrale kasutatakse operatsioonide standardiseeritud kirjeldusi - ruumiliste mõistete keelt -, mille alusel saab teostada operatsioone kaartide ja kaardikihtidega, sõltumata nende konkreetsest sisust","Roosaare jt, 2019"
+1143952,et,"süsteem, mille abil kaart jaotatakse lehtedeks, selleks et katta territoorium suuremõõtkavaliste kaartidega","Roosaare jt, 2019"
+1143955,et,üksikkaart; võib kuuluda mingisse seeriasse,
+1143957,et,kaardijao lehtede tähistussüsteem,"Roosaare jt, 2019"
+1143958,et,"moodus, millega Maakera kolmedimensionaalne pind esitatakse kahedimensionaalsel siirdepinnal",GIS
+1143960,et,"kaartide mingi ühendava tunnuse alusel moodustuv rühm, rida või sari",GIS
+1143962,et,"ruumiandmete kogumisviis, mille käigus otsustatakse, milliseid nähtusi eristada ning kuidas ja kui täpselt kirjeldada nende asukohti; traditsiooniliselt tehti seda välitööde käigus, nüüdisajal valdavalt kameraalselt erinevate kaugseirematerjalide alusel",GIS
+1143965,et,"maapinna või muu taevakeha vähendatud, üldistatud ja leppemärkidega seletatud mõõtkavaline tasapinnaline kujutis","Roosaare jt, 2019"
+1143967,et,"krigingu alaliik, kus otsitava pinna Z interpoleerimisel kaasatakse ka andmed teise, teadaoleva ja Zga korreleeruva pinna U kohta",GIS
+1143968,et,lähteandmete detailsust vähendav andmete pakkimise viis,"Roosaare jt, 2019"
+1143969,et,"lähteandmete selline pakkimise viis, et lahtipakkimisel saame täpselt lähteandmed","Roosaare jt, 2019"
+1143971,et,helilainete levimisel ja peegeldumisel põhinev mõõtevahend veealuste objektide kauguse ja kuju mõõtmiseks,GIS
+1143972,et,,ESRI Dict
+1143974,et,"kaugseires: elektromagnetkiirguse lainepikkuse vahemik, mida sensor suudab eristada","Roosaare jt, 2019"
+1143977,et,"kahe andmehulga vahelise seose võimsus: üks-ühele, üks-mitmele või mitu-mitmele",GIS
+1143978,et,"tegevusvaldkond, mis toodab, kasutab ja uurib kaarte, sisaldades endas teaduse, tehnoloogia, tootmise ja kunsti elemente ning jagunedes erinevateks distsipliinideks",GIS
+1143980,et,kaadile või gloobusele kantud meridiaanide ja paralleelide võrk,"Roosaare jt, 2019"
+1143981,et,"tegevus või protsess, mille käigus langetatakse otsus, mis on käsitletava teema jaoks valitud mõõtkavas edasiandmiseks oluline ja mis on liigne ning kuidas seda kõike kaardil loetavalt näidata","Roosaare jt, 2019"
+1143982,et,ruumiandmete töötlusvahenditega - nt nn kaardikalkulaatorid - lähteandmetena toimivatest kaardikihtidest eesmärgipäraste tulemkaardikihtide loomine,GIS
+1143983,et,kokkuleppeline märk nähtuse või nähtusklassi esitamiseks kaardiväljal,GIS
+1143984,et,"üldnimetus erinevatele arvjoonistega teemakaartidele, erialakirjanduses sageli kitsama tähendusega",GIS
+1143985,et,"kartograafiline joonis või kaardilaadne illustratsioon, mis lihtsustatud või eesmärgipäraselt moonutatud vormis esitab ruumilisi seoseid",GIS
+1143986,et,,"Jagomägi, 1999"
+1143989,et,"tarkvara see allosa, mis suhtleb kasutajaga",GIS
+1143992,et,,"Kaasik, 1982"
+1143993,et,"andmete kogumine seadmetega, mis pole uuritava objektiga füüsilises kontaktis; nende andmetre tõlgendamine; passiivse seire puhul kasutatakse loodusliku kiirguse peegeldumist, aktiivse tehnoloogia puhul saadetakse ise välja signaal ja mõõdetakse selle tagasipeegeldumist.","Roosaare jt, 2019"
+1143994,et,ruumi omadusi kajastav eraldatuse kategooria: vahemaa kellegi või millegi vahel,GIS
+1143995,et,kauguse suurenemisega kahanev mõju,GIS
+1143997,et,punktmustrite kirjeldamise metoodika punktidevaheliste kauguste sagedusjaotusest lähtudes,"Roosaare jt, 2019"
+1144002,et,punktmustrite iseloomustamisel kasutatava kaugusvaliku puhul kõige levinum arvnäitaja,"Roosaare jt, 2019"
+1144003,et,"kaardi mõõtkava, mis kajastab nähtusi detailsemalt kui suur mõõtkava ja üldistatumalt kui väike mõõtkava",GIS
+1144005,et,"see punkt punktiparve punktide seas, kust kauguste summa kõigi ülejäänud punktideni on minimaalne","Roosaare jt, 2019"
+1144010,et,"krigingu alaliik, mille puhul interpoleeritava ala eri osades kasutatakse erinevaid semivariogramme",GIS
+1144011,et,"digitaalkaardi struktuurne koostisosa, mis koosneb teatud omaduste poolest sarnastest ruumiobjektidest ning mida GISi teatud operatsioonides käsitatakse ühtse tervikuna","Roosaare jt, 2019"
+1144013,et,mitu ülestikku asetatud samades koordinaatides ja sama ulatusega kaarti,GIS
+1144014,et,"ülekatteoperatsioonides tekkiv sisulise tähendusete pisipolügoon, mis on põhjustatud erinevatel kihtidel olevate sisuliselt kattuvate piirijoonte käänupunktide koordinaatide erinevustest","Roosaare jt, 2019"
+1144021,et,,"Jagomägi, 1999"
+1144030,et,,"Remm jt, 2012"
+1144034,et,"kartograafia reeglitele vastavalt paigutatud suvalist laadi tähe- või numbrimärgid, millel on seos kaardi sisu või vormiga","Roosaare jt, 2019"
+1144044,et,üldistamisel kasutatav geomeetriatüübi muutmine: joon- või pindobjektide dimensionaalsuse vähendamine,GIS
+1144045,et,"kogum punktidest, joontest või polügoonidest, mida käsitletakse ühe ruumiobjektina - nt levila kajastamiseks","Roosaare jt, 2019"
+1144053,et,kartograafilisel üldistamisel ilmnev vastuolu nähtuste - nt rannajoon ja tee - paiknemise või esitusviisi vahel,"Roosaare jt, 2019"
+1144054,et,"üldkuju säilitav projektsioon, mille puhul kogu kaardi pinnal on tagatud, et lõpmatult väike geomeetriline kujund ei deformeeru","Roosaare jt, 2019"
+1144059,et,"fokaaloperaatorite alaliik, mille puhul tuleb arvutuseeskirjas arvestada naabruskonna rakslite omavahelist paigutust - konteksti","Roosaare jt, 2019"
+1144060,et,erinevad tarkvaralised teisendusvõtted kontrastsussuhte suurendamiseks,GIS
+1144061,et,heleduste erinevus ruumiobjektide vahel; erinevates tarkvarades võib erinevuse määr olla detailsemalt määratletud,GIS
+1144062,et,,ESRI Dict
+1144064,et,polügooni kui ruumiobjekti äärejoon,"Roosaare jt, 2019"
+1144067,et,"ruumiandmete topoloogiline teisendus, mille eesmärgiks on kas koordinaatimine, kartograafiline anamorfoos või mudelruumi loomine arvutusgeograafilisteks rakendusteks","Roosaare jt, 2019"
+1144070,et,punktide ülekandmine sfäärilt  seda ümbritsevale puute- või lõikekoonusele,GIS
+1144071,et,"arvud, mis määravad punkti asukoha ruumis kaugusena koordinaatide lähtepunktist N erineva telje suunas, kus N on võrdne ruumi mõõtmelisusega",GIS
+1144072,et,"geomaatikas kasutatav automatiseeritud kaardistamistarkvara, mis arvutab asukohad teadaolevate võrdluspunktide kauguste ja suundade alusel",GIS
+1144073,et,"viitesüsteem, mis võimaldab konkreetsete ruumiandmete koordinaatsüsteeme üksteisega asukoha mõttes siduda (kokkulepitud matemaatilises ruumis „paika panna“)","Roosaare jt, 2019"
+1144074,et,skaneeritud lähtekujutise teisendamine kindlasse geodeetilisse koordinaatsüsteemi,GIS
+1144077,et,horisontaal- ja vertikaalkoordinaate näitavate joonte ristumiskohti markeerivad ristid kaardil,GIS
+1144087,et,"andmekogum, milles on n elementi",GIS
+1144089,et,"interpoleerimistehnikad, mis kasutavad vajalike parameetrite määramiseks variograafilist teavet","Roosaare jt, 2019"
+1144095,et,,"Kaasik, 1982"
+1144096,et,punktipilve kõiki punkte sisaldav väikseim kumer hulknurk,"Roosaare jt, 2019"
+1144097,et,positiivse profiilikõverusega nõlv,"Roosaare jt, 2019"
+1144102,et,"kaardikihi parameeter, mis määratleb, millistes mõõtkavades on see kiht suumimisel nähtav ja millistes mitte; võimaldab rasterpiltide suumimisel tagada asjakohase kaardipildi",GIS
+1144112,et,naabruskonna siseseid erinevusi võimandav filter,"Roosaare jt, 2019"
+1144123,et,joone element ruumiobjektide vektorkuju puhul,GIS
+1144128,et,andmevormingu teisendamine kompaktselt kujult tarkvaradele sobivatesse andmevormingutesse; mõnede teisenduste puhul pole tulem identne pakkimiseelsete andmetega,"Roosaare jt, 2019"
+1144132,et,"Fourier' ridadest üldisem võnkumiste käsitlus, millel põhinevaid meetodeid kasutatakse ruumiandmete puhul rasterandmete pakkimisel","Roosaare jt, 2019"
+1144134,et,nurkkaugus ekvaatorist lõuna või põhja suunas mõõdetuna kraadides,GIS
+1144135,et,Eesti põhikaardi projektsioon,GIS
+1144135,en,the projection used for the Estonian Basic Map,
+1144146,et,leppemärkide kujundamise põhimõtted kartograafias,GIS
+1144149,et,"fokaaloperaatori toimimist piltlikult iseloomustav arvutusviis, kus naabruskonda määrava akna tsentrisse jäävad järgemööda kõik rasterkujutrise A rakslid aij","Roosaare jt, 2019"
+1144152,et,aeroslaserskaneerimisel kasutatav seade,GIS
+1144157,et,mitmest eraldi olevast joonest koosnev liitobjekt,GIS
+1144158,et,,ESRI Dict
+1144159,et,mitmest eraldisest koosnev liitobjekt,GIS
+1144160,et,mitmest punktist koosnev liitobjekt,
+1144161,et,reaalse keskkonna ja virtuaalse keskkonna kombineerimine,GIS
+1144162,et,,ESRI Dict
+1144162,en,,ESRI Dict
+1144164,et,"kraadi-, minuti- ja sekundikriipsudega ketas nurgamõõteriistal",GIS
+1144170,et,"naabrussuhe, milles naabriteks loetakse nii külgnevaid kui ka nurgeti koos olevaid naabreid: igal rakslil on 8 naabrit; mõnikord võetaks arvesse ka seda, et diagonaalnaabrid on kaugemal.","Roosaare jt, 2019"
+1144177,et,"kartograafiline modelleerimise paigapõhised operaatorid, millega tulemkiht leitakse lähtekihtide kohakuti olevate rakslite väärtuse põhjal: nt summa, korrutis, min, ...","Roosaare jt, 2019"
+1144179,et,asimuuti säilitav joon kera pinnal; lõikab kõiki meridiaane sama nurga all,"Roosaare jt, 2019"
+1144182,et,veetaseme kõikumiste (loodete) alusel määratud vertikaalne daatum,"Roosaare jt, 2019"
+1144184,et,igas punktis geoidi pinnaga risti olev raskuskiirenduse vektor,
+1144185,et,"üldgeograafiline kaart, mis kujutab maastikusfääri iseloomustavaid nähtusi",GIS
+1144195,et,,ESRI Dict
+1144197,et,"kaardiprojektsioon, mille puhul siirdepind lõikub maaellipsoidi pinnaga",GIS
+1144199,et,"paiknemissuhe, mille puhul ruumiobjektidest vähemat üks on joon ja ülekate esineb vaid teatud punktides, nn lõikumispunktides","Roosaare jt, 2019"
+1144203,et,kauguse vastand; tavaliselt kasutatakse kvalitatiivse või loogilise näitajana või tõenäosuslikult,"Roosaare jt, 2019"
+1144205,et,"geograafilise objekti see ümbrus, mille jaoks antud objekt on lähim; lihtsaim tagamaa määramise viis",GIS
+1144209,et,objekte defineeriv kiht asendipäringu puhul,
+1144217,et,poolhajuvuse tase väljaspool lokaalse mõju ulatust,"Roosaare jt, 2019"
+1144219,et,"etteantud punktide vahel leitud teekond, mis minimeerib valitud ressurssi: aega, kütust, maksumust, vahemaad vms",GIS
+1144219,et,"liikumistee, mille labimisel kulub kõige vähem oluliseks peetud ressurssi (aega, raha, kütust, kaloreid vms)",
+1144221,et,Maa mõõtmetega võimalikult sarnane ja planeedi terviklikuks kirjeldamiseks välja töötatud geotsentriline ellipsoid,"Roosaare jt, 2019"
+1144223,et,,"Jagomägi, 1999"
+1144224,et,"maa-ala kasutamine majanduslikul otstarbel, kusjuures kasutusviiside määratlemine võib erinevates eluvaldkondades olla erinev ja ka ajas muutuv",GIS
+1144225,et,"ruumiandmete analüüsi valdkond, kus laialdaselt rakendatakse geosimultsiooni erinevaid meetodeid, et selgitada seniste muutuste põhjuseid ning prognoosida erinevaid võimalikke tulevasi muutusi","Roosaare jt, 2019"
+1144227,et,"maapinda katvad looduslikud, nt puit- või rohttaimed, või tehisobjektid, nt rajatised","Roosaare jt, 2019"
+1144227,en,,ESRI Dict
+1144229,et,maastiku struktuuri mitteruumilist külge kirjeldavad näitajad: erinevat tüüpi eraldiste arvukus ning sellest tuletatud indeksid,"Roosaare jt, 2019"
+1144230,et,"maastiku erinevate, oluliseks peetavate külgede (nt välimuse, struktuuri, bioproduktsiooni vm) simulatsiooniks loodud arvutiprogramm","Roosaare jt, 2019"
+1144231,et,,"Remm jt, 2012"
+1144232,et,"maastiku ehituslaad, ruumiline muster: struktuurielementide vastastikune paigutus ning selles ilmnevad korrapärad","Roosaare jt, 2019"
+1144236,et,"siluv filter, mis tavaliselt põhineb naabruskonna rakslite väärtuste kaalutud keskmisel","Roosaare jt, 2019"
+1144238,et,,"Randjärv, 2006"
+1144240,et,"taksonoomilise kaugus, mis arvestab tunnustevahelist korrelatsiooni, normeerides tunnuseid kovariatsiooni alusel","Roosaare jt, 2019"
+1144246,et,"ühest punktist teise jõudmiseks kuluv ressursi - energia, raha, materjali - hulk",GIS
+1144257,et,"põiksilindriline liitprojektsioon, kus iga 6-kraadise pikkuskraaditsooni kohta moodustatakse oma ristkoordinaatide süsteem",GIS
+1144258,et,,ESRI Dict
+1144260,et,,"Kala, 2001"
+1144263,et,"andmed andmete kohta – nende tüübi, mõõtühikute ja koordinaatsüsteemi, kvaliteedi, saamis- ja kodeerimisviisi, ruumilise, ajalise ja sisulise kehtivuse, kasutustingimuste jms kohta","Roosaare jt, 2019"
+1144266,et,"segapiksel - rasterpildi element, mis on skaneerimisel tekkinud erinevate aluspindade heleduste optilisel keskmistumisel","Roosaare jt, 2019"
+1144266,en,,ESRI Dict
+1144271,et,mitmetes erinevates mõõtkavades kaartide tuletamine tuumandmebaasist formaalseid üldistamisprotseduure kasutades,"Roosaare jt, 2019"
+1144279,et,"GISis tehtav päring, mille tingimused on seotud objektide omaduste - nt põllu suurus, linna elanike arv jms - mitte paiknemisega",GIS
+1144280,et,"andmete võrkstruktuuridele iseloomulik seos, nn M:N: nt üks Mees võib olla seotud mitme Naisega ja neist igaüks mitme muu Mehega",GIS
+1144281,et,"andmetabelite ühendamisel tekkiv kuuluvusseos, kus nt mitu küla kuulub ühte valda",GIS
+1144290,et,"kartograafilisi moonutusi iseloomustav ellips, erinevused ringist iseloomustavad mõõtkava moonutusi erinevates suundades",GIS
+1144291,et,"projitseerimisel paratamatult tekkiv kas suuna, kauguse, suuruse või kuju muutumine",GIS
+1144294,et,"andmestik, mis vastab rasterandmete kogumi haldamiseks - nt osalise ülekattega ja erineva piksli suurusega kujutistest ühtse pildi loomiseks - vajalikele kindlatele nõuetele, mis võivad tarkvarati erineda",GIS
+1144294,en,,ESRI Dict
+1144297,et,"matemaatiline konstruktsioon (punktihulk, mille omadusi kirjeldavad meetrika, dimensionaalsus ja võimsus), mis on etteantud omadustega","Roosaare jt, 2019"
+1144299,et,sobivuse hindamine erinevate kriteeriumide alusel - põhiprobleemiks on kriteeriumide võrreldavuse tagamine ning nende süntees üldhinnanguks,"Roosaare jt, 2019"
+1144306,et,"ühemõõtmeline, 1D, ruumiobjekt või kahemõõtmelise, 2D, ruumiobjekti osa","Roosaare jt, 2019"
+1144310,et,ruumiandmete analüüsi tulemuse sõltuvus andmekorje aluseks olevast tesselatsioonist: nt erinevad administratiivüksused vrs raster,"Roosaare jt, 2019"
+1144320,et,"joonlõik looduses, mis vastab vähimale kaardi mõõtkavas eristatavale kaugusele; mõnedes GIS-tarkvarades ka suumimise maksimaalset taset näitav arv",GIS
+1144321,et,"konstant, mis iseloomustab kaardiprojektsiooni, sätestades joonpikkuste vähendamise või suurendamise astme keskmisel paralleelil või meridiaanil","Roosaare jt, 2019"
+1144323,et,"elementaarmõõtude ühendamine kompleksseks mõõduks, tüüpiliselt neid korrutades või liites","Roosaare jt, 2019"
+1144325,et,"kaardikirjade ja muude märgiste joondusnurk või -suund: tavaliselt horisontaalselt, kuid võib olla kohandatud ka ruumiobjekti geomeetriale, nt jõe nime puhul",GIS
+1144327,et,digitaalkaardile automaatsete reeglitega ruumiobjekti juurde paigutatud selle atribuuti iseloomustav tähis,GIS
+1144327,en,,ESRI Dict
+1144332,et,"informatsioon, millel pole selle saaja jaoks tähendust","Roosaare jt, 2019"
+1144333,et,"ruumiline suhe, mis määratletakse kas topoloogiareeglitega - nt ühise piirilõigu kaudu - või naabruskonna alusel",GIS
+1144336,et,"fokaaloperaatorite keskne parameeter, mis määrab libiseva akna suuruse","Roosaare jt, 2019"
+1144348,et,"instrumentaalne mõõdistamine, mille järgi määratakse punktidevahelised kõrguserinevused ehk kõrguskasvud","Roosaare jt, 2019"
+1144349,et,sama absoluutse kõrgusega punktidest või sama raskusjõuvälja potentsiaaliga punktidest moodustuv pind,"Roosaare jt, 2019"
+1144352,et,,"isotamm, 1996"
+1144354,et,,"isotamm, 1996"
+1144359,et,punktipilve kõiki punkte sisaldav väikseima pindalaga hulknurk,GIS
+1144360,et,negatiivse profiilikõverusega nõlv,"Roosaare jt, 2019"
+1144362,et,reljeefandmestiku visualiseerimisel kasutatav nõlvade kaldeid ja ekspositsioone väljendav esitusviis,GIS
+1144364,et,reljeefi iseloomustav näitaja: kõrgusväärtuse muut nõlva gradiendil,GIS
+1144365,et,"reljeefi või muud pinda iseloomustav struktuurne joon, mis tavaliselt seob harjal olevat sadulpunkti oru põhjas oleva auguga","Roosaare jt, 2019"
+1144366,et,"kartograafilise modelleerimise militaarrakendustes oluline alaliik, milles rasterkujul kõrgusmudeli alusel leitakse globaaloperaaatoritega erinevaid vaatevälju ning nende kombinatsioone","Roosaare jt, 2019"
+1144391,et,"rändkaupmehe ülesande modifikatsioon, kus tuleb etteantud aja jooksul külastada just neid punkte, mille läbimisest saadakse suurimat tulu","Roosaare jt, 2019"
+1144392,et,,ESRI Dict
+1144393,et,"otseteejoon kera pinnal e suurringikaar, mis moodustub kera ja selle keskpunkti läbiva tasandi lõikena","Roosaare jt, 2019"
+1144394,et,,"Liiber, 2004"
+1144395,et,"projitseerimisviis, mille korral punktid kantakse lähtepinnalt siirdepinnale paralleelsete sirgetega","Roosaare jt, 2019"
+1144397,et,,Wikipedia
+1144405,et,,Wikipedia
+1144406,et,ekspertküsitluse väljund analüütiliste hierarhiate meetodi rakendamisel,"Roosaare jt, 2019"
+1144410,et,"ruumiliste objektide omavahelised suhted, mis põhinevad kas topoloogial - nt sisaldab, sisaldub, kattub, lõikub - või asendil - nt ees, taga, kõrval, lähedal, siinpool, ...","Roosaare jt, 2019"
+1144411,et,"andmevormingu kompaktsuse suurendamise ja andmehulga vähendamise viis; eristatakse kadudega pakkimist, mis vähendab lähteandmete detailsust","Roosaare jt, 2019"
+1144417,et,"objekti asukohamuutus foto raami suhtes, mis tuleneb nihkunud vaatekohast","Roosaare jt, 2019"
+1144418,et,pöördpinna teljega ristuva tasandi lõikejoon; Maaellipsoidi pinnal sama laiuskraadiga punkte ühendav joon,GIS
+1144420,et,"lineaarse mudeli parameetrite leidmine nii, et vigade keskväärtus oleks 0 ja ruutkeskmine viga minimaalne","Roosaare jt, 2019"
+1144426,et,,"Remm jt, 2012"
+1144427,et,"kaardi mõõtkava, mis kehtib maaellipsoidi ja projektsiooni siirdepinna lõike- või puutekohas, s.o kaardi mõõtkava moonutusteta punktis või –joontel","Roosaare jt, 2019"
+1144429,et,ruumilise lahutusvõime suurendamine andmete analüüsi eesmärgil: nt rasterandmetes raksli suuruse vähendamisega,"Roosaare jt, 2019"
+1144432,et,"radiaalne projektsioon, mille projitseerimiskese asub mistahes punktis väljaspool maaellipsoidi","Roosaare jt, 2019"
+1144447,et,kaugus nullmeridiaanist ida või lääne suunas kraadides mõõdetuna,GIS
+1144449,et,skaneerimisseadmega saadud rasterpildi element,"Roosaare jt, 2019"
+1144449,en,,ESRI Dict
+1144457,et,"pindleppemärkidel põhineva kujutusviisiga teemakaart, kus objektide pindala on muudetud nii, et see vastaks nähtuse atribuudi väärtusele; visualiseerimisel on probleemiks pindobjektide kuju kvaliteedi ja topoloogia säilitamine","Roosaare jt, 2019"
+1144459,et,"punkt, kust kauguste summa punktiparve kõigi punktide juurde on minimaalne; selle asukoht ei tarvitse kokku langeda punktiparve ühegi olemasoleva punktiga","Roosaare jt, 2019"
+1144460,et,"punktmustrite kirjeldamise metoodika, kus punktide ruumimuster asendatakse punktide tiheduse sagedusjaotusega","Roosaare jt, 2019"
+1144466,et,plaani koostamine erinevaid mõõdistusviise kasutades,GIS
+1144468,et,"tavakrigingu modifikatsioon, kus otsitav väärtus leitakse mitme punkti - nn ploki - väärtuste keskmisena; kindlustab interpolatsioonipinna sujuvuse","Roosaare jt, 2019"
+1144470,et,"koordinaatide süsteem, kus objekti asukohta kirjeldatakse kaugusega lähtepunktist ja suunanurgaga",GIS
+1144472,et,kahemõõtmeline (2D) ruumiobjekt,
+1144474,et,"punktipilv (tavaliselt empiiriliste andmete alusel koostatud graafikuna), mille alusel leitakse poolhajuvust kirjeldav funktsioon","Roosaare jt, 2019"
+1144481,et,"nõlvakalde muutus suurima kalde suunas, mis harilikult esitatakse protsentides kaugusühiku kohta",
+1144483,et,,"Kaasik, 1982"
+1144484,et,"siirdepinna orienteerimisasend maaellipsoidi suhtes – eristatakse normaal-, põik- ja kaldaspekti","Roosaare jt, 2019"
+1144487,et,,ESRI Dict
+1144492,et,"GNSS-satelliidilt mõõdetud esialgne (koos kellavigadega) ajaline kaugus, millele hakatakse lisama parandeid","Roosaare jt, 2019"
+1144495,et,ruumiliste objektide ümber mingitele tingimustele vastavalt moodustatud piirkond,GIS
+1144496,et,"objekti ümbritseva niisuguse joone leidmine, mis asub objekti piirist etteantud kaugusel","Roosaare jt, 2019"
+1144497,et,ruumikujude määratlemise algelement,GIS
+1144499,et,"punktleppemärkidel põhineva kujutusviisiga teemakaart, mida kasutatakse nähtuse esinemise tiheduse näitamiseks; legendis tuleb ära näidata ühe punkti kaal","Roosaare jt, 2019"
+1144500,et,"digimise kõige aeglasem viis, kus ruumiandmed sisestakakse käsitsi üksikute punktide kaupa",GIS
+1144508,et,korrapäraselt paiknevate punktide hulk,GIS
+1144511,et,"kokkuleppeline tähistus, millega mõnedes GIS tarkvarades märgendatakse ruumiandmete mõne elemendi mõnel atribuudil väärtuse puudumist",GIS
+1144512,et,"kaardiprojektsioon, mille puhul siirdepind puutub maaellipsoidi",
+1144513,et,juhthorisontaalide vahele jääv samakõrgusjoon,
+1144518,et,"olukord, kus projektsiooni siirdepinna orienteerimisasend maaellipsoidi suhtes on risti võrreldes normaalaspektiga",GIS
+1144524,et,"üksikute rasterpiltide kiireks erinevas mõõtkavas kuvamiseks loodud kujutiste seeriad, milles mõõtkava väheneb 1 : 2","Roosaare jt, 2019"
+1144528,et,"kaugseire aktiivseade, mis kasutab raadiolainete tagasipeegeldumist erinevatelt objektidelt, et koguda infot aluspinna kohta","Roosaare jt, 2019"
+1144544,et,"rasterandmekogumi element, mille suurus ja sisu on määratletud kasutatava andmemudeliga",GIS
+1144544,en,,ESRI Dict
+1144546,et,"raskuskeskme geomeetriline analoog, ruumiobjekti kõigi punktide koordinaatide keskmine",GIS
+1144548,et,ruumiandmed rasterkujul - reaalse maailma kajastamine ühtlase jaotusega elementaarareaalide - nn pikslite või rakslite - kaupa,GIS
+1144548,en,,ESRI Dict
+1144549,et,vektorandmete automaatne teisendamine (konvertimine) rasterandmeteks,"Roosaare jt, 2019"
+1144551,et,"skaneerimisel põhineva andmehõive sensoriga saadud kahemõõtmeline pikslite andmemassiiv, mille pikslite hulk on tavaliselt väga suur ning mille üksikpiksli väärtust ei käsitata ruumiobjektina, vaid ruumilise laotuse juhuslikult võetud liikmena","Roosaare jt, 2019"
+1144552,et,"etteantud ulatusega rasterkujul ruumiandmestik, mis on vormindatud internetis efektiivselt edastatavale kujule",GIS
+1144553,et,"interaktiivne e poolautomaatne vektordamine, mille käigus digija näitab hiirega klõpsates ära objekti ning rasterkujutisel joonte ristumispaigana tuvastatud kohas vektordamise jätkuva suuna","Roosaare jt, 2019"
+1144554,et,pinna kui rastri järkjärgulisel jaotamisel põhinevad ruumilised indeksid; kasutatakse nt kaardinomenklatuuri jaoks või erinevate viitevõrgustike jaoks,GIS
+1144558,et,"käsitlusvalda konkretiseeriv reeglistik, kuidas erinevatest reaalsuse ilmingutest eristada ja kaardistada huvipakkuvaid nähtusi kui andmete objektideks olevaid olemeid","Roosaare jt, 2019"
+1144560,et,geodeetiline kõrgusmärk,"Roosaare jt, 2019"
+1144561,et,geodeetiliste mõõdistuste lähtepind,"Roosaare jt, 2019"
+1144566,et,omavahel seostatud tabelitest kui relatsioonidest koosnev andmebaas,"Roosaare jt, 2019"
+1144568,et,maapinna või aluspinna 2D või 3D numbriliseks kirjeldamiseks vajalik andmestik,GIS
+1144568,en,,ESRI Dict
+1144569,et,"reljeefiandmestiku visualiseerimistehnika, mis lisab kõrguse variatsioonidel põhineva varjudest tingitud valgusefekti",GIS
+1144572,et,"paigutusülesannetes nõudluse-pakkumise tasakaalustamine nende mahtusid arvestades; nt teeninduspunkti - kooli, haigla, töökoja - suurus vrs võimalike klientide hulk",GIS
+1144575,et,"kiirgavate valgusallikate puhul rakendatav aditiivse sünteesi värvimudel, mille põhivärvid on punane: R=red, roheline: G=green ja sinine: B=blue","Roosaare jt, 2019"
+1144581,et,"topoloogiareegleid rikkuv olukord, mille puhul joonte vastavad algus-, lõpp- või sõlmpunktid ei ühti",GIS
+1144584,et,"koordinaadid, mille määramisel on aluseks ristuvad sirged teljed",GIS
+1144585,et,kaadile kantud x ja y koordinaatide alusel loodud jooned,"Roosaare jt, 2019"
+1144592,et,"andmeanalüüsi allosa, mille võtted arvestavad ruumiandmete eripärast tingitud piiranguid ja lisavõimalusi",GIS
+1144593,et,"üldmõistena tähendab kohateabe andmebaasi, kus lisaks topoloogiliselt korrektsetele ruumiandmete ruumikujudele ja atribuutidele võivad olla ka topoloogiareeglid ja süsteemsed andmed, nt ruumiobjektide väärtusvarude ja vaikeväärtuste jm kohta","Roosaare jt, 2019"
+1144595,et,"kohateavet andvad andmed, sisaldavad tavaliselt erinevate andmete lõimet võimaldavaid koordinaate",GIS
+1144595,en,,ESRI Dict
+1144596,et,ruumiandmete kogumise ja otstarbekal viisil talletamise protsess,"Roosaare jt, 2019"
+1144597,et,kindlaks määratud alusel üheskoos käsitletav ruumiandmete hulk,"Roosaare jt, 2019"
+1144599,et,"ruumiandmekogude turvaline säilitamine ning vastavalt vajadusele kaasajastamine ja korrastamine, samuti erinevatele kasutajakategooriatele sobival kujul kättesaadavaks tegemine","Roosaare jt, 2019"
+1144601,et,"reaalsuse kirjeldamise, andmekogus kajastamise ja erinevatele kasutajatele efektiivselt esitamise formaliseeritud kirjeldused",GIS
+1144608,et,"andmehaldaja poolt üle interneti - Web...Service - pakutav kaardiservereid kasutav võimalus kasutajale huvi pakkuvate ruumiandmete leidmiseks, vaatamiseks - nt WMS, WMTS - või allalaadimiseks - nt WFS, WCS",GIS
+1144610,et,,RAS-2024/12/17
+1144611,et,"andmestruktuur, millega kiirendatakse ruumiandmestikust otsitava objekti leidmist",GIS
+1144613,et,"omadussõnaline täiend paljudes geograafilistes terminites, mis väljandab asukoha ja paiknemisega seotust",GIS
+1144613,en,,Merriam-Webster
+1144615,et,"sõltuvus ruumilise juhusliku protsessi X(s) seisundite x(si) ja x(sj) vahel, kus si ja sj tähendavad asukohti, mis on üksteisest kaugusel hij","Roosaare jt, 2019"
+1144616,et,"niisuguste abiandmete loomine, mis võimaldaks mahukate ruumiandmete efektiivset haldamist, eeskätt kiiret otsingut ruumiliste päringute ja ülekatteoperatsioonide korral","Roosaare jt, 2019"
+1144617,et,"ülesanne, milles tuleb mõnedes asukohtades või andmepunktides teada olevate väärtuste ja ruumiliste seaduspärasuste alusel leida väärtuste hinnangud ülejäänud kohtade või punktide jaoks",GIS
+1144617,en,,ESRI Dict
+1144620,et,"võime mõista füüsilise ruumi (nii lähiruumi, georuumi kui ka sotsiaalruumi) suhteid (nt oma positsiooni ja objektide asendeid) ning lahendada ruumilisi probleeme (nt teeleidmine, objektide paigutamine ja erinevatest vaatenurkadest visualiseerimine)",GIS
+1144630,et,"lähiruumi puhul: organiseeritud taju oma keha ja ligidal asuvate objektide jälgimiseks - traditsiooniliselt meditsiini ja väikelaste didaktikaga seotud mõiste); geograafilises ruumis: indiviidi kohateabe kasutamise oskus tööalaste, taktikaliste ja strateegiliste otsuste tegemisel","Roosaare jt, 2019"
+1144633,et,ruumiandmete erinevate kihtide üksteise peale asetamine,"Roosaare jt, 2019"
+1144636,et,"ruumiliselt kindlapiiriline nähtus, mida vektorandmete puhul modelleeritakse geomeetriliste kujundite abil","Roosaare jt, 2019"
+1144636,en,,ESRI Dict
+1144644,et,"õiepikkuselise silindrilise projektsiooni erijuht, mille puhul standardparalleeliks on ekvaator ning kus laiuskraadi koordinaat φ on võetud ristkoordinaadiks y ja pikkuskraadi λ on võetud ristkoordinaadiks x",GIS
+1144645,et,"selline hierarhiline ehk puukujuline andmestruktuur, milles igal „oksal“ on neli „haru“ ehk üks-mitmele suhted on kujul 1:4; infotehnoloogilises mõttes on sellist struktuuri hea hallata","Roosaare jt, 2019"
+1144651,et,"kaart, milles on nähtust kajastatud samajoonte meetodil",GIS
+1144654,et,"veekogu põhjal (samal sügavusel allpool veepinda) olevaid punkte ühendav joon, projitseerituna tasapinnale; vahend põhjareljeefi kujutamiseks kaardil",
+1144657,et,"rasterandmete pakkimise meetod, mille käigus kõrvuti paiknevad sama väärtusega rakslid kodeeritakse ühise sarjana","Roosaare jt, 2019"
+1144666,et,,"Remm jt, 2012"
+1144667,et,poolhajuvusvälja esitav joonis või funktsioon,"Roosaare jt, 2019"
+1144674,et,"rasterpildi teravdamise meetod, mille puhul suurendatakse kontrastsust pildi nendes osades, kus toimub järsk värvivahetus",GIS
+1144675,et,"iteratiivne segmenteerimismeetod, mis kasutab erineva suurusega liikuvat akent, et tuvastada segmentide piire","Roosaare jt, 2019"
+1144678,et,"kinnisvara kasutamisega seotud õigused, piirangud või kohustused","Roosaare jt, 2019"
+1144686,et,"kaardiprojektsiooni abi- või vahepind, mida kasutatakse üleminekul sfäärilt tasandile (nt koonus või silinder)",GIS
+1144689,et,punktide ülekandmine sfäärilt seda ümbritsevale puute- või lõikesilindrile,GIS
+1144702,et,"ruumiandmete rasterkuju tekitamise viis, mis annab tulemuseks rasterpildi","Roosaare jt, 2019"
+1144703,et,skaneerimisvahend - optiline seade klaarkujutiste või aluspinnalt peegeldunud kiirguse digimiseks,GIS
+1144710,et,"üldnimetus niisuguste kaardiprojektsioonide kohta, mis ei ole ei konformsed ega õigepindsed (ka kokkuleppeline või konventsionaalne projekts.)","Roosaare jt, 2019"
+1144711,et,eesmärgipäraste valikute aluseks olev otsustuskriteerium,GIS
+1144712,et,,ESRI Dict
+1144713,et,geneetilistes algoritmides lahendusversiooni headust hindav funktsioon,"Roosaare jt, 2019"
+1144714,et,"statistikas protsessi juhuslikkuse kontrolliks kasutatav võte, mille puhul empiiriliselt leitud sagedusjaotust võrreldakse teoreetilise jaotusega","Roosaare jt, 2019"
+1144719,et,,"Jagomägi, 1999"
+1144727,et,"ühesuguse struktuuriga tükiti polünomiaalne funktsioon, mis võimaldab käänupunkte  läbivat murdjoont lähendada sujuvalt muutuva kõveraga",GIS
+1144732,et,"ring punktiparves, mille tsentriks on raskuskese ja raadiuseks on punktide ruutkeskmine kaugus raskuskeskmest","Roosaare jt, 2019"
+1144738,et,"radiaalne projektsioon, mille projitseerimiskese asub maaellipsoidi vastasküljel","Roosaare jt, 2019"
+1144739,et,"kaks sama objekti fotot, mis on pildistatud kahest lähestikku asuvast punktist ning mida binokulaarne optikaseadmega vaadates saab näha ruumiliselt","Roosaare jt, 2019"
+1144741,et,,"Kleis, 1937"
+1144744,et,"päringukeel, mis on andmete haldamise peamiseks vahendiks relatsioonilistes andmebaasides",
+1144746,et,"süntees, milles värv tekib värviaistingut esile kutsuvate kiirguste eraldumisel kiirgust peegeldavalt pinnalt","Roosaare jt, 2019"
+1144747,et,"pinnalt peegelduva valguse puhul rakendatav subtraktiivse sünteesi värvimudel, mille põhivärvid on tsüaan e helesinine: C=cyan, magenta e fuksiapunane: M=magenta ning kollane: Y=yellow; K=key tähistab lisavärvi musta, mida kasutatakse selleks, et tugevdada värviskaala tumedamat osa ning saavutada trükistes ideaalne must","Roosaare jt, 2019"
+1144751,et,"ühe punkti asukoha koordinaadid mitte koordinaatide alguspunkti, vaid mõne teise lähtepunkti suhtes","Roosaare jt, 2019"
+1144755,et,"pindobjektide liitmise operaator kartograafilisel üldistamisel, mis grupeerib üksikud väikesed ning lähestikku asuvad areaalid ja sulandab need kokku üheks","Roosaare jt, 2019"
+1144757,et,,Katastriüksuse moodustamise kord
+1144758,et,"kuvaril oleva kujutise - kaardi, foto vm - mõõtkava muutma: suurendama e sisse suumima või vähendama e välja suumima","Roosaare jt, 2019"
+1144760,et,"kaardi mõõtkava, mis kajastab nähtusi detailselt ja haarab väiksemat maa-ala",GIS
+1144766,et,mitme joone ühispunkt; mõnes kontekstis võib tähendada ka käänupunkti,GIS
+1144780,et,"teadusliku maailmapildi nüüdisalus, mille kohaselt koosneb maailm kui uurimisobjekt erinevatest süsteemidest",
+1144786,et,"andmete n-realise ja m-veerulise maatriksina organiseerimise viis, mille element aij (i=1,2,...,n; j=1,2,...,m) kirjeldab tavaliselt i-nda objekti j-ndat tunnust","Roosaare jt, 2019"
+1144791,et,nurkade ja kauguste täpse mõõtmise elektrooniline või optiline instrument,GIS
+1144792,et,"instrumentaalsel mõõdistamisel kolme lugemi – horisontaalnurk, vertikaalnurk ja kaugus – korraga võtmine","Roosaare jt, 2019"
+1144794,et,"digikaardi aluseks oleva andmebaasi tükeldamine - tavaliselt ristkülikukujulisteks tükkideks -, nii et ruumiandmete haldamine, nt et otsing või toimetamine, saaks nende siilude kaupa toimuda efektiivsemalt",GIS
+1144797,et,"mõttes, vaimusilmas tekkinud ümbritseva geograafilise ruumi kujutlus; ka selle indiviidi-poolne visualiseering andmekandjal, nt paberil",GIS
+1144799,et,"kaugus objektide omaduste mudelruumis, kasutatakse sarnasuse mõõduna","Roosaare jt, 2019"
+1144803,et,geodeetilise daatumi osaks olev kindlate omadustega ristkoordinaatide süsteem,GIS
+1144805,et,"krigingu alaliik, mis keskendub lokaalse ruumilise mõju arvestamisele ja eeldab, et andmetest on eemaldatud trend","Roosaare jt, 2019"
+1144806,et,"teabe - õpitu, kogetu, omandatu jms - kogum, mille alusel info vastuvõtja annab andmetele tähenduse","Roosaare jt, 2019"
+1144807,et,"andmebaas, mis sisaldab teadmisi – fakte ja järeldusreegleid – asjatundmise kohta mingis valdkonnas","Roosaare jt, 2019"
+1144808,et,"kindla erialavaldkonna kompendium e oluliste teadmiste ja oskuste kokkuvõtlik esitus, määratlenud asjaomaste spetsialistide poolt","Roosaare jt, 2019"
+1144810,et,"süsteemse käsitluse põhimõiste: peegeldus- ja regulatsiooniprotsessides esinev, ajas ja ruumis edasikanduv struktuursus või mitmekesisus, millel info saaja jaoks on tähendus ja mõju","Roosaare jt, 2019"
+1144814,et,"tarkvara lahendamaks erinevaid teekonnaülesandeid: nt lühima, kiireima või odavaima etteantud punkte läbiva marsruudi leidmine","Roosaare jt, 2019"
+1144817,et,"temaatiline kaart, millel antakse kartograafiliste kujutusviisidega edasi ühe või mitme nähtuse või nendevaheliste seoste  ruumilist levikut",GIS
+1144819,et,"teeninduspunkti ümbritsev ala, kus paiknevad selle teeninduspunkti kliendid","Roosaare jt, 2019"
+1144823,et,"tehisõppe andmetöötlusmudel, mis modelleerib neuronite talitlust närvisüsteemis; võrk koosneb mitmest sõlmede e tehisneuronite kihist, kus ühe kihi sõlmed on ühendatud naaberkihi sõlmedega, mis toimivad matemaatilises mõttes operaatoritena, teisendades sisendsignaali väljundsignaaliks","Roosaare jt, 2019"
+1144830,et,"projektsiooniparameeter: konstant, mis sätestab joonpikkuste vähendamise või suurendamise astme keskmisel paralleelil või meridiaanil","Roosaare jt, 2019"
+1144832,et,"krigingu mudelis z(x) trendi m(x) kajastav komponent, millele lisandub variograafiat kajastav komponent 𝜀(x): z(x) = m(x) + 𝜀(x)",GIS
+1144833,et,,"Randjärv, 2006"
+1144835,et,"pinna või välja jagamine lõplikuks hulgaks allosadeks nii, et poleks kattumisi ega ei jääks tühikuid","Roosaare jt, 2019"
+1144836,et,punktipilve tesselatsioon nende punktide lähikondadeks,GIS
+1144837,et,aegruumilise rea raksel - 3D andmemassiivi A element aijt,"Roosaare jt, 2019"
+1144844,et,lubatud erinevuse määr,"Roosaare jt, 2019"
+1144846,et,"eukleidilisest geomeetriast lähtuv maapinna mõõdistamise ja kaardistamise õpetus, mida rakendatakse niivõrd väikestel maa-aladel, et maakera kumerust pole tarvis arvestada","Roosaare jt, 2019"
+1144847,et,"Maa tahke pindmiku, ka veekogude, ja atmosfääri kontaktpind geodeetilistes käsitlustes","Roosaare jt, 2019"
+1144848,et,"ruumiobjektide niisugused paiknemissuhted, mis pidevate teisendustega - nt suumimine, nihutamine, pööramine, projektsioonimuutused - ei muutu","Roosaare jt, 2019"
+1144849,et,ruumiobjektide paiknemissuhteid määravad reeglid: nt et ei tohi olla ülekatteid või tühemeid,"Roosaare jt, 2019"
+1144851,et,kohanimi,
+1144853,et,lineaarse planeerimise tüüpülesanne optimaalse veoplaani koostamiseks ladudest vajaliku kauba tarbijateni viimiseks etteantud ressurside ja piirangute korral,"Roosaare jt, 2019"
+1144856,et,"tegeliku pinna üldisi seaduspärasusi kajastav pind; esitatakse funktsioonina z = f (x, y), kus x ja y on punkti koordinaadid ja z – atribuudi väärtus selles punktis","Roosaare jt, 2019"
+1144857,et,,"Ellmann jt, 2022"
+1144859,et,TINi loomine arvestades kolmnurga külgedele pinna struktuurist tulenevaid ja murdejoontega seatud asukohapiiranguid,"Roosaare jt, 2019"
+1144860,et,"geomeetrilise kolmnurgavõrgu sõlmpunktide asukoha määramise meetod, kus mõõdetakse kolmnurga külgede pikkusi","Roosaare jt, 2019"
+1144862,et,"radiaalne projektsioon, mille puhul projitseerimiskese asub maaellipsoidi keskmes","Roosaare jt, 2019"
+1144863,et,"ruumiobjekti esinduspunkt, milleks üldreeglina on geomeetriline kese","Roosaare jt, 2019"
+1144884,et,"ruumiandmete kvaliteedi näitaja, mis sõltub reaalsusmudelis defineeritud nähtuse, tema atribuudi või seose olemasolust andmebaasis; seda kirjeldatakse kahe kvaliteedielemendiga: puudumine ja liigsus","Roosaare jt, 2019"
+1144885,et,"üks arvudest ..., –2, –1, 0, 1, 2, ...",
+1144891,et,"andmetu raksel, mis tekib rasterdamisel või muul andmeteisendusel; mõnikord on vaja eristada tühet ja puuduva väärtusega rakslit","Roosaare jt, 2019"
+1144899,et,"suurim kaugus, milleni ruumiline autokorrelatsioon (seega lokaalne mõju) ulatub","Roosaare jt, 2019"
+1144903,et,"krigingu alaliik, kus arvestatakse nii andmetes olevat trendi kui ka lokaalset ruumilist mõju","Roosaare jt, 2019"
+1144904,et,"projitseeritud koordinaatsüsteem, mis hõlmab kõiki piirkondi, mis ei kuulu UTM-i koordinaatsüsteemi (st piirkonnad üle 84 kraadi põhja ja 80 kraadi lõuna pool); selle keskpunkt on kas põhja- või lõunapoolus",GIS
+1144907,et,"sirgjoon vaatepunktist mingisse huvipunkti, millel tehakse nähtavusanalüüs: kõrgusmudeli alusel määratakse selle joone erinevatele lõikude jaoks kindlaks, kas need on vaatepunktist nähtavad või mitte",GIS
+1144908,et,etteantud kohas ja kõrgusel paiknevast vaatluspunktist nähtav ala,"Roosaare jt, 2019"
+1144911,et,"olukord, kus joon vajaks pikendamist, et selle otspunkt ulatuks vajaliku sõlmpunktini",GIS
+1144920,et,"teave, mis on teadaolevalt tõeline ja mis saadakse otsese vaatluse ja mõõtmise, mitte järelduste kaudu - nt kaugseirepiltide tõlgendamisel kasutatavad aluspinna objektide näidised",
+1144922,et,naabriteks loetakse vaid külgnevaid naabreid: igal rakslil 4 naabrit,"Roosaare jt, 2019"
+1144923,et,ruumiandmete varieeruvus ja selle kirjeldamise vahendid,"Roosaare jt, 2019"
+1144924,et,"graafik, mis kajastab ruumiandmete variatsiooni sõltuvust kaugusest","Roosaare jt, 2019"
+1144929,et,"paiknemiskooskõla näitav sageduste risttabel, mille ridadeks on kaugseirekujutise tõlgendamisel saadud klassid ja veergudeks tegelikud või etalonidel põhinevad klassid","Roosaare jt, 2019"
+1144935,et,"reaalse maailma nähtuste asukoha ja kuju kirjeldamine ruumiobjektidena, mlle ruumikuju modelleeritakse geomeetriliste kujunditega, kasutades punkte, jooni ja pindu","Roosaare jt, 2019"
+1144935,en,,ESRI Dict
+1144936,et,rasterandmete automaatne teisendamine vektorandmeteks; poolautomaatne vektordamine toimub ruumiobjektide kaupa ja interaktiivselt,"Roosaare jt, 2019"
+1144938,et,"etteantud ulatusega vektorkujul ruumiandmestik, mis on vormindatud internetis efektiivselt edastatavale kujule",GIS
+1144945,et,geoinformaatikas: reaalsuse ja reaalsuse esitamise - ruumiandmebaasina või kaardina - erinevus,"Roosaare jt, 2019"
+1144946,et,"andmetes esinevate vigade kumuleerumine, liitumine ja kasv arvutuste käigus","Roosaare jt, 2019"
+1144948,et,,ESRI Dict
+1144961,et,"3D andmemassiivi, tavaliselt rastri, A element [aijk].","Roosaare jt, 2019"
+1144963,et,"teemakaart, millel on kvantitatiivset nähtust kajastatud joonleppemärkidel põhineva dünaamiliste joonte kujutusviisiga","Roosaare jt, 2019"
+1144964,et,"digimisviis, kus kursori liigutamisel sisestatakse käänupunktid etteantud tolerantsi alusel automaatselt",GIS
+1144978,et,"transpordivõrgustiku spetsiifikat arvestav andmestik, kus teede ja tänavate võrku ning erinevaid ristumisi kajastavad ruumi- ja liiklusandmed võimaldavad arvesse võtta ka pööretel esinevaid piiranguid ning seeläbi teha ka keerukamaid teekonnapäringuid","Roosaare jt, 2019"
+1144978,en,,ESRI Dict
+1144982,et,identifikaatorina kasutatav atribuut või atribuutide kombinatsioon andmebaasis,GIS
+1144984,et,"kaardiprojektsioon, kus taotletakse kõigi põhiliste moonutuste minimeerimist","Roosaare jt, 2019"
+1144986,et,"kaardi mõõtkava, mis kajastab nähtusi üldistatult ja haarab suurt ala",GIS
+1144987,et,"kera lõige tasapinnaga, mis ei läbi kera keskpunkti; kõik paralleerid peale ekvaatori on väikeringid","Roosaare jt, 2019"
+1144989,et,tasandil antud n punkti ühendav vähima pikkusega marsruudipuu,"Roosaare jt, 2019"
+1144991,et,"tabeli veerg, mis viitab kordumatule veerule teises tabelis",
+1144996,et,"RGB-värvimudeli üks kolmest komponendist, mille heledus iseloomustab kiirgusspektri teatud vahemikku: nt rohelise spektriala on u 0,6–0,5μm",
+1144997,et,"RGB-värvimudelil põhinev rasterpilt, mille värvikanaleid kasutatakse valitud spektrivahemike erinevates kombinatsioonides: nt R võib olla hoopis infrapunakiirguse teatud spektriala","Roosaare jt, 2019"
+1144998,et,"värvisüstemaatika üks põhiomadustest, mille määrab ära värvi erinevuse sama heledusega akromaatilisest e hallist värvist","Roosaare jt, 2019"
+1145000,et,viis esitada väikese arvu põhivärvidega kõik ülejäänud värvid kui värvikompositsioon,GIS
+1145001,et,"süstemaatiline valik erinevaid värve või värvitoone, mille alusel rasterpilti kuvatakse; rastergraafika failide puhul on värvipalett sageli lõimitud vormingusse","Roosaare jt, 2019"
+1145002,et,"kaardi pindobjektide kujutamiseks kasutatud, kindlat loogikat - nt muutuva tooni, kahe täiend- või vastandvärvi kombinatsioonid - järgivad värvid","Roosaare jt, 2019"
+1145003,et,"värvisüstemaatika üks põhiomadustest kui kvaliteet, mille abil eristatakse üht värvi teisest","Roosaare jt, 2019"
+1145007,et,"projektsioon, mille puhul nurk kahe suvalise suuna vahel kaardil vastab tegelikkusele (ja iga meridiaan ja paralleel lõikuvad täisnurga all)","Roosaare jt, 2019"
+1145008,et,"kaardiprojektsioon, mille puhul teatud jooned esitatakse kaardil moonutusteta","Roosaare jt, 2019"
+1145009,et,"kaardiprojektsioon, mille puhul kogu kaardi ulatuses säilib suvaliste alade omavaheline pindalaline proportsioon","Roosaare jt, 2019"
+1145014,et,"loogikaviga, mis tekib siis, kui rühma tunnused omistatakse indiviidile: nt seosest: „vanemad inimesed on haigemad“ ei järeldu, et kui persoon A on vanem persoonist B, siis on ta ka haigem",GIS
+1145022,et,erinevatel andmekihtidel olevate kongruentssete ruumiobjektide asendamine ühe ruumiobjektiga,GIS
+1145025,et,"hierarhilistele andmestruktuuridele iseloomulik seos, nn 1:M; nt 1 maakonnas on Mitu valda ja seejuures kuulub iga vald ühte kindlasse maakonda","Roosaare jt, 2019"
+1145026,et,"andmestruktuurides primaarvõtmele iseloomulik seos, nn 1:1 - nt ühel inimesel on üks isikukood",
+1145031,et,koordinaatide alusel kohakuti asetatud lähtekihtide ruumiobjektidest uute objektidega tulemkihi moodustamine,"Roosaare jt, 2019"
+1145038,et,"olukord, kus joon vajaks lühendamist, et selle otspunkt kattuks vajaliku sõlmpunktiga",GIS
+1145040,et,"klassipiiride või -tähistuste muutmine, mis kartograafias on sage vajadus kas mudeldamise või visualiseerimise tarbeks",GIS
+1145740,et,"geograafia uurimisobjektina käsitatav põhimõiste, seotud süsteemkäsitluse paradigma juurdumisega eeskätt nn nõukogude geograafias","Roosaare jt, 2019"
+1148987,et,geograafilist nähtust iseloomustav kaugus- ja paiknemissuhete süsteem relatiivse ruumikäsitluse korral,"Roosaare jt, 2019"
+1158210,et,"rahvastikugeograafias, eriti seoses mobiilpositsioneerimisega kasutatav mõiste, märkimaks paika, kus inimene regulaarselt asub","Roosaare jt, 2019"
+1158827,et,meridiaanitasandiga ristuv geodeetiline joon,"Roosaare jt, 2019"
+1185700,et,"pinna, tüüpiliselt reljeefi esitusviis ebakorrapäraste kolmnurkade tesselatsioonina",
+1185872,et,"informaatilise modelleerimise lõpp-etapp, kus pannakse paika reeglid andmete esitamiseks kasutajale sobival kujul","Roosaare jt, 2019"
+1185926,et,,ESRI Dict
+1185979,et,"kartograafilise modelleerimise operaatorid, mida kasutatakse selleks, et leida sarnaste omadustega alade üldistatud näitajaid","Roosaare jt, 2019"
+1186034,et,,"Pragi jt, 2009"
+1186050,et,sfäärilisest geomeetriast lähtuv Maa pinna ning gravitatsiooni- ja magnetvälja mõõdistamise ja kaardistamise õpetus,GIS
+1186070,et,,"Pragi jt, 2009"
+1186157,et,samajoontekaart kitsamas tähenduses; tegelikult pidevat nähtust visualiseeritakse samajoontega,GIS
+1186181,et,,"Roosaare jt, 2000"
+1186242,et,"aditiivne värvimudel, mille komponentideks on värvitoon: H=hue, küllastus: S=saturation ja väärtus: V=value; sisuliselt RGB-värvimudeli lihtsustus","Roosaare jt, 2019"
+1186926,et,mosaiikandmestiku moodustamine,"Roosaare jt, 2019"
+1187368,et,,"Lorents, 2001b"
+1199676,et,kasutajaliides ruumiandmete analüüsi tarkvaras rasterandmete ülekatteoperatsioonide jaoks,"Roosaare jt, 2019"
+1200078,et,"ruumiandmete puhul üldmõistena kasutatav termin, mis jätab täpsustamata, milliste reeglite alusel see punkt on leitud",GIS

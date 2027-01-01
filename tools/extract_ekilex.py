@@ -1,0 +1,88 @@
+#!/usr/bin/env python3
+"""
+extract_ekilex.py - publish the Estonian termbases on geoinformatics and remote sensing of Sõnaveeb (CC BY 4.0).
+
+    python3 tools/fetch_ekilex.py geoinf
+    python3 tools/fetch_ekilex.py kas
+    python3 tools/extract_ekilex.py
+
+Writes the terms and the definitions, keyed by Ekilex concept number. A definition quoted from another author is
+left out; its source is named instead. FIX holds the names corrected by hand; `original` keeps the source's form.
+"""
+import csv
+import json
+from collections import Counter
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+DATASETS = {"geoinf": "geoinformaatika-et", "kas": "kaugseire-et"}
+LANGUAGE = {"est": "et", "eng": "en", "rus": "ru", "deu": "de"}
+# Ekilex's marks: proposal, preferred, avoid, former, tolerated, questionable.
+STATUS = {"ettepanek": "proposed", "eelistatud": "preferred", "väldi": "deprecated", "endine": "superseded",
+          "mööndav": "admitted", "küsitav": "unknown", None: "unknown"}
+# Geoinformatics: the termbase's own committee (GIS) and the textbook by its three members. Remote sensing: its experts.
+OWN = {"GIS", "Roosaare jt, 2019", "kaugseire ekspert", "kosmosetehnoloogia ekspert", "Ekspert. TÜ Tartu ob..."}
+# Misspellings, and capitals that are not part of the name.
+FIX = {
+    "Analytical Hierarechy Process": "analytical hierarchy process",
+    "line smooting": "line smoothing",
+    "tesselation": "tessellation",
+    "koropleetkaaart": "koropleetkaart",
+    "dimensional synthesis (of measurements)": "dimensional synthesis",
+    "radiometrical resolution": "radiometric resolution",
+    "Synthetic Aperture Radar interferometry": "synthetic aperture radar interferometry",
+} | {name: name.lower() for name in (
+    "Ground Control Point", "DataBase Management System", "Location Based Social Network", "Digital Surface Model",
+    "Digital Terrain Model", "Travelling Salesperson Problem", "Coordinate Geometry", "Land Information System",
+    "Land Use and Land Cover Change", "Best Linear Unbiased Estimate", "Geospatial Web Services",
+    "Structured Query Language", "Body of Knowledge", "Service Area")}
+
+
+def write(path, rows):
+    with open(path, "w", encoding="utf8", newline="") as f:
+        writer = csv.DictWriter(f, rows[0], lineterminator="\n")
+        writer.writeheader()
+        writer.writerows(rows)
+
+
+def extract(dataset, used):
+    terms, definitions = [], []
+    for concept in json.loads((ROOT / "cache" / "ekilex" / f"{dataset}.json").read_text("utf8"))["meanings"]:
+        key, details = concept["meaningId"], concept["details"]
+        state = {lexeme["lexemeWord"]["wordId"]: lexeme["lexemeValueStateCode"]
+                 for group in details["lexemeLangGroups"] for lexeme in group["lexemes"]}
+        for word in concept["meaningWords"]:
+            original = word["wordValue"]
+            text = " ".join(FIX.get(original, original).split())
+            used.add(original)
+            short = text.isupper() or "l" in (word["wordTypeCodes"] or []) and not text.islower()  # sonar is a word
+            terms.append({"key": key, "language": LANGUAGE[word["lang"]], "text": text,
+                          "type": "abbreviation" if short else "term", "status": STATUS[state[word["wordId"]]],
+                          "original": original if original != text else ""})
+        for group in details["definitionLangGroups"] or []:
+            for definition in group["definitions"]:
+                sources = sorted({s["sourceName"] for s in definition["sourceLinks"] or []})
+                language, text = LANGUAGE[definition["lang"]], definition["value"]
+                if text.startswith("andmetabelite ühendamisel"):  # Estonian text filed as English
+                    language = "et"
+                definitions.append({"key": key, "language": language, "text": text if set(sources) <= OWN else "",
+                                    "source": " | ".join(sources)})
+    out = ROOT / "published" / DATASETS[dataset]
+    out.mkdir(exist_ok=True)
+    terms.sort(key=lambda r: (r["key"], ["et", "en", "de", "ru"].index(r["language"])))
+    write(out / "terms.csv", terms)
+    write(out / "definitions.csv", definitions)
+    print(out.name, len({r["key"] for r in terms}), "concepts;", dict(Counter(r["language"] for r in terms)), "terms;",
+          sum(1 for r in definitions if r["text"]), "definitions,", sum(1 for r in definitions if not r["text"]), "left out")
+
+
+def main():
+    used = set()
+    for dataset in DATASETS:
+        extract(dataset, used)
+    if set(FIX) - used:
+        print("corrections not used:", set(FIX) - used)
+
+
+if __name__ == "__main__":
+    main()

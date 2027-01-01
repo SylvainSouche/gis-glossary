@@ -1083,6 +1083,88 @@ def load_geoinformatics_sl(db):
     return attached, len(own), unlinked
 
 
+# The Estonian termbases of Sõnaveeb: registry id, name, address, subject.
+EKILEX = [
+    ("geoinformaatika-et", "Geoinformaatika. Eesti Keele Instituut, Sõnaveeb 2026", "https://sonaveeb.ee/ds/geoinf",
+     "geoinformatics"),
+    ("kaugseire-et", "Kaugseire terminibaas. Eesti Keele Instituut, Sõnaveeb 2026", "https://sonaveeb.ee/ds/kas",
+     "remote sensing")]
+# Ekilex concepts whose English name means something else in the glossary, found by reading all 328 candidate links
+# (2027-01-01): a table is not furniture, a spline no cord clamp, sill and drift and range are terms of kriging.
+EKILEX_OTHER = {
+    1143758, 1143866, 1144044, 1144053, 1144164, 1144185, 1144205, 1144217, 1144365, 1144411, 1144457, 1144484,
+    1144508, 1144727, 1144755, 1144786, 1144819, 1144832, 1144837, 1144891, 1144899, 1144982, 1158210, 1185926}
+# Same concept under another English name or spelling, or a better one among several with that name.
+EKILEX_SAME = {
+    629388: "interferometric synthetic aperture radar", 629389: "radar satellite", 629391: "synthetic aperture radar",
+    646434: "near real-time data",
+    1143591: "time distance", 1143646: "azimuth", 1143651: "location based service", 1143845: "brightness",
+    1143984: "statistical map", 1144011: "map layer", 1144071: "coordinate", 1144072: "coordinate geometry (COGO)",
+    1144177: "local operator", 1144257: "universal transverse Mercator (UTM)", 1144258: "nautical chart",
+    1144410: "spatial relationship", 1144426: "principal component analysis", 1144459: "median centre",
+    1144470: "polar coordinate", 1144597: "spatial data set", 1144601: "spatial data model", 1144654: "isobath",
+    1144657: "run length encoding", 1144666: "semi variance", 1144667: "semi variogram", 1144751: "relative coordinate",
+    1144836: "thiessen polygon", 1144851: "place name", 1144862: "gnomonic projection", 1144997: "colour composite",
+    1145001: "colour palette", 1145002: "colour ramp", 1145025: "one to many relationship",
+    1148987: "relative location", 1185700: "triangulated irregular network", 1200231: "factor analysis"}
+
+
+def load_ekilex(db, source, name, address, subject):
+    """Load an Estonian termbase of Sõnaveeb (et, en) and link each concept to one of ours, or start one.
+
+    Among concepts with the same English name, one whose Estonian name agrees comes first.
+    """
+    db.execute("INSERT INTO source VALUES (?,?,?,?,?)", (
+        source, name, address, "CC BY 4.0; credit Eesti Keele Instituut, Sõnaveeb and the termbase, and state changes",
+        "2027-01-01"))
+    estonian, by_english, size = defaultdict(set), defaultdict(set), defaultdict(int)
+    for concept, language, text, normalized in db.execute(
+            "SELECT ce.concept_id, t.language, t.text, t.normalized FROM term t"
+            " JOIN concept_entry ce ON ce.entry_id = t.entry_id"
+            " WHERE t.term_type = 'term' AND t.language IN ('en', 'et')"):
+        size[concept] += 1
+        if language == "en":
+            by_english[normalized].add(concept)
+        else:
+            estonian[concept].add(text)
+    entries = defaultdict(list)
+    for row in read(ROOT / "published" / source / "terms.csv"):
+        entries[int(row["key"])].append(row)
+    shared = Counter(name for rows in entries.values()
+                     for name in {normalize(r["text"]) for r in rows if r["language"] == "en"})
+    entry_of, attached, own, unlinked = {}, 0, 0, 0
+    for key, rows in entries.items():
+        entry = entry_of[key] = db.execute("INSERT INTO entry (source_id, source_key, subject) VALUES (?,?,?)",
+                                           (source, str(key), subject)).lastrowid
+        db.executemany("INSERT INTO term (entry_id, language, text, normalized, term_type, status) VALUES (?,?,?,?,?,?)",
+                       [(entry, r["language"], r["text"], normalize(r["text"]), r["type"], r["status"]) for r in rows])
+        names = [r["text"] for r in rows if r["language"] == "et"]
+        english = [r["text"] for r in rows if r["language"] == "en" and r["type"] == "term"]
+        same = EKILEX_SAME.get(key)
+        choices = [] if key in EKILEX_OTHER else [
+            (not (estonian[concept] and alike(names, estonian[concept])), position, -size[concept], concept)
+            for position, text in enumerate([same] if same else english) for concept in by_english[normalize(text)]]
+        if same and not choices:
+            raise SystemExit(f"{source} {key}: no concept named {same}")
+        if choices:
+            concept = min(choices)[-1]
+            attached += 1
+        elif english:
+            homonym = any(by_english[normalize(text)] or shared[normalize(text)] > 1 for text in english)
+            concept = db.execute("INSERT INTO concept (label, ambiguous) VALUES (?,?)",
+                                 (english[0], int(homonym))).lastrowid
+            own += 1
+        else:
+            unlinked += 1
+            continue
+        db.execute("INSERT INTO concept_entry (concept_id, entry_id, method) VALUES (?,?,'english-exact')",
+                   (concept, entry))
+    db.executemany("INSERT INTO note (entry_id, kind, language, text, address) VALUES (?,'definition',?,?,?)",
+                   [(entry_of[int(r["key"])], r["language"], r["text"], address)
+                    for r in read(ROOT / "published" / source / "definitions.csv") if r["text"]])
+    return attached, own, unlinked
+
+
 GEOERA = ROOT / "published" / "geoera-keywords"
 # Thesaurus ids, decided by reading (2026-12-30). SAME: the declared match is the same thing under another English
 # name (opencast, open pit mining). BY_MATCH: the match fits better than the concept with the same name.
@@ -1195,13 +1277,15 @@ def mark_homonyms(db):
 
     An entry of CHECKED_SENSES that can be compared with the other sources of its concept in two or
     more languages, and agrees in none, is probably another sense: canopy, of a roof or of a forest.
-    GeoERA is left out: its links are checked in load_geoera, and it often words the same thing a little differently.
+    GeoERA and the Estonian termbases are left out: their links were checked by hand when loading, and they often word
+    the same thing a little differently.
     """
     concepts = defaultdict(lambda: defaultdict(lambda: defaultdict(set)))
     for concept, entry, source, language, text in db.execute(
             "SELECT ce.concept_id, e.id, e.source_id, t.language, t.normalized FROM concept_entry ce"
             " JOIN entry e ON e.id = ce.entry_id JOIN term t ON t.entry_id = e.id"
-            " WHERE t.language != 'en' AND t.term_type != 'search' AND e.source_id != 'geoera-keywords'"):
+            " WHERE t.language != 'en' AND t.term_type != 'search'"
+            " AND e.source_id NOT IN ('geoera-keywords', 'geoinformaatika-et', 'kaugseire-et')"):
         concepts[concept][(source, entry)][language].add(text)
     marked = set()
     for concept, entries in concepts.items():
@@ -1268,6 +1352,8 @@ def main():
     print("cfc: linked by French name, unlinked", load_cfc(db))
     print("geoinformatics-sl: attached, own concepts, unlinked", load_geoinformatics_sl(db))
     print("geoera-keywords: attached, own concepts, left in the file", load_geoera(db))
+    for source in EKILEX:
+        print(source[0], "attached, own concepts, unlinked", load_ekilex(db, *source))
     loaded = load_arnastofnun(db)
     print("icelandic pivot: links, concepts, ambiguous", link_icelandic_pivot(db, loaded))
     print("same English, no other name in common", mark_homonyms(db))

@@ -155,6 +155,12 @@
     "status": "recorded",
     "type": "dec"
   },
+  "dec-add-geoinformaatika-et": {
+    "active": true,
+    "id": "0f87-6b38-0569-4eaa",
+    "status": "recorded",
+    "type": "dec"
+  },
   "dec-add-geoinformatics-sl": {
     "active": true,
     "id": "0f87-6b35-0fd7-4624",
@@ -164,6 +170,12 @@
   "dec-add-hong-kong-chinese": {
     "active": true,
     "id": "0f87-6b2c-f3b3-6798",
+    "status": "recorded",
+    "type": "dec"
+  },
+  "dec-add-kaugseire-et": {
+    "active": true,
+    "id": "0f87-6b38-06fb-13d4",
     "status": "recorded",
     "type": "dec"
   },

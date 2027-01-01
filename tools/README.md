@@ -34,6 +34,8 @@ Run from any directory.
 | `extract_cfc.py [fetch] FILE` | Reads the pages Wiktionary received from the Comité français de cartographie and publishes the definitions |
 | `extract_geoinformatics_sl.py REPORT.pdf` | Reads the Slovenian-English-German geoinformatics dictionary in the V2-2133 final report, with corrections |
 | `extract_geoera.py KEYWORD.ttl` | Publishes the labels and declared matches of the GeoERA Keyword Thesaurus |
+| `fetch_ekilex.py DATASET` | Downloads a termbase of Ekilex (Sõnaveeb) into `cache/ekilex/`; needs a free API key |
+| `extract_ekilex.py` | Publishes the Estonian geoinformatics and remote sensing termbases downloaded by `fetch_ekilex.py`, with corrections |
 | `keywords.py` | Splits text into comparable words for keyword search, script by script; tested by `tests/unit/test_keywords.py` |
 | `chinese.py` | Tells Simplified from Traditional Chinese and compares across the two, with the OpenCC tables in `opencc/` |
 | `extract_inspire_reg.py pdf\|cellar` | Official INSPIRE names keyed by technical name: Bokmål and Icelandic from EEA Supplement PDFs, EU languages from the Cellar API (run on Actions) |
