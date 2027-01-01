@@ -68,6 +68,7 @@ Counts from the build of 2026-11-12.
 | GeoERA Keyword Thesaurus¹¹ | CC BY 4.0 | 1,934 | 1,934 | English name, then agreement in other languages |
 | Estonian geoinformatics termbase, Sõnaveeb¹² | CC BY 4.0 | 500 | 499 | English name, read one by one |
 | Estonian remote sensing termbase, Sõnaveeb¹² | CC BY 4.0 | 46 | 45 | English name, read one by one |
+| Estonian geomorphology termbase, Sõnaveeb¹² | CC BY 4.0 | 136 | 136 | English name, read one by one |
 | TermFrame, karst terms¹³ | CC BY 4.0 | 138 | 138 | English name, read one by one |
 | CORINE Land Cover nomenclature (NIBIO) | NLOD 1.0 (dataset legend) | 64 | 63 | English; keyed by CLC code |
 | ISLEX (is → da nb nn sv fo fi) | CC BY-SA 4.0 | 80,489 | 910 | Icelandic |
@@ -126,11 +127,12 @@ languages. The matches the thesaurus declares were read and not trusted alone (*
 are accepted under another English name (`GEOERA_SAME`). 634 concepts
 point to GEMET, and 88 % of the labels that can be compared there are GEMET's own.
 
-¹² Added 2027-01-01 (`dec-add-geoinformaatika-et`, `dec-add-kaugseire-et`). In geoinformatics, 302 concepts joined one of ours and 197 started their own; one has no
+¹² Added 2027-01-01 (`dec-add-geoinformaatika-et`, `dec-add-kaugseire-et`,
+`dec-add-geomorfoloogia-et`). In geoinformatics, 302 concepts joined one of ours and 197 started their own; one has no
 English name and is not linked. In remote sensing, 32 joined, 13 started their own, and one has only an abbreviation
-(DIAS). All 328 candidate links were read: 24 name another thing (*spline*, a cable clamp; *key*,
-a map legend) and are in `EKILEX_OTHER`. 36 join a concept under another English name or a better one of several
-(`EKILEX_SAME`). Definitions quoted from other authors are not published.
+(DIAS). In geomorphology, 62 joined and 74 started their own. All 397 candidate links were read: 36 name another thing
+(*spline*, a cable clamp; *key*, a map legend) and are in `EKILEX_OTHER`. 44 join a concept under another English name
+or a better one of several (`EKILEX_SAME`). Definitions quoted from other authors are not published.
 
 ¹³ Added 2027-01-01 (`dec-add-termframe-karst`). TermFrame takes its terms from publications, and some concepts mix several
 things (*cone*, *hum*, *tower*), so only 138 of 1,086 are loaded, chosen by hand in `tools/extract_termframe.py`. 30 joined

@@ -1,9 +1,10 @@
 #!/usr/bin/env python3
 """
-extract_ekilex.py - publish the Estonian termbases on geoinformatics and remote sensing of Sõnaveeb (CC BY 4.0).
+extract_ekilex.py - publish the Estonian termbases of Sõnaveeb near our field (CC BY 4.0).
 
     python3 tools/fetch_ekilex.py geoinf
     python3 tools/fetch_ekilex.py kas
+    python3 tools/fetch_ekilex.py gmt
     python3 tools/extract_ekilex.py
 
 Writes the terms and the definitions, keyed by Ekilex concept number. A definition quoted from another author is
@@ -15,7 +16,7 @@ from collections import Counter
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-DATASETS = {"geoinf": "geoinformaatika-et", "kas": "kaugseire-et"}
+DATASETS = {"geoinf": "geoinformaatika-et", "kas": "kaugseire-et", "gmt": "geomorfoloogia-et"}
 LANGUAGE = {"est": "et", "eng": "en", "rus": "ru", "deu": "de"}
 # Ekilex's marks: proposal, preferred, avoid, former, tolerated, questionable.
 STATUS = {"ettepanek": "proposed", "eelistatud": "preferred", "väldi": "deprecated", "endine": "superseded",
@@ -30,6 +31,11 @@ FIX = {
     "koropleetkaaart": "koropleetkaart",
     "dimensional synthesis (of measurements)": "dimensional synthesis",
     "radiometrical resolution": "radiometric resolution",
+    "crescentric gouge": "crescentic gouge",
+    "crescentric striae": "crescentic striae",
+    "scerry": "skerry",
+    "scerry island": "skerry island",
+    "crag and tail (formations)": "crag and tail formations",
     "Synthetic Aperture Radar interferometry": "synthetic aperture radar interferometry",
 } | {name: name.lower() for name in (
     "Ground Control Point", "DataBase Management System", "Location Based Social Network", "Digital Surface Model",

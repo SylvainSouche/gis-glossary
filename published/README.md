@@ -23,6 +23,7 @@ scripts rather than editing them by hand. Each folder has an `ATTRIBUTION.md`.
 | `geoinformatics-sl/` | Slovenian geoinformatics dictionary, 210 senses with English, German and definitions; CC BY 4.0 | `tools/extract_geoinformatics_sl.py` |
 | `geoera-keywords/` | GeoERA geoscience thesaurus, 2,598 concepts in 23 languages; CC BY 4.0 | `tools/extract_geoera.py` |
 | `geoinformaatika-et/` | Estonian geoinformatics termbase of Sõnaveeb, 500 concepts with English names and 443 definitions; CC BY 4.0 | `tools/extract_ekilex.py` |
+| `geomorfoloogia-et/` | Estonian geomorphology termbase of Sõnaveeb, 136 concepts with English names, definitions in both languages; CC BY 4.0 | `tools/extract_ekilex.py` |
 | `termframe-karst/` | TermFrame karst terms, 138 concepts chosen by hand, in English, Slovenian and Croatian; CC BY 4.0 | `tools/extract_termframe.py` |
 | `kaugseire-et/` | Estonian remote sensing termbase of Sõnaveeb, 46 concepts with English names and 35 definitions; CC BY 4.0 | `tools/extract_ekilex.py` |
 | `osm-tagging-schema/` | OpenStreetMap preset names, field labels and value labels keyed by tag, 33 languages, pinned commit; ISC | `tools/extract_osm_schema.py` |

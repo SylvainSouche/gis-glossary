@@ -1088,14 +1088,20 @@ EKILEX = [
     ("geoinformaatika-et", "Geoinformaatika. Eesti Keele Instituut, Sõnaveeb 2026", "https://sonaveeb.ee/ds/geoinf",
      "geoinformatics"),
     ("kaugseire-et", "Kaugseire terminibaas. Eesti Keele Instituut, Sõnaveeb 2026", "https://sonaveeb.ee/ds/kas",
-     "remote sensing")]
-# Ekilex concepts whose English name means something else in the glossary, found by reading all 328 candidate links
+     "remote sensing"),
+    ("geomorfoloogia-et", "Geomorfoloogia terminibaas. Eesti Keele Instituut, Sõnaveeb 2026", "https://sonaveeb.ee/ds/gmt",
+     "geomorphology")]
+# Ekilex concepts whose English name means something else in the glossary, found by reading all 397 candidate links
 # (2027-01-01): a table is not furniture, a spline no cord clamp, sill and drift and range are terms of kriging.
 EKILEX_OTHER = {
     1143758, 1143866, 1144044, 1144053, 1144164, 1144185, 1144205, 1144217, 1144365, 1144411, 1144457, 1144484,
-    1144508, 1144727, 1144755, 1144786, 1144819, 1144832, 1144837, 1144891, 1144899, 1144982, 1158210, 1185926}
-# Same concept under another English name or spelling, or a better one among several with that name.
+    1144508, 1144727, 1144755, 1144786, 1144819, 1144832, 1144837, 1144891, 1144899, 1144982, 1158210, 1185926,
+    464253, 464254, 464255, 464261, 464283, 464291, 464317, 464355, 464361, 464365, 464374, 464378}
+# Same concept under another English name or spelling, or a better one among several with that name,
+# or the source and key of an entry to join.
 EKILEX_SAME = {
+    464257: "glacial stria", 464271: "beach cusp", 464276: ('termcat', 'geografia-fisica/545'), 464299: ("termframe-karst", "A2.0046"),
+    464300: "peat bog", 464309: "pingo", 464330: "ventifact", 464367: "river valley",
     629388: "interferometric synthetic aperture radar", 629389: "radar satellite", 629391: "synthetic aperture radar",
     646434: "near real-time data",
     1143591: "time distance", 1143646: "azimuth", 1143651: "location based service", 1143845: "brightness",
@@ -1141,9 +1147,14 @@ def load_ekilex(db, source, name, address, subject):
         names = [r["text"] for r in rows if r["language"] == "et"]
         english = [r["text"] for r in rows if r["language"] == "en" and r["type"] == "term"]
         same = EKILEX_SAME.get(key)
-        choices = [] if key in EKILEX_OTHER else [
-            (not (estonian[concept] and alike(names, estonian[concept])), position, -size[concept], concept)
-            for position, text in enumerate([same] if same else english) for concept in by_english[normalize(text)]]
+        if isinstance(same, tuple):
+            choices = db.execute("SELECT ce.concept_id FROM concept_entry ce JOIN entry e ON e.id = ce.entry_id"
+                                 " WHERE e.source_id = ? AND e.source_key = ?", same).fetchall()
+        else:
+            choices = [] if key in EKILEX_OTHER else [
+                (not (estonian[concept] and alike(names, estonian[concept])), position, -size[concept], concept)
+                for position, text in enumerate([same] if same else english)
+                for concept in by_english[normalize(text)]]
         if same and not choices:
             raise SystemExit(f"{source} {key}: no concept named {same}")
         if choices:
@@ -1338,7 +1349,7 @@ def mark_homonyms(db):
             " JOIN entry e ON e.id = ce.entry_id JOIN term t ON t.entry_id = e.id"
             " WHERE t.language != 'en' AND t.term_type != 'search'"
             " AND e.source_id NOT IN ('geoera-keywords', 'geoinformaatika-et', 'kaugseire-et',"
-            " 'termframe-karst')"):
+            " 'geomorfoloogia-et', 'termframe-karst')"):
         concepts[concept][(source, entry)][language].add(text)
     marked = set()
     for concept, entries in concepts.items():
@@ -1405,9 +1416,9 @@ def main():
     print("cfc: linked by French name, unlinked", load_cfc(db))
     print("geoinformatics-sl: attached, own concepts, unlinked", load_geoinformatics_sl(db))
     print("geoera-keywords: attached, own concepts, left in the file", load_geoera(db))
+    print("termframe-karst: attached, own concepts", load_termframe(db))
     for source in EKILEX:
         print(source[0], "attached, own concepts, unlinked", load_ekilex(db, *source))
-    print("termframe-karst: attached, own concepts", load_termframe(db))
     loaded = load_arnastofnun(db)
     print("icelandic pivot: links, concepts, ambiguous", link_icelandic_pivot(db, loaded))
     print("same English, no other name in common", mark_homonyms(db))
