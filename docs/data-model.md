@@ -68,6 +68,7 @@ Counts from the build of 2026-11-12.
 | GeoERA Keyword Thesaurus¹¹ | CC BY 4.0 | 1,934 | 1,934 | English name, then agreement in other languages |
 | Estonian geoinformatics termbase, Sõnaveeb¹² | CC BY 4.0 | 500 | 499 | English name, read one by one |
 | Estonian remote sensing termbase, Sõnaveeb¹² | CC BY 4.0 | 46 | 45 | English name, read one by one |
+| TermFrame, karst terms¹³ | CC BY 4.0 | 138 | 138 | English name, read one by one |
 | CORINE Land Cover nomenclature (NIBIO) | NLOD 1.0 (dataset legend) | 64 | 63 | English; keyed by CLC code |
 | ISLEX (is → da nb nn sv fo fi) | CC BY-SA 4.0 | 80,489 | 910 | Icelandic |
 | Icelandic-French dictionary | CC BY-SA 4.0 | 51,094 | 916 | Icelandic |
@@ -130,6 +131,10 @@ English name and is not linked. In remote sensing, 32 joined, 13 started their o
 (DIAS). All 328 candidate links were read: 24 name another thing (*spline*, a cable clamp; *key*,
 a map legend) and are in `EKILEX_OTHER`. 36 join a concept under another English name or a better one of several
 (`EKILEX_SAME`). Definitions quoted from other authors are not published.
+
+¹³ Added 2027-01-01 (`dec-add-termframe-karst`). TermFrame takes its terms from publications, and some concepts mix several
+things (*cone*, *hum*, *tower*), so only 138 of 1,086 are loaded, chosen by hand in `tools/extract_termframe.py`. 30 joined
+one of our concepts, most of them TERMCAT's, and 108 started their own.
 
 ### The 34 languages
 

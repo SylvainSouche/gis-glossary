@@ -197,6 +197,12 @@
     "status": "recorded",
     "type": "dec"
   },
+  "dec-add-termframe-karst": {
+    "active": true,
+    "id": "0f87-6b38-0c43-04ee",
+    "status": "recorded",
+    "type": "dec"
+  },
   "dec-align-langid-32-languages": {
     "active": true,
     "id": "0f87-6b22-a6fc-3277",

@@ -1,0 +1,446 @@
+key,language,text
+A1.0001,en,cirque-doline
+A1.0001,sl,kraška krnica
+A1.0002,en,dry valley
+A1.0002,sl,suha dolina
+A1.0002,hr,suha dolina
+A1.0003,en,grike
+A1.0003,en,gryke
+A1.0003,en,cutter
+A1.0003,sl,škrapa
+A1.0003,hr,proširena fraktura
+A1.0003,hr,grajk
+A1.0003,hr,pukotina otapanja
+A1.0004,en,karren
+A1.0004,hr,škrapa
+A1.0005,en,karst depression
+A1.0005,sl,kraška globel
+A1.0006,en,karst window
+A1.0006,sl,udorna dolina
+A1.0006,hr,krški prozor
+A1.0007,en,konta
+A1.0007,sl,konta
+A1.0009,en,doline
+A1.0009,en,sinkhole
+A1.0009,sl,vrtača
+A1.0009,hr,vrtača
+A1.0011,en,cenote
+A1.0011,sl,vodnjakasta vrtača
+A1.0011,hr,cenota
+A1.0011,hr,cenot
+A1.0011,hr,ujezerena vrtača
+A1.0017,en,polje
+A1.0017,en,karst polje
+A1.0017,sl,kraško polje
+A1.0017,sl,polje
+A1.0017,hr,polje
+A1.0020,en,collapse doline
+A1.0020,en,collapse sink
+A1.0020,sl,udornica
+A1.0020,sl,koliševka
+A1.0020,sl,udorna vrtača
+A1.0020,hr,kolapsna vrtača
+A1.0032,en,solution runnel
+A1.0032,hr,kanal otapanja
+A1.0034,en,pinnacle karst
+A1.0034,en,arete karst
+A1.0034,hr,arete krš
+A1.0034,hr,šiljati krš
+A1.0035,en,fenglin
+A1.0035,hr,fenglin
+A1.0043,en,blind valley
+A1.0043,sl,slepa dolina
+A1.0043,hr,slijepa dolina
+A1.0046,en,fengcong
+A1.0046,hr,fengkong
+A1.0048,en,steephead
+A1.0048,en,pocket valley
+A1.0048,sl,zatrepna dolina
+A1.0049,en,uvala
+A1.0049,sl,uvala
+A1.0050,en,rillenkarren
+A1.0050,hr,škrapa tečenja
+A1.0064,en,kamenitza
+A1.0064,en,solution pan
+A1.0064,en,opferkessel
+A1.0064,en,tinajita
+A1.0064,sl,škavnica
+A1.0064,sl,škalba
+A1.0064,hr,kamenica
+A1.0067,en,bogaz
+A1.0067,sl,kraški jarek
+A1.0067,sl,bogaz
+A1.0067,hr,bogaz
+A1.0069,en,clint
+A1.0069,hr,greda
+A1.0078,en,rinnenkarren
+A1.0078,hr,škrapa otapanja
+A1.0079,en,spitzkarren
+A1.0079,sl,nožasta škraplja
+A1.0079,hr,vršna škrapa
+A1.0085,en,karst bridge
+A1.0085,hr,krški most
+A1.0087,en,karst margin plain
+A1.0087,en,karstrandebene
+A1.0087,sl,robni ravnik
+A1.0087,hr,rubna krška ravnica
+A1.0088,en,karst plain
+A1.0088,sl,kraški ravnik
+A1.0088,hr,krška ravnica
+A1.0089,en,karst valley
+A1.0089,hr,krška dolina
+A1.0095,en,solution pipe
+A1.0095,hr,cijev otapanja
+A1.0097,en,turlough
+A1.0097,sl,turlough
+A1.0172,en,kluftkarren
+A1.0172,sl,poklinasta škraplja
+A1.0172,sl,strukturna škraplja
+A2.0001,en,bedding-plane cave
+A2.0001,sl,lezična jama
+A2.0002,en,cave
+A2.0002,sl,jama
+A2.0002,hr,špilja
+A2.0002,hr,jama
+A2.0005,en,pothole
+A2.0005,en,abime
+A2.0005,sl,brezno
+A2.0005,hr,bezdan
+A2.0005,hr,jama
+A2.0006,en,speleothem
+A2.0006,sl,speleotem
+A2.0006,sl,sigova tvorba
+A2.0006,hr,špiljska tvorba
+A2.0009,en,sea cave
+A2.0009,en,littoral cave
+A2.0009,sl,abrazijska jama
+A2.0009,sl,morska jama
+A2.0009,hr,abrazijska pećina
+A2.0009,hr,garma
+A2.0010,en,flank margin cave
+A2.0010,hr,bočno-rubna špilja
+A2.0021,en,cave system
+A2.0021,hr,špiljski sustav
+A2.0023,en,soda straw
+A2.0023,en,straw stalactite
+A2.0023,sl,cevčica
+A2.0023,hr,slamka
+A2.0024,en,helictite
+A2.0024,en,eccentric stalactite
+A2.0024,sl,ekscentrična tvorba
+A2.0024,sl,heliktit
+A2.0024,hr,heliktit
+A2.0024,hr,ekscentrik
+A2.0025,en,cave pearl
+A2.0025,sl,jamski biser
+A2.0025,hr,špiljski biser
+A2.0026,en,stalactite
+A2.0026,sl,stalaktit
+A2.0026,hr,stalaktit
+A2.0029,en,stalagmite
+A2.0029,sl,stalagmit
+A2.0029,hr,stalagmit
+A2.0030,en,static cave
+A2.0030,sl,statična jama
+A2.0030,sl,klimostatična jama
+A2.0037,en,moonmilk
+A2.0037,en,moon milk
+A2.0037,sl,jamsko mleko
+A2.0037,sl,gorsko mleko
+A2.0037,hr,špiljsko mlijeko
+A2.0038,en,cave passage
+A2.0038,sl,jamski rov
+A2.0039,en,unroofed cave
+A2.0039,sl,brezstropa jama
+A2.0039,sl,jama brez stropa
+A2.0040,en,active cave
+A2.0040,hr,aktivna špilja
+A2.0044,en,cave coral
+A2.0044,hr,špiljski koralj
+A2.0046,en,column
+A2.0046,en,pillar
+A2.0046,sl,kapniški steber
+A2.0046,hr,stup
+A2.0047,en,curtain
+A2.0047,en,drapery
+A2.0047,sl,sigova zavesa
+A2.0047,hr,špiljska draperija
+A2.0047,hr,zavjesa
+A2.0047,hr,draperija
+A2.0051,en,dry cave
+A2.0051,en,dead cave
+A2.0051,sl,mrtva jama
+A2.0051,sl,suha jama
+A2.0051,hr,mrtva špilja
+A2.0051,hr,suha špilja
+A2.0053,en,fault cave
+A2.0053,hr,rasjedna špilja
+A2.0055,en,gypsum flower
+A2.0055,en,cave flower
+A2.0055,en,oulopholite
+A2.0055,hr,špiljski cvijet
+A2.0057,en,ice cave
+A2.0057,sl,ledena jama
+A2.0057,sl,ledenica
+A2.0057,hr,ledenica
+A2.0060,en,live cave
+A2.0060,hr,živa špilja
+A2.0062,en,outflow cave
+A2.0062,en,effluent cave
+A2.0062,sl,izvirna jama
+A2.0062,hr,istjecana špilja
+A2.0062,hr,izvorišna špilja
+A2.0067,en,show cave
+A2.0067,sl,turistična jama
+A2.0068,en,siphon
+A2.0068,sl,sifon
+A2.0068,hr,sifon
+A2.0069,en,speleogen
+A2.0069,sl,speleogen
+A2.0069,hr,speleogen
+A2.0071,en,through cave
+A2.0071,en,natural tunnel
+A2.0071,sl,tunelska jama
+A2.0071,hr,prirodni tunel
+A2.0071,hr,protočna špilja
+A2.0074,en,vermiculation
+A2.0074,sl,črvičaste tvorbe
+A2.0082,en,boxwork
+A2.0082,hr,saće
+A2.0083,en,calcite bubble
+A2.0083,sl,kalcitni mehur
+A2.0083,hr,špiljski mjehurić
+A2.0097,en,conulite
+A2.0097,hr,konulit
+A2.0100,en,crystal cave
+A2.0100,sl,kristalna jama
+A2.0100,hr,kristalna špilja
+A2.0104,en,fissure cave
+A2.0104,hr,pukotinska špilja
+A2.0106,en,foiba
+A2.0106,hr,fojba
+A2.0111,en,heligmite
+A2.0111,hr,heligmit
+A2.0112,en,inflow cave
+A2.0112,en,influent cave
+A2.0112,sl,ponorna jama
+A2.0112,hr,utična špilja
+A2.0118,en,mud stalagmite
+A2.0118,hr,muljni stalagmit
+A2.0125,en,rock shelter
+A2.0125,sl,abri
+A2.0125,sl,spodmol
+A2.0125,hr,zaklon
+A2.0125,hr,kameno sklonište
+A3.0001,en,estavelle
+A3.0001,sl,estavela
+A3.0001,hr,ponor-rigalo
+A3.0001,hr,estavela
+A3.0004,en,karst spring
+A3.0004,sl,kraški izvir
+A3.0004,hr,krški izvor
+A3.0005,en,swallow hole
+A3.0005,en,ponor
+A3.0005,en,stream sink
+A3.0005,en,swallet
+A3.0005,sl,požiralnik
+A3.0005,sl,ponor
+A3.0005,sl,ponorno brezno
+A3.0005,sl,požiralno brezno
+A3.0005,hr,ponor
+A3.0005,hr,ždrijelo
+A3.0006,en,resurgence
+A3.0006,hr,resurgencija
+A3.0007,en,exsurgence
+A3.0007,hr,eksurgencija
+A3.0011,en,karst water
+A3.0011,sl,kraška voda
+A3.0013,en,cave spring
+A3.0013,sl,jamski izvir
+A3.0013,hr,špiljski izvor
+A3.0016,en,vauclusian spring
+A3.0016,sl,vaukluški izvir
+A3.0023,en,karst lake
+A3.0023,sl,kraško jezero
+A3.0026,en,lost river
+A3.0026,en,sinking creek
+A3.0026,sl,ponikalnica
+A3.0026,sl,ponornica
+A3.0026,hr,ponornica
+A3.0029,en,rimstone pool
+A3.0029,sl,sigova ponvica
+A3.0029,hr,obodno jezerce
+A3.0029,hr,sigasti bazen
+A3.0033,en,submarine spring
+A3.0033,sl,brojnica
+A3.0033,sl,vrulja
+A3.0033,sl,podmorski izvor
+A3.0033,hr,vrulja
+A3.0034,en,subterranean river
+A3.0034,sl,podzemeljska reka
+B0.0005,en,dolomitization
+B0.0005,hr,dolomitizacija
+B1.0003,en,cave roof collapse
+B1.0003,sl,udor stropa
+B1.0003,sl,jamski udor
+B1.0004,en,cave breakdown
+B1.0004,sl,jamski podor
+B2.0001,en,suffosion
+B2.0001,sl,sufozija
+B2.0001,hr,sufozija
+B2.0011,en,mischungskorrosion
+B2.0011,sl,korozija mešanice
+B4.0001,en,karstification
+B4.0001,sl,zakrasevanje
+B4.0001,sl,karstifikacija
+B4.0001,hr,okršavanje
+B4.0002,en,speleogenesis
+B4.0002,sl,speleogeneza
+B4.0002,hr,speleogeneza
+C1.0003,en,contact karst
+C1.0003,sl,kontaktni kras
+C1.0003,sl,stični kras
+C1.0003,hr,dodirni krš
+C1.0004,en,endokarst
+C1.0004,sl,podzemski kras
+C1.0004,sl,endokras
+C1.0004,sl,podzemeljski kras
+C1.0004,hr,endokrš
+C1.0005,en,epikarst
+C1.0005,en,subcutaneous zone
+C1.0005,sl,epikras
+C1.0005,hr,epikrš
+C1.0007,en,fluviokarst
+C1.0007,sl,fluviokras
+C1.0007,hr,riječni krš
+C1.0007,hr,fluviokrš
+C1.0009,en,karst
+C1.0009,sl,kras
+C1.0009,hr,krš
+C1.0016,en,hydrothermal karst
+C1.0016,sl,hidrotermalni kras
+C1.0018,en,exokarst
+C1.0018,sl,površinski kras
+C1.0018,sl,eksokras
+C1.0018,hr,egzokrš
+C1.0020,en,pseudokarst
+C1.0020,sl,psevdokras
+C1.0020,hr,pseudokrš
+C1.0021,en,thermokarst
+C1.0021,sl,termokras
+C1.0022,en,holokarst
+C1.0022,sl,holokras
+C1.0022,hr,pravi krš
+C1.0026,en,phreatic zone
+C1.0026,sl,nasičena cona
+C1.0026,sl,freatična cona
+C1.0026,sl,prežeta cona
+C1.0026,hr,freatska zona
+C1.0027,en,palaeokarst
+C1.0027,en,paleokarst
+C1.0027,en,fossil karst
+C1.0027,sl,fosilni kras
+C1.0027,sl,paleokras
+C1.0027,hr,paleokrš
+C1.0033,en,epiphreatic zone
+C1.0033,sl,epifreatično območje
+C1.0033,sl,epifreatična cona
+C1.0033,sl,občasno zalita cona
+C1.0033,hr,epifreatik
+C1.0034,en,bare karst
+C1.0034,en,naked karst
+C1.0034,en,denuded karst
+C1.0034,sl,goli kras
+C1.0034,hr,goli krš
+C1.0035,en,polygonal karst
+C1.0035,hr,poligonalni krš
+C1.0036,en,relict karst
+C1.0036,hr,reliktni krš
+C1.0038,en,subjacent karst
+C1.0038,sl,prikriti kras
+C1.0039,en,syngenetic karst
+C1.0039,hr,singenetski krš
+C1.0040,en,tower karst
+C1.0040,en,turmkarst
+C1.0040,sl,stolpasti kras
+C1.0040,hr,krš s tornjevima
+C1.0041,en,vadose zone
+C1.0041,sl,vadozna cona
+C1.0042,en,buried karst
+C1.0042,hr,prekriveni krš
+C1.0043,en,cockpit karst
+C1.0043,hr,kokpit krš
+C1.0044,en,cone karst
+C1.0044,sl,kopasti kras
+C1.0044,sl,stožčasti kras
+C1.0044,sl,stogasti kras
+C1.0044,hr,konusni krš
+C1.0044,hr,stožasti krš
+C1.0045,en,covered karst
+C1.0045,sl,pokriti kras
+C1.0045,hr,pokriveni krš
+C1.0046,en,crevice karst
+C1.0046,hr,pukotinski krš
+C1.0047,en,exhumed karst
+C1.0047,sl,ekshumirani kras
+C1.0047,sl,razkriti kras
+C1.0047,hr,ekshumirani krš
+C1.0048,en,glaciokarst
+C1.0048,sl,glaciokras
+C1.0048,sl,ledeniški kras
+C1.0048,hr,glaciokrš
+C1.0049,en,karst barre
+C1.0049,sl,zajezeni kras
+C1.0052,en,merokarst
+C1.0052,sl,merokras
+C1.0052,hr,merokrš
+C1.0052,hr,polukrš
+C1.0053,en,microkarst
+C1.0053,hr,mikrokrš
+C1.0054,en,zone of aeration
+C1.0054,sl,neprežeta cona
+C1.0054,sl,aeracijska cona
+D1.0001,en,aragonite
+D1.0001,sl,aragonit
+D1.0001,hr,aragonit
+D1.0005,en,flowstone
+D1.0005,sl,siga
+D1.0005,hr,siga
+D1.0013,en,halocline
+D1.0013,sl,haloklinala
+D1.0015,en,cave cotton
+D1.0015,hr,špiljski pamuk
+D1.0020,en,travertine
+D1.0020,hr,travertin
+D1.0045,en,dripstone
+D1.0045,sl,kapnik
+D1.0045,sl,kapniška tvorba
+D1.0049,en,natural bridge
+D1.0049,sl,naravni most
+D1.0049,hr,prirodni most
+D1.0050,en,percolation water
+D1.0050,sl,prenikajoča voda
+D1.0050,sl,pronicajoča voda
+D1.0051,en,phreatic water
+D1.0051,sl,freatična voda
+D1.0051,hr,freatska voda
+D1.0063,en,calcite
+D1.0063,sl,kalcit
+D1.0063,hr,kalcit
+D1.0072,en,limestone pavement
+D1.0072,sl,lašt
+D1.0072,hr,ljut
+D1.0072,hr,škrapar
+D1.0078,en,rimstone dam
+D1.0078,en,rimstone barrier
+D1.0078,en,gour
+D1.0078,hr,obodna pregrada
+D3.0002,en,secondary porosity
+D3.0002,sl,sekundarna poroznost
+E2.0010,en,biospeleology
+E2.0010,sl,biospeleologija
+E2.0010,hr,biospeleologija
+E2.0013,en,speleology
+E2.0013,sl,speleologija
+E2.0013,sl,jamoslovje
+E2.0013,hr,speleologija

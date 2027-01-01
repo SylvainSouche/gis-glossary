@@ -1165,6 +1165,58 @@ def load_ekilex(db, source, name, address, subject):
     return attached, own, unlinked
 
 
+TERMFRAME = ROOT / "published" / "termframe-karst" / "terms.csv"
+# TermFrame concepts whose English name means something else in the glossary, found by reading the 33 concepts with a
+# candidate link (2027-01-01): a tool, a hole in a river bed, parts of a building. SAME names the entry to join.
+TERMFRAME_OTHER = {"A1.0003", "A2.0005", "A2.0046", "A2.0047"}
+TERMFRAME_SAME = {"A2.0068": ("termcat", "geografia-fisica/1580"), "D1.0050": ("snorre", "3914")}
+
+
+def load_termframe(db):
+    """Load the karst terms chosen from TermFrame (en, sl, hr) and link each concept to one of ours, or start one.
+
+    Among concepts with the same English name, one whose Slovenian or Croatian name agrees comes first.
+    """
+    db.execute("INSERT INTO source VALUES (?,?,?,?,?)", (
+        "termframe-karst", "TermFrame: Terms, definitions and semantic annotations for karstology, CLARIN.SI, 2021",
+        "http://hdl.handle.net/11356/1463", "CC BY 4.0; credit the authors and state changes", "2026-12-31"))
+    names, by_english, size = defaultdict(lambda: defaultdict(set)), defaultdict(set), defaultdict(int)
+    for concept, language, text, normalized in db.execute(
+            "SELECT ce.concept_id, t.language, t.text, t.normalized FROM term t"
+            " JOIN concept_entry ce ON ce.entry_id = t.entry_id"
+            " WHERE t.term_type = 'term' AND t.language IN ('en', 'sl', 'hr')"):
+        size[concept] += 1
+        if language == "en":
+            by_english[normalized].add(concept)
+        else:
+            names[language][concept].add(text)
+    entries = defaultdict(lambda: defaultdict(list))
+    for row in read(TERMFRAME):
+        entries[row["key"]][row["language"]].append(row["text"])
+    attached = 0
+    for key, terms in entries.items():
+        entry = db.execute("INSERT INTO entry (source_id, source_key, subject) VALUES (?,?,?)",
+                           ("termframe-karst", key, "karstology")).lastrowid
+        db.executemany("INSERT INTO term (entry_id, language, text, normalized) VALUES (?,?,?,?)",
+                       [(entry, language, text, normalize(text)) for language in terms for text in terms[language]])
+        choices = [(not any(names[language][concept] and alike(terms[language], names[language][concept])
+                            for language in ("sl", "hr")), position, -size[concept], concept)
+                   for position, text in enumerate(terms["en"]) for concept in by_english[normalize(text)]]
+        if key in TERMFRAME_SAME:
+            concept = db.execute("SELECT ce.concept_id FROM concept_entry ce JOIN entry e ON e.id = ce.entry_id"
+                                 " WHERE e.source_id = ? AND e.source_key = ?", TERMFRAME_SAME[key]).fetchone()[0]
+            attached += 1
+        elif choices and key not in TERMFRAME_OTHER:
+            concept = min(choices)[-1]
+            attached += 1
+        else:
+            concept = db.execute("INSERT INTO concept (label, ambiguous) VALUES (?,?)",
+                                 (terms["en"][0], int(bool(choices)))).lastrowid
+        db.execute("INSERT INTO concept_entry (concept_id, entry_id, method) VALUES (?,?,'english-exact')",
+                   (concept, entry))
+    return attached, len(entries) - attached
+
+
 GEOERA = ROOT / "published" / "geoera-keywords"
 # Thesaurus ids, decided by reading (2026-12-30). SAME: the declared match is the same thing under another English
 # name (opencast, open pit mining). BY_MATCH: the match fits better than the concept with the same name.
@@ -1277,7 +1329,7 @@ def mark_homonyms(db):
 
     An entry of CHECKED_SENSES that can be compared with the other sources of its concept in two or
     more languages, and agrees in none, is probably another sense: canopy, of a roof or of a forest.
-    GeoERA and the Estonian termbases are left out: their links were checked by hand when loading, and they often word
+    GeoERA, the Estonian termbases and TermFrame are left out: their links were checked by hand when loading, and they often word
     the same thing a little differently.
     """
     concepts = defaultdict(lambda: defaultdict(lambda: defaultdict(set)))
@@ -1285,7 +1337,8 @@ def mark_homonyms(db):
             "SELECT ce.concept_id, e.id, e.source_id, t.language, t.normalized FROM concept_entry ce"
             " JOIN entry e ON e.id = ce.entry_id JOIN term t ON t.entry_id = e.id"
             " WHERE t.language != 'en' AND t.term_type != 'search'"
-            " AND e.source_id NOT IN ('geoera-keywords', 'geoinformaatika-et', 'kaugseire-et')"):
+            " AND e.source_id NOT IN ('geoera-keywords', 'geoinformaatika-et', 'kaugseire-et',"
+            " 'termframe-karst')"):
         concepts[concept][(source, entry)][language].add(text)
     marked = set()
     for concept, entries in concepts.items():
@@ -1354,6 +1407,7 @@ def main():
     print("geoera-keywords: attached, own concepts, left in the file", load_geoera(db))
     for source in EKILEX:
         print(source[0], "attached, own concepts, unlinked", load_ekilex(db, *source))
+    print("termframe-karst: attached, own concepts", load_termframe(db))
     loaded = load_arnastofnun(db)
     print("icelandic pivot: links, concepts, ambiguous", link_icelandic_pivot(db, loaded))
     print("same English, no other name in common", mark_homonyms(db))
