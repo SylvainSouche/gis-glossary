@@ -1167,7 +1167,10 @@ def load_ekilex(db, source, name, address, subject):
                 for position, text in enumerate([same] if same else english)
                 for concept in by_english[normalize(text)]]
         if same and not choices:
-            raise SystemExit(f"{source} {key}: no concept named {same}")
+            # The public copy lacks the MLGT and INT 1, and the concepts only they name: start one of our own there.
+            if MLGT.exists() and any(INT1.glob("int1_*.csv")):
+                raise SystemExit(f"{source} {key}: no concept named {same}")
+            print(f"{source} {key}: no concept named {same} in this build; starting one")
         if choices:
             concept = min(choices)[-1]
             attached += 1
