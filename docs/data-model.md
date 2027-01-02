@@ -4,11 +4,8 @@ The schema is [`schema/glossary.sql`](../schema/glossary.sql). The database is
 built by `tools/build_glossary.py` into `build/glossary.sqlite`, which is not
 versioned.
 
-**Purpose:** two uses. Assisted translation of layer descriptions and documents, where the
-target is consistent, correct technical terms, not publication-quality prose; and
-multilingual search, where an English query must find metadata written in other languages
-(a lexicon exported from `candidate_term`, tested in
-[evaluations/embedding-tests.md](evaluations/embedding-tests.md)).
+**Purpose:** consistent, correct technical terms in every language, each with its source. Programs read them from
+the view `candidate_term`. [gis-glossary-embed](https://github.com/SylvainSouche/gis-glossary-embed) exports a search lexicon from it.
 
 ## Principles
 
@@ -20,7 +17,7 @@ multilingual search, where an English query must find metadata written in other 
 4. **GUI labels are not terminology.** They are copied exactly, per application
    version, and never chosen.
 5. **No definitions from restricted sources.** `sense_note` is written by this project. Definitions from
-   openly licensed sources go in `note`, with their address, and are not part of the lexicon.
+   openly licensed sources go in `note`, with their address, and are never mixed with the terms.
 
 ## Tables
 
@@ -68,12 +65,12 @@ Counts from the build of 2026-11-12.
 | GeoERA Keyword Thesaurus¹¹ | CC BY 4.0 | 1,934 | 1,934 | English name, then agreement in other languages |
 | Estonian geoinformatics termbase, Sõnaveeb¹² | CC BY 4.0 | 500 | 499 | English name, read one by one |
 | Estonian remote sensing termbase, Sõnaveeb¹² | CC BY 4.0 | 46 | 45 | English name, read one by one |
-| ATS Lexicon, Antarctic Treaty Secretariat¹⁵ | CC BY 4.0 | 565 | 565 | English name, read one by one |
-| Vocabulaire des océans, DGLFLF and Realiter¹⁶ | Licence Ouverte 2.0 | 162 of 225 | 162 | English name, read one by one |
-| Estonian termbase of meteorology and climatology, Sõnaveeb¹⁷ | CC BY 4.0 | 3,185 of 4,937 | 3,185 | English name, single words and doubtful links read |
 | Estonian geomorphology termbase, Sõnaveeb¹² | CC BY 4.0 | 136 | 136 | English name, read one by one |
 | Estonian spatial planning termbase, Sõnaveeb¹² | CC BY 4.0 | 238 | 208 | English name, read one by one |
 | Estonian dictionary of limnology, Sõnaveeb¹⁴ | CC BY 4.0 | 2,569 | 1,627 | English name, confirmed by two other languages or read |
+| ATS Lexicon, Antarctic Treaty Secretariat¹⁵ | CC BY 4.0 | 565 | 565 | English name, read one by one |
+| Vocabulaire des océans, DGLFLF and Realiter¹⁶ | Licence Ouverte 2.0 | 162 of 225 | 162 | English name, read one by one |
+| Estonian termbase of meteorology and climatology, Sõnaveeb¹⁷ | CC BY 4.0 | 3,185 of 4,937 | 3,185 | English name, single words and doubtful links read |
 | TermFrame, karst terms¹³ | CC BY 4.0 | 138 | 138 | English name, read one by one |
 | CORINE Land Cover nomenclature (NIBIO) | NLOD 1.0 (dataset legend) | 64 | 63 | English; keyed by CLC code |
 | ISLEX (is → da nb nn sv fo fi) | CC BY-SA 4.0 | 80,489 | 910 | Icelandic |
@@ -148,6 +145,9 @@ one of our concepts, most of them TERMCAT's, and 108 started their own.
 ¹⁴ Added 2027-01-02 (`dec-add-limnoloogia-et`), in six languages. 1,112 concepts joined one of ours and 515 started
 their own. 871 candidate links were confirmed by the names in two or more other languages and sampled; the 277 others
 were read. The concepts that start their own were chosen by reading the unmatched names (`chosen.csv`): water, ice,
+shores and landforms, not biology, chemistry or general words. 942 stay in the published file. Definitions quoted from
+other works are not published.
+
 ¹⁵ Added 2027-01-02 (`dec-add-ats-lexicon`). 565 of 3,180 terms were chosen by reading the names. 258 joined one of our
 concepts and 307 started their own. Links that two other languages did not confirm were read: *dyke*, *sill*, *hummock*
 and *ice stream* named another thing and start their own (`EKILEX_OTHER`), and 24 join a concept under another name
@@ -167,13 +167,10 @@ nothing to compare join on an English name of several words and were not read on
 (`EKILEX_SKIP`): everyday words (*cover*, *rate*, *order*) that the glossary has in another sense. 18 are kept apart
 (`EKILEX_OTHER`): *spring*, the season; *shower*, of rain. 29 join a name that differs in spelling only (`EKILEX_SAME`).
 
-shores and landforms, not biology, chemistry or general words. 942 stay in the published file. Definitions quoted from
-other works are not published.
-
 ### The 34 languages
 
-Since 2026-12-16 the glossary and the search lexicon cover the 34 languages of langid-32
-(`registry/languages.csv`). Concepts with at least one lexicon term, in a local build:
+Since 2026-12-16 the glossary covers the 34 languages of langid-32
+(`registry/languages.csv`). Concepts with at least one term, in a local build:
 
 | Language | Concepts | Language | Concepts | Language | Concepts |
 |---|---:|---|---:|---|---:|
@@ -191,8 +188,7 @@ Hong Kong vocabulary has its own code, `zh-Hant-HK` (1,040 concepts, OpenStreetM
 *cable car* is 纜車 there and 大車廂纜車 in the Taiwanese file. Cantonese is not included.
 OpenStreetMap supplies almost all the Traditional terms. Terms are never converted between the two.
 
-IATE has no terms in the seven non-EU languages, and GEMET none in Japanese or Korean. None of
-these 18 languages is in the acceptance test yet. The INSPIRE regulation is loaded in Croatian and Maltese
+IATE has no terms in the seven non-EU languages, and GEMET none in Japanese or Korean. The INSPIRE regulation is loaded in Croatian and Maltese
 only; eight more languages wait for a run of `extract-inspire-reg.yml`, and it has no Irish
 version. The INSPIRE registry gives the feature type names in those eight.
 
@@ -229,23 +225,7 @@ start concepts.
 
 **Search terms** (`term_type = 'search'`) are loose associations a source offers for searching,
 such as OpenStreetMap's *ice* and *snow* for *glacier*. They are kept but never used for linking,
-and the lexicon export leaves them out.
-
-Ambiguous concepts serve keyword search (all their terms are tried) but not concept vectors.
-
-**Keyword search across scripts** uses `tools/keywords.py`: Chinese and Japanese text is matched
-by pairs of characters, Korean compounds on their inside, Arabic without its article and vowel
-marks, Turkish ı as i, and Traditional Chinese characters as their Simplified forms. Known gaps:
-Irish initial mutations (*contae*, *gcontae*), mainland against Taiwanese words where a source gives
-only one, and short inflected words (*река*, *реки*).
-
-## How a translation uses it
-
-1. Route each segment: only source-language text goes to the model.
-2. Protect code, file names and icon names.
-3. Match GUI labels against `gui_label` and copy them exactly.
-4. Find concepts in the segment and supply their target terms to the model.
-5. Restore protected text and check that it all survived.
+and an export should leave them out.
 
 ## GUI label sources
 

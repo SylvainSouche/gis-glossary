@@ -1,15 +1,15 @@
-# Licensing of the glossary and its search lexicon
+# Licensing of the glossary
 
-What has to be true before the glossary, or the search lexicon exported from it, ships in
-another product: the QGIS semantic plugin search (MIT) plans to use it to enrich its static
-model, and a Hugging Face dataset is planned.
+What has to be true before the glossary, or a lexicon exported from it, ships in another product. The QGIS
+semantic plugin search (MIT) plans to use one through [gis-glossary-embed](https://github.com/SylvainSouche/gis-glossary-embed), and a Hugging Face
+dataset is planned.
 
 Project policy (`dec-glossary-vs-corpus-licensing`) holds that term equivalents with their
 sense are not a derived work of a source. That is enough for research builds; for a
 distributed product, sources with no stated licence still need confirmation from their
 holder.
 
-## Sources in the search lexicon
+## Sources in an exported lexicon
 
 State on 2026-11-12, except where a row gives a later date. Rows are lexicon rows (terms per concept and language, abbreviations
 excluded).
@@ -69,9 +69,8 @@ Not in the lexicon: QGIS GUI labels (GPL-2.0), Geonorge application strings (MIT
 - **Credits.** A release carries one attribution file naming Standard Norge, the EU (IATE),
   the Árni Magnússon Institute (with the dictionary handles), LÍSA and any source confirmed later.
 - **Unconfirmed sources.** A release can be built without MLGT and the Geonorge code
-  lists. Each `source_id` is kept per row, so filtering is a one-line change. In the
-  acceptance test most of the gain on Norwegian themes came from the keyword part and the
-  Geonorge code lists, so confirming Kartverket matters most for search.
+  lists. Each `source_id` is kept per row, so filtering is a one-line change. The
+  Geonorge code lists bring most of the gain in Norwegian search, so confirming Kartverket matters most.
 - **SNORRE release.** Språkbanken also publishes a 2018 XML export (sbr-48) under CC0 with
   Bokmål, Nynorsk and English only. Switching to it would remove the credit obligation for
   those languages but lose French and German.

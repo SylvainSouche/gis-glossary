@@ -26,7 +26,7 @@ Only term pairs: the Icelandic headword, its synonyms and the English equivalent
 pairs from the Icelandic–English edition, with no definitions or other text. In the glossary
 they give Icelandic terms to GIS concepts and act as the bridge from English to the
 Árni Magnússon Institute dictionaries (Danish, Norwegian, Swedish, French, Polish). In the
-[search acceptance test](../../docs/evaluations/embedding-tests.md), English searches found
+[search acceptance test](https://github.com/SylvainSouche/gis-glossary-embed/blob/main/docs/evaluations/embedding-tests.md), English searches found
 Icelandic metadata records only when these terms were included.
 
 ## Licence

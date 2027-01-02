@@ -137,6 +137,12 @@
     "status": "recorded",
     "type": "dec"
   },
+  "dec-add-ats-lexicon": {
+    "active": true,
+    "id": "0f87-6b38-f32e-a2bf",
+    "status": "recorded",
+    "type": "dec"
+  },
   "dec-add-cauvin-cfc-glossaries": {
     "active": true,
     "id": "0f87-6b34-fa53-f999",
@@ -197,9 +203,21 @@
     "status": "recorded",
     "type": "dec"
   },
+  "dec-add-meteoroloogia-et": {
+    "active": true,
+    "id": "0f87-6b39-01a6-7aee",
+    "status": "recorded",
+    "type": "dec"
+  },
   "dec-add-norwegian-landslide-terms": {
     "active": true,
     "id": "0f87-6b32-225a-5adb",
+    "status": "recorded",
+    "type": "dec"
+  },
+  "dec-add-oceans-vocabulary": {
+    "active": true,
+    "id": "0f87-6b38-f862-8706",
     "status": "recorded",
     "type": "dec"
   },
@@ -344,6 +362,12 @@
   "dec-split-chinese-variants": {
     "active": true,
     "id": "0f87-6b2c-f276-034f",
+    "status": "recorded",
+    "type": "dec"
+  },
+  "dec-split-embed": {
+    "active": true,
+    "id": "0f87-6b39-0738-59ae",
     "status": "recorded",
     "type": "dec"
   },

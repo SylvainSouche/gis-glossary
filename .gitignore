@@ -1,26 +1,15 @@
 cache/
 build/
-output/
-.ollama-models/
 *.sqlite
 __pycache__/
 .DS_Store
 sources/restricted/
-
-tests/acceptance/lexicon.tsv.xz
-tests/acceptance/records.json
-tests/acceptance/acceptance.md
-tests/acceptance/acceptance.log
 
 # IATE export (18 MB): download it from https://iate.europa.eu/download-iate; see sources/open/iate/ATTRIBUTION.md
 sources/open/iate/IATE_export.tbx.xz
 
 # INT 1 rows held back until the licence is clear (see published/int1/README.md)
 published/int1/int1_*.csv
-tests/acceptance/lexicon_*.tsv.xz
-tests/acceptance/parallel*.md
-tests/acceptance/parallel*.json
-tests/acceptance/parallel*.log
 
 # ISO/TC 211 MLGT extract held back until ISO confirms the reuse terms (see published/iso-mlgt/README.md)
 published/iso-mlgt/mlgt_terms.csv
