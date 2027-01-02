@@ -68,6 +68,9 @@ Counts from the build of 2026-11-12.
 | GeoERA Keyword Thesaurus¹¹ | CC BY 4.0 | 1,934 | 1,934 | English name, then agreement in other languages |
 | Estonian geoinformatics termbase, Sõnaveeb¹² | CC BY 4.0 | 500 | 499 | English name, read one by one |
 | Estonian remote sensing termbase, Sõnaveeb¹² | CC BY 4.0 | 46 | 45 | English name, read one by one |
+| ATS Lexicon, Antarctic Treaty Secretariat¹⁵ | CC BY 4.0 | 565 | 565 | English name, read one by one |
+| Vocabulaire des océans, DGLFLF and Realiter¹⁶ | Licence Ouverte 2.0 | 162 of 225 | 162 | English name, read one by one |
+| Estonian termbase of meteorology and climatology, Sõnaveeb¹⁷ | CC BY 4.0 | 3,185 of 4,937 | 3,185 | English name, single words and doubtful links read |
 | Estonian geomorphology termbase, Sõnaveeb¹² | CC BY 4.0 | 136 | 136 | English name, read one by one |
 | Estonian spatial planning termbase, Sõnaveeb¹² | CC BY 4.0 | 238 | 208 | English name, read one by one |
 | Estonian dictionary of limnology, Sõnaveeb¹⁴ | CC BY 4.0 | 2,569 | 1,627 | English name, confirmed by two other languages or read |
@@ -145,6 +148,25 @@ one of our concepts, most of them TERMCAT's, and 108 started their own.
 ¹⁴ Added 2027-01-02 (`dec-add-limnoloogia-et`), in six languages. 1,112 concepts joined one of ours and 515 started
 their own. 871 candidate links were confirmed by the names in two or more other languages and sampled; the 277 others
 were read. The concepts that start their own were chosen by reading the unmatched names (`chosen.csv`): water, ice,
+¹⁵ Added 2027-01-02 (`dec-add-ats-lexicon`). 565 of 3,180 terms were chosen by reading the names. 258 joined one of our
+concepts and 307 started their own. Links that two other languages did not confirm were read: *dyke*, *sill*, *hummock*
+and *ice stream* named another thing and start their own (`EKILEX_OTHER`), and 24 join a concept under another name
+(`EKILEX_SAME`). 180 names were dropped as wrong, most of them Russian: a wave *crest* translated as a cross. The
+Russian names are the weakest of the four and deserve a specialist's review.
+
+¹⁶ Added 2027-01-02 (`dec-add-oceans-vocabulary`). 103 of the 225 concepts joined one of ours and 59 started their own; 63
+stay in the published file, mostly fishing. Eight that share a name with another thing are kept apart (`EKILEX_OTHER`):
+*stock* and *survey* of fish, *box*, *gear*, *discharge*. 76 names were dropped. Galician, which the glossary does not
+cover, stays in the published file.
+
+¹⁷ Added 2027-01-02 (`dec-add-meteoroloogia-et`), in Estonian, English and Russian. 1,607 concepts joined one of ours and
+1,578 started their own, chosen by reading the unmatched names (`chosen.csv`). 1,532 stay in the published file: 726 have
+no English name, and others are local winds, instruments of one maker, units and general physics. The links that the
+Estonian or Russian names contradict, that rest on a single word, or that go through a synonym were read; the others with
+nothing to compare join on an English name of several words and were not read one by one. 220 concepts are not loaded
+(`EKILEX_SKIP`): everyday words (*cover*, *rate*, *order*) that the glossary has in another sense. 18 are kept apart
+(`EKILEX_OTHER`): *spring*, the season; *shower*, of rain. 29 join a name that differs in spelling only (`EKILEX_SAME`).
+
 shores and landforms, not biology, chemistry or general words. 942 stay in the published file. Definitions quoted from
 other works are not published.
 

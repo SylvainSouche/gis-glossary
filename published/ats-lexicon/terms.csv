@@ -1,0 +1,2147 @@
+key,language,text,type,status,original
+6,en,Antarctic Conservation Biogeographic Region,term,preferred,Antarctic Conservation Biogeographic Region (ACBR)
+6,es,Región Biogeográfica de Conservación de la Antártida,term,preferred,Región Biogeográfica de Conservación de la Antártida (RBCA)
+6,fr,Régions de conservation biogéographiques de l'Antarctique,term,preferred,Régions de conservation biogéographiques de l’Antarctique (RCBA)
+6,ru,Заповедные биогеографические регионы Антарктики,term,preferred,Заповедные биогеографические регионы Антарктики (ЗБРА)
+8,en,antarctic polar circle,term,preferred,Antarctic polar circle
+8,es,círculo polar antártico,term,preferred,Círculo polar antártico
+8,fr,cercle polaire antarctique,term,preferred,
+8,ru,антарктический полярный круг,term,preferred,Антарктический полярный круг
+9,en,Antarctic Specially Managed Area,term,preferred,Antarctic Specially Managed Area (ASMA)
+9,es,Zona Antártica Especialmente Administrada,term,preferred,Zona Antártica Especialmente Administrada (ZAEA)
+9,fr,Zone gérée spéciale de l'Antarctique,term,preferred,Zone gérée spéciale de l’Antarctique (ZGSA)
+9,ru,Особо управляемый район Антарктики,term,preferred,Особо управляемый район Антарктики(ОУРА)
+29,en,climate change,term,preferred,Climate change
+29,es,cambio climático,term,preferred,Cambio climático
+29,fr,changement climatique,term,preferred,
+29,ru,изменения климата,term,preferred,
+36,en,Comprehensive Environmental Evaluation,term,preferred,Comprehensive Environmental Evaluation (CEE)
+36,es,Evaluación Medioambiental Global,term,preferred,Evaluación Medioambiental Global (EMG)
+36,fr,évaluation globale d'impact sur l'environnement,term,preferred,Évaluation globale d’impact sur l’environnement (EGIE)
+36,ru,всесторонняя оценка окружающей среды,term,preferred,Всесторонняя оценка окружающей среды (ВООС)
+109,en,Marine Protected Area,term,preferred,Marine Protected Area (MPA)
+109,es,Área Marina Protegida,term,preferred,Área Marina Protegida (AMP)
+109,fr,aire marine protégée,term,preferred,Aire marine protégée (AMP)
+109,ru,морской охраняемый район,term,preferred,Морской охраняемый район (MOP)
+195,en,topography,term,preferred,Topography
+195,es,topografía,term,preferred,Topografía
+195,fr,topographie,term,preferred,Topographie
+195,ru,топография,term,preferred,Топография
+263,en,accuracy,term,preferred,Accuracy
+263,es,exactitud,term,preferred,Exactitud
+263,fr,exactitude,term,preferred,
+263,ru,точность,term,preferred,
+270,en,adamellite,term,preferred,
+270,es,adamelita,term,preferred,
+270,fr,adamellite,term,preferred,
+270,ru,адамеллит,term,preferred,
+278,en,Admiralty chart,term,preferred,
+278,es,carta de navegación del Almirantazgo,term,preferred,
+278,fr,carte de l'Amirauté,term,preferred,carte de l’Amirauté
+288,en,aerial and boat surveying,term,preferred,Aerial and boat surveying
+288,es,levantamiento aéreo y en lancha,term,preferred,Levantamiento aéreo y en lancha
+288,fr,levés marins et aériens,term,preferred,
+288,ru,аэросъемка и съемка с судна,term,preferred,
+304,en,airfield,term,preferred,
+304,es,aeródromo,term,preferred,
+304,fr,aérodrome,term,preferred,
+304,ru,аэродром,term,preferred,
+305,en,airgun array,term,preferred,
+305,es,batería de pistolas de aire comprimido,term,preferred,
+305,fr,batterie de canons à air,term,preferred,
+305,ru,система пневмопушек,term,preferred,
+306,en,Airy wave,term,preferred,
+306,es,onda de Airy,term,preferred,
+306,fr,houle d'Airy,term,preferred,houle d’Airy
+309,en,albite,term,preferred,
+309,es,albita,term,preferred,
+309,fr,albite,term,preferred,
+309,ru,альбит,term,preferred,
+323,en,alluvial fan,term,preferred,
+323,es,abanico aluvial,term,preferred,
+323,fr,cône alluvial,term,preferred,cône alluvial|cône de déjection
+323,fr,cône de déjection,term,unknown,cône alluvial|cône de déjection
+323,ru,аллювиальные конусы,term,preferred,
+324,en,alluvium,term,preferred,
+324,es,aluvión,term,preferred,aluvión|tierra de aluvión|depósitos aluviales
+324,es,tierra de aluvión,term,unknown,aluvión|tierra de aluvión|depósitos aluviales
+324,es,depósitos aluviales,term,unknown,aluvión|tierra de aluvión|depósitos aluviales
+324,fr,alluvion,term,preferred,
+324,ru,аллювий,term,preferred,
+337,en,anchorage,term,preferred,
+337,es,rada,term,preferred,
+337,fr,ancrage,term,preferred,
+337,ru,якорная стоянка,term,preferred,
+345,en,andesitic lava,term,preferred,
+345,es,lava andesítica,term,preferred,
+345,fr,lave andésitique,term,preferred,
+345,ru,андезитовая лава,term,preferred,
+346,en,andesitic tuff,term,preferred,
+346,es,toba andesítica,term,preferred,
+346,fr,tuf andésitique,term,preferred,
+346,ru,андезитовый туф,term,preferred,
+361,en,Antarctic Digital Database,term,preferred,
+361,es,Base de Datos Digitales sobre la Antártida,term,preferred,
+361,fr,Base de données numériques sur l'Antarctique,term,preferred,Base de données numériques sur l’Antarctique
+361,ru,Цифровая база данных по Антарктике,term,preferred,
+390,en,Antarctic Specially Protected Area,term,preferred,Antarctic Specially Protected Area (ASPA)
+390,es,Zona Antártica Especialmente Protegida,term,preferred,Zona Antártica Especialmente Protegida (ZAEP)
+390,fr,Zone spécialement protégée de l'Antarctique,term,preferred,Zone spécialement protégée de l’Antarctique (ZSPA)
+390,ru,Особо охраняемый район Антарктики,term,preferred,Особо охраняемый район Антарктики(ООРА)
+405,en,anthropogenic pollutant,term,preferred,
+405,es,contaminante antropógeno,term,preferred,
+405,fr,polluant d'origine anthropique,term,preferred,polluant d’origine anthropique
+406,en,anticline,term,preferred,
+406,es,anticlinal,term,preferred,
+406,fr,anticlinal,term,preferred,
+411,en,apparent wave height,term,preferred,Apparent wave height
+411,es,altura de ola aparente,term,preferred,
+411,fr,hauteur apparente de vague,term,preferred,
+411,ru,видимая высота волны,term,preferred,
+420,en,archaean complex,term,preferred,Archaean complex
+420,es,complejo arqueano,term,preferred,
+420,fr,complexe archéen,term,preferred,
+420,ru,архейские комплексы,term,preferred,
+433,en,arkosic sandstone,term,preferred,
+433,es,arenisca arcósica,term,preferred,
+433,fr,arkose,term,preferred,
+433,ru,аркозовый песчаник,term,preferred,
+451,en,augen gneiss,term,preferred,
+451,es,gneis lenticular,term,preferred,
+451,fr,gneiss oeillé,term,preferred,gneiss oeillé|gneiss glanduleux
+451,fr,gneiss glanduleux,term,unknown,gneiss oeillé|gneiss glanduleux
+451,ru,очковый гнейс,term,preferred,
+452,en,augite,term,preferred,
+452,es,augita,term,preferred,
+452,fr,augite,term,preferred,
+454,en,auroral zone,term,preferred,
+454,es,zona auroral,term,preferred,
+454,fr,zone aurorale,term,preferred,
+454,ru,авроральная зона,term,preferred,
+455,en,austral summer,term,preferred,
+455,es,verano austral,term,preferred,
+455,fr,été austral,term,preferred,
+455,ru,южнополярное лето,term,preferred,
+459,en,Automatic Identification System,term,preferred,Automatic Identification System (AIS)
+459,es,Sistema de Identificación Automática,term,preferred,Sistema de Identificación Automática (SIA)
+459,fr,système d'identification automatique,term,preferred,Système d’identification automatique (SIA)
+459,ru,система автоматической идентификации,term,preferred,Система автоматической идентификации (САИ)
+461,en,Automatic Weather Stations,term,preferred,Automatic Weather Stations (AWS)
+461,es,estaciones meteorológicas automáticas,term,preferred,Estaciones meteorológicas automáticas
+461,fr,stations météorologiques automatiques,term,preferred,Stations météorologiques automatiques (SMA)
+461,ru,автоматическая метеорологическая станция,term,preferred,Автоматическая метеорологическая станция (АМС)
+465,en,average wave period,term,preferred,Average wave period
+465,es,período de ola medio,term,preferred,
+465,fr,période moyenne des vagues,term,preferred,
+465,ru,средний период волны,term,preferred,
+474,en,background atmosphere,term,preferred,
+474,es,atmósfera de fondo,term,preferred,
+474,fr,atmosphère de fond,term,preferred,
+474,ru,фоновая атмосфера,term,preferred,
+475,en,background level,term,preferred,
+475,es,concentración de fondo,term,preferred,
+475,ru,фоновый уровень,term,preferred,
+486,en,banded metamorphic rock,term,preferred,
+486,es,roca metamórfica bandeada,term,preferred,
+486,fr,roche métamorphique rubanée,term,preferred,
+491,en,basaltic lava,term,preferred,
+491,es,lava basáltica,term,preferred,
+491,fr,lave basaltique,term,preferred,
+491,ru,базальтовая лава,term,preferred,
+492,en,basaltic tuff,term,preferred,
+492,es,toba basáltica,term,preferred,
+492,fr,tuf basaltique,term,preferred,
+492,ru,базальтовый туф,term,preferred,
+497,en,basement rock,term,preferred,
+497,es,roca de basamento,term,preferred,
+497,fr,socle rocheux,term,preferred,
+497,ru,фундаментные породы,term,preferred,
+498,en,bathymetric,term,preferred,bathymetric (Relatif à la mesure des profondeurs marines)
+498,es,batimétrico,term,preferred,
+498,fr,bathymétrique,term,preferred,
+498,ru,батиметрическая,term,preferred,Батиметрическая (Relatif à la mesure des profondeurs marines)
+499,en,bathymetric survey,term,preferred,
+499,es,levantamiento batimétrico,term,preferred,
+499,fr,levé bathymétrique,term,preferred,
+499,ru,батиметрическая съемка,term,preferred,Батиметрическая съемка
+501,en,beach gravel,term,preferred,
+501,es,grava de playa,term,preferred,
+501,ru,пляжный гравий,term,preferred,
+508,en,substratum,term,preferred,substratum|bedrock
+508,en,bedrock,term,unknown,substratum|bedrock
+508,es,substrato,term,preferred,substrato|(Geol.) roca subyacente|roca de fondo
+508,es,roca subyacente,term,unknown,substrato|(Geol.) roca subyacente|roca de fondo
+508,es,roca de fondo,term,unknown,substrato|(Geol.) roca subyacente|roca de fondo
+508,fr,substratum,term,preferred,substratum|soubassement
+508,fr,soubassement,term,unknown,substratum|soubassement
+508,ru,субстрат,term,preferred,субстрат|коренная
+508,ru,коренная,term,unknown,субстрат|коренная
+528,en,biodiversity hotspot,term,preferred,
+528,es,zona de singular biodiversidad,term,preferred,
+528,fr,zone critique de biodiversité,term,preferred,
+534,en,biological weathering form,term,preferred,
+534,es,desgaste biológico,term,preferred,
+534,fr,dégradation biologique,term,preferred,
+534,ru,биологические формы выветривания,term,preferred,Биологические формы выветривания
+540,en,black carbon,term,preferred,
+540,fr,noir de carbone,term,preferred,
+540,ru,черный углерод,term,preferred,
+543,en,blizzard,term,preferred,
+543,es,ventisca,term,preferred,
+543,fr,tempête de neige,term,preferred,tempête de neige|blizzard
+543,fr,blizzard,term,unknown,tempête de neige|blizzard
+543,ru,снежная буря,term,preferred,
+558,en,borehole,term,preferred,
+558,es,pozo de sondeo,term,preferred,
+558,fr,trou de forage,term,preferred,
+558,ru,скважина,term,preferred,
+561,en,bottom friction,term,preferred,Bottom friction
+561,es,fricción de fondo,term,preferred,
+561,fr,friction de fond,term,preferred,
+561,ru,донное трение,term,preferred,
+563,en,boulder,term,preferred,
+563,es,roca grande,term,preferred,
+563,fr,bloc,term,preferred,
+563,ru,валун,term,preferred,
+572,en,brash ice,term,preferred,
+572,es,escombro de hielo,term,preferred,
+572,fr,brash,term,preferred,brash|fragments de glace
+572,fr,fragments de glace,term,unknown,brash|fragments de glace
+575,en,breaker index,term,preferred,Breaker index
+575,es,índice de rotura,term,preferred,
+575,fr,indice de déferlement,term,preferred,
+575,ru,показатель разбивания волн,term,preferred,
+576,en,breaker zone,term,preferred,Breaker zone|surf zone
+576,en,surf zone,term,unknown,Breaker zone|surf zone
+576,es,zona de rotura,term,preferred,zona de rotura/zona de surf
+576,es,zona de surf,term,unknown,zona de rotura/zona de surf
+576,fr,zone de déferlement,term,preferred,
+576,ru,зона разбивания волн,term,preferred,зона разбивания волн|зона прибоя
+576,ru,зона прибоя,term,unknown,зона разбивания волн|зона прибоя
+577,en,breaking wave,term,preferred,Breaking wave
+577,fr,déferlante,term,preferred,
+577,ru,прибойная волна,term,preferred,
+628,en,cairn,term,preferred,
+628,es,montículo de piedras,term,preferred,montículo de piedras|mojón
+628,es,mojón,term,unknown,montículo de piedras|mojón
+628,fr,cairn,term,preferred,
+630,en,calc silicate gneiss,term,preferred,
+630,es,gneis calcosilicatado,term,preferred,
+630,fr,gneiss à silicates calciques,term,preferred,
+630,ru,гнейсы силиката кальция,term,preferred,
+633,en,Callippic cycle,term,preferred,
+633,es,ciclo calípico,term,preferred,
+633,fr,cycle callippique,term,preferred,
+633,ru,цикл Каллипа,term,preferred,
+637,en,calved berg,term,preferred,
+637,es,iceberg desprendido de la banca de hielo,term,preferred,
+637,fr,iceberg vêlé,term,preferred,
+637,ru,отделенный айсберг,term,preferred,
+638,en,calved ice,term,preferred,
+638,es,hielo desprendido,term,preferred,hielo desprendido (de glaciar o de iceberg)
+638,fr,glace vêlée,term,preferred,
+638,ru,отделенный лед,term,preferred,
+639,en,calving,term,preferred,
+639,fr,vêlage,term,preferred,vêlage|vêlement
+639,fr,vêlement,term,unknown,vêlage|vêlement
+640,en,calving glacier,term,preferred,
+640,es,glaciar desprendente,term,preferred,
+640,fr,glacier vêlant,term,preferred,
+680,en,chalcopyrite,term,preferred,
+680,es,calcopirita,term,preferred,chalcopirita
+680,fr,chalcopyrite,term,preferred,
+680,ru,халькопирит,term,preferred,
+682,en,charnockite,term,preferred,
+682,es,charnoquita,term,preferred,
+682,fr,charnockite,term,preferred,
+682,ru,чарнокит,term,preferred,
+683,en,chart datum,term,preferred,Chart datum
+683,es,datum de carta,term,preferred,
+683,fr,zéro des cartes,term,preferred,zéro des cartes|zéro hydrographique
+683,fr,zéro hydrographique,term,unknown,zéro des cartes|zéro hydrographique
+684,en,charting,term,preferred,
+684,es,cartografía,term,preferred,
+684,fr,cartographie,term,preferred,chartographie
+684,ru,картографирование,term,preferred,
+695,en,chlorite,term,preferred,
+695,es,clorita,term,preferred,
+695,fr,chlorite,term,preferred,
+695,ru,хлорит,term,preferred,
+698,en,chondrite,term,preferred,
+698,es,condrita,term,preferred,
+698,fr,chondrite,term,preferred,
+698,ru,хондрит,term,preferred,
+707,en,cirque,term,preferred,
+707,es,circo glacial,term,preferred,
+707,fr,cirque glaciaire,term,preferred,
+707,ru,кар,term,preferred,
+721,en,cliff,term,preferred,
+721,es,acantilado,term,preferred,acantilado|farallón
+721,es,farallón,term,unknown,acantilado|farallón
+721,fr,falaise,term,preferred,
+721,ru,скала,term,preferred,
+730,en,cloud ceiling,term,preferred,
+730,es,techo de nubes,term,preferred,
+730,fr,plafond nuageux,term,preferred,
+734,en,coarse grained,term,preferred,
+734,es,de textura gruesa,term,preferred,
+734,fr,à gros grains,term,preferred,
+734,ru,крупнозернистый,term,preferred,
+736,en,coastal lake,term,preferred,
+736,es,lago costero,term,preferred,
+736,fr,lac côtier,term,preferred,
+736,ru,прибрежное озеро,term,preferred,
+745,en,cold seep,term,preferred,
+745,es,rezumadero frío,term,preferred,
+745,fr,suintement froid,term,preferred,
+745,ru,холодный источник,term,preferred,
+746,en,cold water coral reef,term,preferred,
+746,es,arrecife de coral de agua fría,term,preferred,
+746,fr,récif corallien d'eau froide,term,preferred,récif corallien d’eau froide
+746,ru,холодноводный коралловый риф,term,preferred,
+756,en,compaction,term,preferred,compaction (of soil)
+756,es,compactación,term,preferred,
+756,fr,compactage,term,preferred,
+756,ru,уплотнение почвы,term,preferred,
+764,en,compound tide,term,preferred,Compound tide
+764,es,marea compuesta,term,preferred,
+764,fr,marée composée,term,preferred,
+764,ru,сложный прилив,term,preferred,
+780,en,continent,term,preferred,
+780,es,continente,term,preferred,continente (antártico)
+780,fr,continent,term,preferred,
+780,ru,континент,term,preferred,
+782,en,contour interval,term,preferred,
+782,es,equidistancia de las curvas de nivel,term,preferred,
+782,fr,équidistance,term,preferred,
+824,en,cordierite,term,preferred,
+824,es,cordierita,term,preferred,
+824,fr,cordiérite,term,preferred,
+824,ru,кордиерит,term,preferred,
+831,en,cove,term,preferred,
+831,es,caleta,term,preferred,caleta|ensenada
+831,es,ensenada,term,unknown,caleta|ensenada
+831,fr,anse,term,preferred,
+831,ru,бухта,term,preferred,
+835,en,crag,term,preferred,
+835,es,peñasco,term,preferred,
+835,ru,утес,term,preferred,
+838,en,crest elevation,term,preferred,Crest elevation
+838,es,elevación de cresta,term,preferred,
+838,fr,elévation de crête,term,preferred,Elévation de crête
+839,en,crest period,term,preferred,Crest period
+839,es,período de cresta,term,preferred,
+839,fr,période crête,term,preferred,Période crête
+840,en,crest wavelength,term,preferred,Crest wavelength
+840,es,longitud de onda de la cresta,term,preferred,
+840,fr,longueur intercrêtes,term,preferred,Longueur intercrêtes
+841,en,crest-to-trough height,term,preferred,Crest-to-trough height
+841,es,altura entre cresta y valle,term,preferred,
+841,fr,hauteur crête-à-creux,term,preferred,Hauteur crête-a-creux
+848,en,cross section,term,preferred,Cross section
+848,es,corte transversal,term,preferred,Corte transversal
+848,fr,section transversale,term,preferred,
+848,ru,сечение,term,preferred,
+855,en,cryoconite,term,preferred,
+855,es,crioconita,term,preferred,
+855,fr,cryoconite,term,preferred,cryoconite|thermoconite
+855,fr,thermoconite,term,unknown,cryoconite|thermoconite
+855,ru,криоконит,term,preferred,
+856,en,cryoturbation,term,preferred,
+856,es,crioturbación,term,preferred,
+856,fr,turbation périglaciaire,term,preferred,turbation périglaciaire|cryoturbation
+856,fr,cryoturbation,term,unknown,turbation périglaciaire|cryoturbation
+856,ru,криотурбация,term,preferred,
+868,en,current direction,term,preferred,Current direction
+868,es,dirección actual,term,preferred,
+868,fr,direction de courant,term,preferred,Direction de courant
+868,ru,текущее направление,term,preferred,
+876,en,dam,term,preferred,Dam
+876,es,presa,term,preferred,Presa|embalse|progenitora|madre
+876,es,embalse,term,unknown,Presa|embalse|progenitora|madre
+876,es,progenitora,term,unknown,Presa|embalse|progenitora|madre
+876,es,madre,term,unknown,Presa|embalse|progenitora|madre
+876,fr,digue,term,preferred,
+876,ru,дам,term,preferred,Дам
+883,en,data layer,term,preferred,
+883,es,capa de datos,term,preferred,
+883,fr,couche de données,term,preferred,
+883,ru,слои данных,term,preferred,
+887,en,datum,term,preferred,
+887,es,nivel de referencia,term,preferred,
+887,fr,repère de référence,term,preferred,
+889,en,day length,term,preferred,Day length
+889,es,duración del día,term,preferred,Duración del día
+889,fr,durée du jour,term,preferred,
+889,ru,продолжительность дня,term,preferred,
+893,en,debris,term,preferred,
+893,es,detritos,term,preferred,
+893,fr,débris,term,preferred,
+910,en,deep-water wave,term,preferred,Deep-water wave
+910,es,ola de agua profunda,term,preferred,
+910,fr,vagues en eau profonde,term,preferred,Vagues en eau profonde
+910,ru,глубоководные волны,term,preferred,
+911,en,deep-water wavelength,term,preferred,Deep-water wavelength
+911,es,longitud de onda de agua profunda,term,preferred,
+911,fr,longueur d'onde en eau profonde,term,preferred,Longueur donde en eau profonde
+911,ru,глубоководная длина волны,term,preferred,
+917,en,depletion of the ozone layer,term,preferred,
+917,es,agotamiento de la capa de ozono,term,preferred,
+917,fr,appauvrissement de la couche d'ozone,term,preferred,appauvrissement de la couche dozone
+917,ru,истощение озонового слоя,term,preferred,
+920,en,desert pavement,term,preferred,
+920,es,pavimento desértico,term,preferred,
+920,fr,pavage de déflation,term,preferred,pavage de déflation|pavés du désert
+920,fr,pavés du désert,term,unknown,pavage de déflation|pavés du désert
+930,en,diffraction,term,preferred,Diffraction
+930,es,difracción,term,preferred,
+930,fr,diffraction,term,preferred,Diffraction
+930,ru,дифракция,term,preferred,
+931,en,digital elevation model,term,preferred,
+931,es,modelo digital de elevación,term,preferred,
+931,fr,modèle numérique délevation,term,preferred,
+931,ru,цифровая модель высот,term,preferred,
+934,en,diorite,term,preferred,
+934,es,diorita,term,preferred,
+934,fr,diorite,term,preferred,"diorite (f.) [Géol. Roche éruptive granitoïde, formée de cristaux de feldspath (couleur blanche) et damphibole (couleur verte)]"
+934,ru,диорит,term,preferred,
+938,en,direction of wave propagation,term,preferred,Direction of wave propagation
+938,es,dirección de propagación de la ola,term,preferred,
+938,fr,direction de propagation,term,preferred,Direction de propagation
+938,ru,направление распространения волны,term,preferred,
+939,en,directional spectral density function,term,preferred,Directional spectral density function
+939,es,función de densidad espectral direccional,term,preferred,
+939,fr,fonction directionnelle de densité spectrale,term,preferred,Fonction directionnelle de densité spectrale
+950,en,dispersion relationship,term,preferred,Dispersion relationship
+950,es,relación de dispersión,term,preferred,
+950,fr,relation de dispersion,term,preferred,Relation de dispersion
+950,ru,дисперсионное соотношение,term,preferred,
+951,en,dispersive waves,term,preferred,Dispersive waves
+951,es,olas dispersivas,term,preferred,
+951,fr,ondes dispersives,term,preferred,Ondes dispersives
+951,ru,диспергирующая волна,term,preferred,
+968,en,Dobson spectrophotometer,term,preferred,
+968,es,espectrofotómetro Dobson,term,preferred,
+968,fr,spectrophotomètre Dobson,term,preferred,
+968,ru,спектрофотометр Добсона,term,preferred,
+969,en,Dobson unit,term,preferred,Dobson unit (total ozone unit)
+969,es,unidad Dobson,term,preferred,unidad Dobson (unidad de ozono total)
+969,fr,unité Dobson,term,preferred,unité Dobson (unité dozone
+969,ru,единица Добсона,term,preferred,
+971,en,dolerite,term,preferred,
+971,es,dolerita,term,preferred,
+971,fr,dolérite,term,preferred,Dolérite (pétrographie)
+971,ru,долерит,term,preferred,
+972,en,dome,term,preferred,
+972,es,domo,term,preferred,
+972,fr,dôme,term,preferred,
+972,ru,купол,term,preferred,
+980,en,double transverse Mercator projection,term,preferred,
+980,es,doble proyección transversal de Mercator,term,preferred,
+980,fr,double projection de Mercator transverse,term,preferred,
+980,ru,Двойная поперечная проекция Меркатора,term,preferred,
+994,en,drifted snow,term,preferred,
+994,es,nieve arrastrada por el viento,term,preferred,
+994,ru,дрейфующий снег,term,preferred,
+1000,en,dry pond bed,term,preferred,
+1000,es,lecho de laguna seca,term,preferred,
+1000,fr,lit d'étang asséché,term,preferred,
+1006,en,dunite,term,preferred,
+1006,es,dunita,term,preferred,
+1006,fr,dunite,term,preferred,
+1006,ru,дунит,term,preferred,
+1010,en,dyke,term,preferred,dyke (geology)
+1010,es,contraveta,term,preferred,contraveta|filón
+1010,es,filón,term,unknown,contraveta|filón
+1010,fr,filon,term,preferred,Filon
+1010,ru,дайк,term,preferred,дайк (геология)
+1014,en,early Tertiary,term,preferred,
+1014,es,terciario inferior,term,preferred,Terciario inferior
+1014,fr,tertiaire inférieur,term,preferred,
+1014,ru,ранний третичный период,term,preferred,
+1019,en,ebb tide,term,preferred,Ebb tide
+1019,fr,marée descendante,term,preferred,Marée descendante
+1023,en,echo sounding device,term,preferred,
+1023,es,dispositivo de ecosonda,term,preferred,Dispositivo de ecosonda
+1023,fr,sondeur à écho,term,preferred,
+1023,ru,эхолот,term,preferred,
+1028,en,ecosystem monitoring,term,preferred,Ecosystem monitoring
+1028,es,monitoreo de ecosistemas,term,preferred,Monitoreo de ecosistemas
+1028,fr,surveillance des écosystèmes,term,preferred,Surveillance des écosystèmes
+1028,ru,мониторинг экосистемы,term,preferred,
+1031,en,edge of fast or bay ice,term,preferred,
+1031,fr,limite de la banquise côtière ou de la glace de baie,term,preferred,
+1031,ru,край припайного или бухтового льда,term,preferred,
+1040,en,El Niño-Southern Oscillation,term,preferred,El Niño + Southern Oscillation (ENSO)
+1040,es,El Niño/Oscilación Sur,term,preferred,Fenómeno El Niño/Oscilación Sur (ENOS)
+1040,fr,El Niño/Oscillation australe,term,preferred,Phénomène El Niño/Oscillation australe (ENSO)
+1040,ru,Эль-Ниньо-Южная осцилляция,term,preferred,Эль-Ниньо-Южная осцилляция (ENSO)
+1041,en,electromagnetic distance measurement,term,preferred,electromagnetic distance measurement (EDM)
+1041,es,medición electromagnética de distancia,term,preferred,
+1041,fr,mesure de distance électromagnétique,term,preferred,Mesure de distance électromagnétique (MDE)
+1042,en,electronic charting system,term,preferred,
+1042,es,sistema electrónico de carta náutica,term,preferred,Sistema electrónico de carta náutica
+1042,fr,système électronique d'établissement de carte,term,preferred,
+1043,en,electronic nautical chart,term,preferred,electronic nautical chart (ENC)
+1043,es,carta náutica electrónica,term,preferred,carta náutica electrónica (ENC)
+1043,fr,carte électronique marine,term,preferred,Carte électronique marine (CEM)
+1043,ru,электронные навигационные карты,term,preferred,электронные навигационные карты (ЭНК)
+1044,en,electronic position fixing system,term,preferred,
+1044,es,sistema electrónico de determinación de la situación,term,preferred,Sistema electrónico de determinación de la situación
+1044,fr,dispositif électronique de détermination de la position,term,preferred,
+1044,ru,электронная навигационная система,term,preferred,
+1061,en,enderbite,term,preferred,
+1061,fr,enderbite,term,preferred,
+1061,ru,эндербиты,term,preferred,
+1078,en,environmental driver,term,preferred,
+1078,es,condicionante ambiental,term,preferred,
+1078,ru,экологический фактор,term,preferred,
+1080,en,environmental impact assessment,term,preferred,Environmental impact assessment (EIA)
+1080,es,Evaluación del Impacto Ambiental,term,preferred,Evaluación del Impacto Ambiental (EIA)
+1080,fr,evaluation d'impact sur l'environnement,term,preferred,Evaluation d'impact sur l'environnement (EIE)
+1080,ru,оценка воздействия на окружающую среду,term,preferred,Оценка воздействия на окружающую среду (ОВОС)
+1081,en,environmental management,term,preferred,
+1081,es,gestión ambiental,term,preferred,
+1081,fr,management environnemental,term,preferred,management environnemental/gestion environnementale
+1081,fr,gestion environnementale,term,unknown,management environnemental/gestion environnementale
+1081,ru,деятельность по управлению мероприятиями по охране окружающей среды,term,preferred,
+1082,en,environmental monitoring,term,preferred,
+1082,es,vigilancia ambiental,term,preferred,vigilancia (seguimiento) ambiental
+1082,fr,surveillance continue de lenvironnement,term,preferred,
+1082,ru,мониторинг окружающей среды,term,preferred,
+1094,en,erratic,term,preferred,
+1094,es,errático,term,preferred,
+1094,fr,erratique,term,preferred,
+1122,en,extreme limit of pack ice,term,preferred,
+1122,es,límite extremo del hielo a la deriva,term,preferred,
+1122,fr,limite d'extension de la glace de mer,term,preferred,limite dextension de la glace de mer
+1122,ru,крайний предел пакового льда,term,preferred,
+1128,en,facies,term,preferred,
+1128,es,facies,term,preferred,facies (las facies de una roca)
+1128,fr,faciès,term,preferred,
+1128,ru,фация,term,preferred,
+1133,en,fast ice,term,preferred,
+1133,es,hielo fijo,term,preferred,
+1133,fr,banquise côtière,term,preferred,
+1133,ru,береговой припай,term,preferred,
+1139,en,feeder vein,term,preferred,
+1139,es,veta tributaria,term,preferred,
+1139,fr,filon tributaire,term,preferred,
+1141,en,feldspar,term,preferred,
+1141,es,feldespato,term,preferred,
+1141,fr,feldspath,term,preferred,
+1141,ru,полевошпатный,term,preferred,
+1143,en,fellfield,term,preferred,
+1143,es,páramo elevado,term,preferred,
+1145,en,felsic,term,preferred,
+1145,es,félsico,term,preferred,
+1145,fr,felsique,term,preferred,
+1145,ru,фельзитовый,term,preferred,
+1160,en,fine grained,term,preferred,
+1160,es,de textura fina,term,preferred,
+1160,fr,à grain fin,term,preferred,
+1160,ru,мелкозернистые,term,preferred,
+1164,en,firn,term,preferred,firn|snow cap
+1164,es,neviza,term,preferred,ventisquero neviza
+1164,fr,névé,term,preferred,
+1166,en,first-year ice,term,preferred,
+1166,es,hielo de primer año,term,preferred,
+1166,fr,glace de première année,term,preferred,
+1166,ru,лед не старше года,term,preferred,
+1173,en,fissile rock,term,preferred,
+1173,es,roca físil,term,preferred,
+1173,fr,roche fissile,term,preferred,
+1199,en,flood terrace,term,preferred,
+1199,es,terraza de inundación,term,preferred,
+1199,fr,terrasse d'inondation,term,preferred,
+1199,ru,пойменные террасы,term,preferred,
+1201,en,flooding,term,preferred,flooding (boat)
+1201,es,inundación,term,preferred,Inundación (buque)
+1201,fr,envahissement,term,preferred,envahissement (navire)
+1201,ru,затопленное,term,preferred,затопленное (судно)
+1214,en,foliation,term,preferred,foliation (of a gneiss)
+1214,es,plano de esquistosidad,term,preferred,
+1214,fr,foliation,term,preferred,foliation (gneiss)
+1214,ru,слоистая структура,term,preferred,слоистая структура (гнейса)
+1233,en,freak wave,term,preferred,Freak wave
+1233,es,ola gigante,term,preferred,
+1233,fr,vague monstrueuse,term,preferred,Vague monstrueuse
+1233,ru,аномальная волна,term,preferred,аномальная волна высотой до 30 м.
+1236,en,freeze-thaw action,term,preferred,freezethaw action
+1236,es,acción de hielo-deshielo,term,preferred,
+1236,fr,action du gel et du dégel,term,preferred,
+1238,en,freezing point,term,preferred,
+1238,es,punto de congelación,term,preferred,
+1238,fr,point de congélation,term,preferred,point de congélation|point zéro
+1238,fr,point zéro,term,unknown,point de congélation|point zéro
+1238,ru,точка замораживания,term,preferred,
+1240,en,freezing spray,term,preferred,
+1240,es,rociones engelantes,term,preferred,Rociones engelantes
+1240,fr,embruns glacés,term,preferred,
+1242,en,freshwater,term,preferred,"freshwater (II,1,c)"
+1242,es,agua dulce,term,preferred,
+1242,fr,eau douce,term,preferred,deau douce
+1242,ru,пресная,term,preferred,"пресная (II,1,c)"
+1245,en,frost heave,term,preferred,
+1245,es,levantamiento por congelación,term,preferred,
+1245,fr,soulèvement dû au gel,term,preferred,
+1246,en,frost shattered rock,term,preferred,
+1246,es,piedra desmenuzada por la helada,term,preferred,
+1246,ru,разрушенные морозом породы,term,preferred,
+1257,en,fumarolic soil,term,preferred,
+1257,es,suelos fumarólicos,term,preferred,
+1257,fr,terre fumerollienne,term,preferred,
+1257,ru,прифумарольные почвы,term,preferred,
+1260,en,gabbro,term,preferred,
+1260,es,gabro,term,preferred,
+1260,fr,gabbro,term,preferred,gabbro (m.) (Géol. Roche éruptive grenue à pyrogène)
+1260,ru,габбро,term,preferred,
+1269,en,garnet,term,preferred,
+1269,es,granate,term,preferred,
+1269,fr,grenat,term,preferred,
+1270,en,garnet-biotite gneiss,term,preferred,
+1270,es,gneis de granate-biotita,term,preferred,
+1270,fr,gneiss à biotite et grenat,term,preferred,
+1270,ru,гранат-биотитовый гнейс,term,preferred,
+1271,en,garnet-sillimanite gneiss,term,preferred,
+1271,es,gneis de granate-silimanita,term,preferred,
+1271,fr,gneiss à grenat et à sillimanite,term,preferred,
+1271,ru,гранат-силлиманитовый гнейс,term,preferred,
+1275,en,gazetteer,term,preferred,
+1275,es,índice toponímico,term,preferred,
+1275,fr,index géographique,term,preferred,
+1275,ru,справочник,term,preferred,
+1276,en,gelifluction lobe,term,preferred,
+1276,es,lóbulo de gelifluxión,term,preferred,
+1276,fr,lobe de gélifluxion,term,preferred,
+1276,ru,солифлюкционные лопасти,term,preferred,
+1285,en,gently dipping slope,term,preferred,
+1285,es,pendiente poco pronunciada,term,preferred,pendiente poco pronunciada|pendiente suave
+1285,es,pendiente suave,term,unknown,pendiente poco pronunciada|pendiente suave
+1285,ru,плавно понижающиеся склоны,term,preferred,
+1287,en,geoform,term,preferred,
+1287,es,geoforma,term,preferred,
+1287,fr,géoforme,term,preferred,
+1287,ru,форма рельефа,term,preferred,
+1288,en,Geographical Information System,term,preferred,Geographical Information System (GIS)
+1288,es,Sistema de Información Geográfico,term,preferred,Sistema de Información Geográfico (SIG)
+1288,fr,système d'information géographique,term,preferred,Système d'information géographique (SIG)
+1288,ru,географическая информационная система,term,preferred,Географическая информационная система (ГИС)
+1296,en,glacial debris,term,preferred,
+1296,es,detritos glaciales,term,preferred,
+1296,fr,débris glaciaires,term,preferred,
+1296,ru,ледниковый нанос,term,preferred,
+1297,en,glacial geology,term,preferred,
+1297,es,geología glacial,term,preferred,
+1297,fr,géologie glaciaire,term,preferred,
+1297,ru,ледниковая геология,term,preferred,
+1299,en,glacial maximum,term,preferred,
+1299,es,máximo glacial,term,preferred,
+1299,fr,maximum glaciaire,term,preferred,
+1299,ru,ледниковый максимум,term,preferred,
+1300,en,glaciated terrain,term,preferred,
+1300,es,terreno glaciado,term,preferred,
+1300,fr,terrain glaciaire,term,preferred,
+1300,ru,ледниковый ландшафт,term,preferred,
+1301,en,glacier calving,term,preferred,
+1301,fr,vêlage de glacier,term,preferred,
+1301,ru,отламывание глыб льда,term,preferred,
+1302,en,glacier mass balance,term,preferred,
+1302,es,balance de masas glaciares,term,preferred,
+1302,fr,bilan de masse d'un glacier,term,preferred,
+1302,ru,баланс массы ледников,term,preferred,
+1303,en,glacier snout,term,preferred,
+1303,es,morro de glaciar,term,preferred,
+1303,fr,front glaciaire,term,preferred,
+1304,en,glacier tongue,term,preferred,
+1304,es,lengua del glaciar,term,preferred,
+1304,fr,langue glaciaire,term,preferred,
+1304,ru,язык ледника,term,preferred,
+1305,en,glacier-borne erratics,term,preferred,
+1305,es,rocas erráticas transportadas por glaciares,term,preferred,
+1305,fr,bloc erratique,term,preferred,
+1307,en,glaciology,term,preferred,Glaciology
+1307,es,glaciología,term,preferred,Glaciología
+1307,fr,glaciologie,term,preferred,Glaciologie
+1307,ru,гляциология,term,preferred,Гляциология
+1317,en,Global Circulation Model,term,preferred,Global Circulation Model (GCM)
+1317,es,modelo de circulación general,term,preferred,Modelo de circulación general
+1317,ru,модель общей циркуляции,term,preferred,Модель общей циркуляции (МОЦ)
+1318,en,Global Climate Model,term,preferred,Global Climate Model (GCM)
+1318,es,modelo de clima mundial,term,preferred,Modelo de clima mundial
+1318,fr,modèle global de climat,term,preferred,Modèle global de climat
+1319,en,Global Climate Observing System,term,preferred,Global Climate Observing System (GCOS)
+1319,es,Sistema Mundial de Observación del Clima,term,preferred,Sistema Mundial de Observación del Clima (SMOC)
+1319,fr,système mondial d'observation du climat,term,preferred,Système mondial d'observation du climat (SMOC)
+1319,ru,глобальная система наблюдения климата,term,preferred,Глобальная система наблюдения климата (ГСНК)
+1328,en,Global Observing System,term,preferred,Global Observing System (GOS)
+1328,es,Sistema Mundial de Observación,term,preferred,Sistema Mundial de Observación (SMO)
+1328,fr,système mondial d'observation,term,preferred,Système mondial d'observation (SMO)
+1328,ru,глобальная система наблюдения,term,preferred,Глобальная система наблюдения (ГОС)
+1331,en,Global Ocean Observing System,term,preferred,
+1331,es,sistema mundial de observación de los océanos,term,preferred,Sistema mundial de observación de los océanos
+1331,fr,système mondial d'observation de l'océan,term,preferred,Système mondial d'observation de l'océan
+1331,ru,глобальная система наблюдения за океаном,term,preferred,Глобальная система наблюдения за океаном
+1333,en,Global Positioning System,term,preferred,Global Positioning System (GPS)
+1333,es,sistema mundial de fijación de posiciones,term,preferred,Sistema mundial de fijación de posiciones (GPS)
+1333,fr,système de positionnement universel,term,preferred,Système de positionnement universel (GPS) [ne pas confondre avec : système mondial de localisation par satellite (sauvetage)]
+1333,ru,глобальная система позиционирования,term,preferred,Глобальная система позиционирования (GPS)
+1340,en,gneiss,term,preferred,
+1340,es,gneis,term,preferred,
+1340,fr,gneiss,term,preferred,gneis
+1340,ru,гнейс,term,preferred,
+1341,en,gneissic rock,term,preferred,
+1341,es,roca gnéisica,term,preferred,
+1341,fr,roche gneissique,term,preferred,
+1341,ru,гнейсовая порода,term,preferred,
+1353,en,granulite facies,term,preferred,
+1353,es,facies de granulita,term,preferred,
+1353,fr,faciès des granulites,term,preferred,
+1353,ru,гранулитовые фации,term,preferred,
+1354,en,gravel,term,preferred,
+1354,es,grava,term,preferred,
+1354,ru,гравий,term,preferred,
+1355,en,gravel pit,term,preferred,
+1355,es,gravera,term,preferred,
+1355,ru,гравийный карьер,term,preferred,
+1356,en,gravelly sand,term,preferred,
+1356,es,arena gravosa,term,preferred,
+1356,fr,sable graveleux,term,preferred,
+1356,ru,гравийный песок,term,preferred,
+1358,en,gravity waves,term,preferred,Gravity waves
+1358,es,ondas gravitatorias,term,preferred,
+1358,fr,ondes gravitaires,term,preferred,Ondes gravitaires
+1358,ru,гравитационные волны,term,preferred,
+1363,en,great circle line,term,preferred,
+1363,fr,ligne du grand cercle,term,preferred,
+1363,ru,геодезическая линия,term,preferred,
+1371,en,greywacke shale,term,preferred,
+1371,es,esquisto greywacke,term,preferred,
+1371,fr,schiste argileux greywacke,term,preferred,
+1374,en,ground swell,term,preferred,Ground swell
+1374,fr,houle de fond,term,preferred,Houle de fond
+1374,ru,донная волна,term,preferred,
+1375,en,ground truthing,term,preferred,
+1375,es,verificación en el terreno,term,preferred,
+1375,fr,vérité terrain,term,preferred,
+1375,ru,наземная проверка,term,preferred,
+1376,en,grounded ice sheet,term,preferred,
+1376,es,capa de hielo terrestre,term,preferred,
+1382,en,group velocity,term,preferred,Group velocity
+1382,es,velocidad del grupo,term,preferred,
+1382,fr,vitesse de groupe,term,preferred,Vitesse de groupe
+1382,ru,групповая скорость,term,preferred,Групповая скорость
+1396,en,gully,term,preferred,
+1396,es,barranco,term,preferred,barranco / cauce|curso
+1396,es,cauce,term,unknown,barranco / cauce|curso
+1396,fr,ravine,term,preferred,
+1396,ru,овраг,term,preferred,
+1399,en,gyre,term,preferred,
+1399,es,giro,term,preferred,
+1399,fr,gyre,term,preferred,
+1399,ru,океанический круговорот,term,preferred,
+1400,en,gyrocompasses,term,preferred,
+1400,es,girocompases,term,preferred,
+1400,fr,gyrocompas,term,preferred,
+1400,ru,гирокомпас,term,preferred,
+1401,en,habitat,term,preferred,
+1401,es,hábitat,term,preferred,
+1401,fr,habitat,term,preferred,
+1401,ru,местообитание,term,preferred,"Местообитание, среда обитания"
+1401,ru,среда обитания,term,unknown,"Местообитание, среда обитания"
+1416,en,harmonic swell,term,preferred,Harmonic swell
+1416,es,oleaje armónico,term,preferred,
+1416,fr,houle harmonique,term,preferred,Houle harmonique
+1425,en,headland,term,preferred,
+1425,es,promontorio,term,preferred,
+1425,fr,promontoire,term,preferred,
+1425,ru,мыс,term,preferred,
+1449,en,high seas marine protected area,term,preferred,
+1449,es,zona marina protegida en alta mar,term,preferred,
+1449,fr,aires marines protégées en haute mer,term,preferred,
+1449,ru,охраняемый морской район в открытом море,term,preferred,Охраняемый морской район в открытом море
+1450,en,high water,term,preferred,High water
+1450,es,pleamar,term,preferred,
+1450,fr,niveau de marée haute,term,preferred,Niveau de marée haute
+1450,ru,уровень полной воды,term,preferred,
+1453,en,higher high water,term,preferred,Higher high water
+1453,es,pleamar superior,term,preferred,
+1453,fr,plus haut niveau de marée haute,term,preferred,Plus haut niveau de marée haute
+1453,ru,высокая полная вода,term,preferred,
+1454,en,higher low water,term,preferred,Higher low water
+1454,es,marea baja más alta,term,preferred,
+1454,fr,plus haut niveau de marée basse,term,preferred,Plus haut niveau de marée basse
+1455,en,highest astronomic tide,term,preferred,Highest astronomic tide
+1455,es,marea astronómica más alta,term,preferred,
+1455,fr,niveau de plus haute marée,term,preferred,Niveau de plus haute marée
+1458,en,hill,term,preferred,
+1458,es,cerro,term,preferred,
+1458,fr,colline,term,preferred,
+1458,ru,холм,term,preferred,
+1459,en,hillock of ice,term,preferred,
+1459,es,cerro de hielo,term,preferred,
+1459,fr,tertre glaciaire,term,preferred,
+1459,ru,ледяной холм,term,preferred,
+1460,en,hindcast,term,preferred,Hindcast
+1460,es,información retrospectiva,term,preferred,
+1460,fr,simulation rétrospective,term,preferred,Simulation rétrospective
+1460,ru,ретроспективный анализ,term,preferred,
+1464,en,historic site and monument,term,preferred,historic site and monument (HSN)
+1464,es,sitios y monumentos históricos,term,preferred,sitios y monumentos históricos (SMH)
+1464,fr,sites et monuments historiques,term,preferred,Sites et monuments historiques
+1464,ru,исторические места и памятники,term,preferred,Исторические места и памятники (ИМП)
+1476,en,horizontal datum,term,preferred,
+1476,es,datum horizontal,term,preferred,
+1481,en,hornblende gneiss,term,preferred,
+1481,es,gneis hornabléndico,term,preferred,
+1481,fr,gneiss à hornblende,term,preferred,
+1481,ru,роговообманковый гнейс,term,preferred,
+1498,en,hummock,term,preferred,
+1498,es,montículo de hielo,term,preferred,
+1498,fr,hummock,term,preferred,
+1498,ru,холмики,term,preferred,
+1501,en,Huygens principle,term,preferred,Huyghens principle
+1501,es,principio de Huygens,term,preferred,principio de Huyghens
+1501,fr,principe de Huygens,term,preferred,Principe dHuyghens
+1509,en,hydrographic survey,term,preferred,
+1509,es,levantamiento hidrográfico,term,preferred,
+1509,fr,levé hydrographique,term,preferred,
+1509,ru,гидрографические исследования,term,preferred,
+1510,en,hydrographic surveyor,term,preferred,
+1510,es,agrimensor hidrográfico,term,preferred,
+1510,fr,ingénieur hydrographique,term,preferred,
+1511,en,hydrothermal vent,term,preferred,
+1511,es,respiradero hidrotérmico,term,preferred,
+1511,ru,гидротермальный источник,term,preferred,
+1515,en,ice cap,term,preferred,
+1515,es,casquete glacial,term,preferred,casquete glacial|nieves perpetuas
+1515,es,nieves perpetuas,term,unknown,casquete glacial|nieves perpetuas
+1515,fr,calotte polaire,term,preferred,
+1515,ru,ледниковая шапка,term,preferred,
+1516,en,ice catchment,term,preferred,
+1516,es,cuenca glacial,term,preferred,
+1516,fr,bassin versant glaciaire,term,preferred,
+1516,ru,ледосборный бассейн,term,preferred,
+1517,en,ice cave,term,preferred,
+1517,es,caverna de hielo,term,preferred,
+1517,fr,grotte glaciaire,term,preferred,
+1517,ru,ледяная пещера,term,preferred,
+1520,en,ice cliff,term,preferred,
+1520,es,acantilado de hielo,term,preferred,
+1520,fr,falaise de glace,term,preferred,
+1520,ru,ледяная скала,term,preferred,
+1521,en,ice coastline,term,preferred,
+1521,es,litoral de hielo,term,preferred,
+1521,fr,bord de côte glacé,term,preferred,
+1521,ru,береговая линия льда,term,preferred,
+1522,en,ice core,term,preferred,
+1522,es,núcleo de hielo,term,preferred,muestra|núcleo (de hielo)
+1522,fr,carotte glaciaire,term,preferred,
+1522,ru,ледяной керн,term,preferred,
+1523,en,ice cored moraine,term,preferred,
+1523,es,morrena con núcleo de hielo,term,preferred,
+1523,fr,moraine à noyau de glace,term,preferred,
+1527,en,ice escarpment,term,preferred,
+1527,es,talud de hielo,term,preferred,
+1527,fr,escarpement glaciaire,term,preferred,
+1528,en,ice field,term,preferred,
+1528,es,campo de hielo,term,preferred,
+1528,fr,champ de glace,term,preferred,
+1528,ru,ледниковое поле,term,preferred,
+1530,en,ice flow line,term,preferred,
+1530,es,linea de corrimiento de hielo,term,preferred,
+1530,fr,ligne de flux,term,preferred,
+1531,en,ice front,term,preferred,
+1531,es,frente del glaciar,term,preferred,
+1531,fr,barrière glaciaire,term,preferred,
+1531,ru,фронт льда,term,preferred,
+1534,en,ice navigation,term,preferred,
+1534,es,navegación entre hielos,term,preferred,
+1534,fr,navigation dans les glaces,term,preferred,
+1534,ru,ледовое плавание,term,preferred,
+1538,en,ice piedmont,term,preferred,
+1538,es,ventisquero de tipo alasqueño,term,preferred,
+1538,fr,glacier de piedmont,term,preferred,
+1544,en,ice sheet,term,preferred,
+1544,es,capa de hielo,term,preferred,
+1544,ru,ледниковый покров,term,preferred,
+1546,en,ice shelf,term,preferred,
+1546,es,barrera de hielo,term,preferred,barrera (plataforma) de hielo|plataforma de hielo
+1546,es,plataforma de hielo,term,unknown,barrera (plataforma) de hielo|plataforma de hielo
+1546,fr,plateforme glaciaire,term,preferred,
+1546,ru,шельфовый ледник,term,preferred,Шельфовый ледник (шельфовый лед)
+1547,en,ice stream,term,preferred,
+1547,es,corriente de hielo,term,preferred,
+1547,fr,courant glaciaire,term,preferred,
+1547,ru,ледяной поток,term,preferred,
+1549,en,ice-mapping,term,preferred,
+1549,es,cartografía del hielo,term,preferred,Cartografía del hielo
+1549,fr,cartographie des glaces,term,preferred,
+1549,ru,картографирование льда,term,preferred,
+1555,en,icefall,term,preferred,
+1555,es,cascada de hielo,term,preferred,
+1555,fr,cascade de glace,term,preferred,
+1555,ru,замёрзший водопад,term,preferred,
+1560,en,ignimbrite,term,preferred,
+1560,fr,ignimbrite,term,preferred,
+1560,ru,игнимбрит,term,preferred,
+1568,en,important bird area,term,preferred,important bird area (IBA)
+1568,es,área importante para aves,term,preferred,área importante para aves (AIA)|Zonas importantes para la conservación de las aves (ZIA)
+1568,es,zonas importantes para la conservación de las aves,term,unknown,área importante para aves (AIA)|Zonas importantes para la conservación de las aves (ZIA)
+1568,fr,zones importantes pour la conservation des oiseaux,term,preferred,Zones importantes pour la conservation des oiseaux (ZICO)
+1568,ru,ключевая орнитологическая территория,term,preferred,Ключевая орнитологическая территория (КОТ)
+1574,en,incised gully,term,preferred,
+1574,es,cauce encajonado,term,preferred,cauce encajonado|cauce profundizado por rejuvenecimiento
+1574,es,cauce profundizado por rejuvenecimiento,term,unknown,cauce encajonado|cauce profundizado por rejuvenecimiento
+1574,fr,ravine incisée,term,preferred,
+1586,en,Initial Environmental Evaluation,term,preferred,Initial Environmental Evaluation (IEE)
+1586,es,evaluación medioambiental inicial,term,preferred,Evaluación medioambiental inicial (IEE)|Evaluación medioambiental inicial (EMI)
+1586,fr,evaluation préliminaire d'impact sur l'environnement,term,preferred,Evaluation préliminaire d'impact sur l'environnement (IEE)|Evaluation préliminaire d’impact sur l’environnement (EPIE)
+1586,ru,первоначальная оценка окружающей среды,term,preferred,Первоначальная оценка окружающей среды (ПООС)
+1589,en,inlet,term,preferred,
+1589,es,ensenada,term,preferred,ensenada|abra
+1589,es,abra,term,unknown,ensenada|abra
+1589,fr,anse,term,preferred,
+1602,en,interbedded,term,preferred,
+1602,es,interestratificado,term,preferred,interestratificado|intercalado
+1602,es,intercalado,term,unknown,interestratificado|intercalado
+1602,fr,interstratifié,term,preferred,
+1602,ru,чередующиеся,term,preferred,
+1605,en,Intergovernmental Panel on Climate Change,term,preferred,Intergovernmental Panel on Climate Change (IPCC)
+1605,es,Grupo Intergubernamental sobre Cambios Climáticos,term,preferred,Grupo Intergubernamental sobre Cambios Climáticos (IPCC)|Grupo Intergubernamental de Expertos sobre el Cambio Climático (IPCC)
+1605,es,Grupo Intergubernamental de Expertos sobre el Cambio Climático,term,unknown,Grupo Intergubernamental sobre Cambios Climáticos (IPCC)|Grupo Intergubernamental de Expertos sobre el Cambio Climático (IPCC)
+1605,fr,groupe d'experts intergouvernemental sur l'évolution du climat,term,preferred,Groupe d'experts intergouvernemental sur l'évolution du climat (GIEC)|Groupe d'experts intergouvernemental sur l’évolution du climat (GIEC)
+1605,ru,межправительственная группа экспертов по изменению климата,term,preferred,Межправительственная группа экспертов по изменению климата (МГЭИК)
+1607,en,internal waves,term,preferred,Internal waves
+1607,es,olas internas,term,preferred,
+1607,fr,onde interne,term,preferred,Onde interne
+1607,ru,внутренние волны,term,preferred,
+1620,en,international chart,term,preferred,international chart (INT)
+1620,es,carta internacional,term,preferred,carta internacional (INT)
+1620,fr,carte internationale,term,preferred,
+1621,en,International Chart Scheme,term,preferred,International Chart Scheme (IHO) (INT)
+1621,es,Esquema cartográfico INT,term,preferred,Esquema cartográfico INT (OHI)
+1621,fr,Programme de cartes INT,term,preferred,Programme de cartes INT (OHI)
+1621,ru,схемы международных карт,term,preferred,Схемы международных карт (IHO) (INT)
+1659,en,International Hydrographic Organization,term,preferred,International Hydrographic Organization (IHO)
+1659,es,Organización Hidrográfica Internacional,term,preferred,Organización Hidrográfica Internacional (OHI)
+1659,fr,organisation hydrographique internationale,term,preferred,Organisation hydrographique internationale (OHI)
+1659,ru,международная гидрографическая организация,term,preferred,Международная гидрографическая организация (МГО)
+1687,en,intertidal zone,term,preferred,
+1687,es,zona intercotidal,term,preferred,zona intercotidal|intermareal
+1687,es,intermareal,term,unknown,zona intercotidal|intermareal
+1687,fr,zone intercotidale,term,preferred,
+1687,ru,литоральная зона,term,preferred,
+1689,en,invasive species,term,preferred,
+1689,es,especies invasoras,term,preferred,
+1689,fr,espèces envahissantes,term,preferred,
+1689,ru,инвазивные виды,term,preferred,
+1692,en,irregular waves,term,preferred,Irregular waves
+1692,es,olas irregulares,term,preferred,
+1692,fr,houle irrégulière,term,preferred,Houle irrégulière
+1692,ru,нерегулярные волны,term,preferred,
+1708,en,katabatic winds,term,preferred,
+1708,es,vientos catabáticos,term,preferred,vientos catabáticos|vientos descendientes
+1708,es,vientos descendientes,term,unknown,vientos catabáticos|vientos descendientes
+1708,fr,vent catabatique,term,preferred,
+1708,ru,катабатические ветра,term,preferred,
+1712,en,kettle depression,term,preferred,
+1712,fr,dépression de kettle,term,preferred,
+1712,ru,депрессионная котловина,term,preferred,
+1716,en,knoll,term,preferred,
+1716,es,loma,term,preferred,loma|montículo
+1716,es,montículo,term,unknown,loma|montículo
+1716,fr,monticule,term,preferred,
+1720,en,Lambert conic projection,term,preferred,
+1720,es,proyección cónica conforme Lambert,term,preferred,
+1720,fr,projection conique de Lambert,term,preferred,projection cônique de Lambert
+1720,ru,коническая проекция Ламберта,term,preferred,
+1721,en,lamprophyre,term,preferred,
+1721,es,lamprofido,term,preferred,
+1721,fr,lamprophyre,term,preferred,
+1721,ru,лампрофиры,term,preferred,
+1726,en,landform,term,preferred,
+1726,es,forma fisiográfica,term,preferred,forma fisiográfica|forma de relieve
+1726,es,forma de relieve,term,unknown,forma fisiográfica|forma de relieve
+1726,fr,modelé,term,preferred,modelé|relief
+1726,fr,relief,term,unknown,modelé|relief
+1726,ru,форма рельефа,term,preferred,
+1730,en,landscape ecology,term,preferred,Landscape ecology
+1730,es,ecología del paisaje,term,preferred,Ecología del paisaje
+1730,fr,écologie du paysage,term,preferred,
+1730,ru,экология ландшафта,term,preferred,
+1736,en,late Cretaceous,term,preferred,
+1736,es,cretáceo superior,term,preferred,
+1736,fr,crétacé supérieur,term,preferred,
+1736,ru,поздний меловой период,term,preferred,
+1737,en,late Pliocene,term,preferred,
+1737,es,plioceno tardío,term,preferred,
+1737,fr,pliocène supérieur,term,preferred,Pliocène supérieur
+1737,ru,поздний плиоцен,term,preferred,
+1738,en,late Quaternary,term,preferred,
+1738,es,cuaternario tardío,term,preferred,
+1738,fr,quaternaire supérieur,term,preferred,Quaternaire supérieur
+1738,ru,поздний четвертичный период,term,preferred,
+1777,en,limestone lenses,term,preferred,
+1777,es,piedra caliza en forma de lentes,term,preferred,
+1777,fr,lentilles calcaires,term,preferred,
+1777,ru,известняковые линзы,term,preferred,
+1778,en,limit crest angle,term,preferred,Limit crest angle
+1778,es,ángulo de la cresta límite,term,preferred,
+1778,fr,limite d'angle de crête,term,preferred,Limite dangle de crête
+1778,ru,ограничение угла при вершине волны,term,preferred,
+1783,en,limnology,term,preferred,Limnology
+1783,es,limnología,term,preferred,Limnología
+1783,fr,limnologie,term,preferred,
+1783,ru,лимнология,term,preferred,
+1786,en,lineament,term,preferred,
+1786,es,lineamiento,term,preferred,
+1786,fr,linéament,term,preferred,
+1786,ru,линеамент,term,preferred,
+1787,en,linear sea,term,preferred,Linear sea
+1787,es,mar lineal,term,preferred,
+1787,fr,houle linéaire,term,preferred,Houle linéaire
+1795,en,lithosol,term,preferred,
+1795,es,litosol,term,preferred,
+1795,fr,lithosol,term,preferred,lithosol|sol squelettique
+1795,fr,sol squelettique,term,unknown,lithosol|sol squelettique
+1795,ru,литозоль,term,preferred,
+1806,en,long wave radiation,term,preferred,
+1806,es,radiación de onda larga,term,preferred,
+1806,fr,rayonnement de grandes longueurs d'onde,term,preferred,rayonnement de grandes longueurs donde
+1806,ru,длинноволновая радиация,term,preferred,
+1815,en,low water,term,preferred,Low water
+1815,es,bajamar,term,preferred,
+1815,fr,niveau de marée basse,term,preferred,Niveau de marée basse
+1815,ru,малая вода,term,preferred,
+1816,en,lower high water,term,preferred,Lower high water
+1816,es,pleamar inferior,term,preferred,
+1816,fr,plus bas niveau de marée haute,term,preferred,Plus bas niveau de marée haute
+1816,ru,низкая полная вода,term,preferred,
+1817,en,lower low water,term,preferred,Lower low water
+1817,es,bajamar inferior,term,preferred,
+1817,fr,basse mer inférieure,term,preferred,
+1817,ru,наинизший уровень малой воды,term,preferred,
+1818,en,lowest astronomical tide,term,preferred,Lowest astronomical tide
+1818,es,marea astronómica más baja,term,preferred,
+1818,fr,niveau de plus basse marée,term,preferred,Niveau de plus basse marée
+1818,ru,наинизший астрономический прилив,term,preferred,
+1827,en,mafic,term,preferred,mafic (sequence)
+1827,es,máfica,term,preferred,(secuencia) máfica
+1827,fr,mafique,term,preferred,mafique (séquence)
+1828,en,magnetometry,term,preferred,
+1828,es,magnetometría,term,preferred,
+1828,fr,magnetométrie,term,preferred,
+1828,ru,магнитные измерения,term,preferred,
+1845,en,marine debris,term,preferred,
+1845,es,desechos marinos,term,preferred,
+1845,fr,débris marins,term,preferred,
+1845,ru,морской мусор,term,preferred,
+1854,en,marine terrace,term,preferred,
+1854,es,terraza marina,term,preferred,
+1854,fr,terrasse marine,term,preferred,
+1854,ru,морская терраса,term,preferred,Морская терраса
+1859,en,marsh,term,preferred,Marsh
+1859,es,pantano,term,preferred,Pantano
+1859,fr,marécage,term,preferred,
+1859,ru,марш,term,preferred,
+1862,en,mass balance,term,preferred,
+1862,es,balance de masa,term,preferred,
+1862,fr,bilan de masse,term,preferred,
+1862,ru,баланс масс,term,preferred,
+1871,en,maximum zero downcrossing wave height,term,preferred,Maximum zero downcrossing wave height
+1871,es,altura máxima de ola en el cruce por cero descendente,term,preferred,
+1871,fr,hauteur maximale par valeurs décroissantes,term,preferred,Hauteur maximale par valeurs décroissantes
+1872,en,maximum zero upcrossing wave height,term,preferred,Maximum zero upcrossing wave height
+1872,es,altura máxima de ola en el cruce por cero ascendente,term,preferred,
+1872,fr,hauteur maximale par valeurs croissantes,term,preferred,Hauteur maximale par valeurs croissantes
+1877,en,mean annual temperature,term,preferred,
+1877,es,temperatura media anual,term,preferred,
+1877,fr,température annuelle moyenne,term,preferred,
+1877,ru,средняя годовая температура,term,preferred,
+1878,en,mean diurnal tide level,term,preferred,Mean diurnal tide level
+1878,es,nivel medio diurno de la marea,term,preferred,
+1878,fr,niveau moyen de marée diurne,term,preferred,Niveau moyen de marée diurne
+1878,ru,средний уровень суточного прилива,term,preferred,
+1879,en,mean high water,term,preferred,Mean high water
+1879,es,pleamar media,term,preferred,
+1879,fr,marée haute moyenne,term,preferred,Marée haute moyenne
+1879,ru,средний уровень полной воды,term,preferred,
+1880,en,mean high water springs,term,preferred,Mean high water springs
+1880,es,nivel medio de las pleamares de sizigia,term,preferred,
+1880,fr,Marée haute moyenne de Vives Eaux,term,preferred,
+1881,en,mean higher high water,term,preferred,Mean higher high water
+1881,es,altura media de las pleamares más altas,term,preferred,
+1882,en,mean low water,term,preferred,Mean low water
+1882,es,bajamar media,term,preferred,
+1882,fr,marée basse moyenne,term,preferred,Marée basse moyenne
+1882,ru,средний уровень малой воды,term,preferred,
+1883,en,mean low water springs,term,preferred,Mean low water springs
+1883,es,nivel medio de las bajamares de sizigia,term,preferred,
+1883,fr,Marée basse moyenne de Vives Eaux,term,preferred,
+1884,en,mean lower low water,term,preferred,Mean lower low water
+1884,es,nivel medio de las bajamares más bajas,term,preferred,
+1884,fr,plus bas niveau de marée basse,term,preferred,Plus bas niveau de marée basse
+1884,ru,средний наинизший уровень малой воды,term,preferred,
+1887,en,mean river level,term,preferred,Mean river level
+1887,es,nivel medio del río,term,preferred,
+1887,fr,niveau moyen d'une rivière,term,preferred,Niveau moyen dune rivière
+1887,ru,средний речной уровень,term,preferred,
+1888,en,mean sea level,term,preferred,
+1888,es,nivel medio del mar,term,preferred,
+1888,fr,niveau moyen de la mer,term,preferred,Niveau moyen de la mer
+1888,ru,средний уровень моря,term,preferred,
+1889,en,mean spectral period,term,preferred,Mean spectral period
+1889,es,período espectral medio,term,preferred,
+1889,fr,période spectrale moyenne,term,preferred,Période spectrale moyenne
+1889,ru,средний спектральный период,term,preferred,
+1890,en,mean water level,term,preferred,Mean water level
+1890,es,nivel medio de agua,term,preferred,
+1890,fr,niveau moyen d'eau,term,preferred,Niveau moyen deau
+1890,ru,средний уровень воды,term,preferred,
+1891,en,mean wave direction,term,preferred,Mean wave direction
+1891,es,dirección de ola media,term,preferred,
+1891,fr,direction moyenne des vagues,term,preferred,Direction moyenne des vagues
+1898,en,medium grained,term,preferred,
+1898,es,de textura media,term,preferred,
+1898,fr,de grains moyens,term,preferred,
+1898,ru,среднезернистый,term,preferred,
+1899,en,melt stream,term,preferred,
+1899,es,arroyo de deshielo,term,preferred,
+1899,ru,ручьи талой воды,term,preferred,
+1902,en,meltwater,term,preferred,meltwater (melt-water pools)
+1902,es,agua de deshielo,term,preferred,
+1902,fr,eau de fonte,term,preferred,eau de fonte (mares deau de fonte)
+1902,ru,талая вода,term,preferred,талая вода (бассейны с талой водой)
+1907,en,metabasalt,term,preferred,
+1907,es,metabasalto,term,preferred,
+1907,fr,métabasalte,term,preferred,
+1907,ru,метабазальт,term,preferred,
+1908,en,metabasite,term,preferred,
+1908,es,metabasita,term,preferred,
+1908,fr,métabasite,term,preferred,
+1908,ru,метабазит,term,preferred,
+1909,en,metagabbro,term,preferred,
+1909,es,metagabro,term,preferred,
+1909,fr,métagabbro,term,preferred,
+1909,ru,метагаббро,term,preferred,
+1912,en,metapelite,term,preferred,
+1912,es,metapelita,term,preferred,
+1912,fr,métapélite,term,preferred,
+1912,ru,метапелит,term,preferred,
+1914,en,metapsammite,term,preferred,
+1914,es,metapsamita,term,preferred,
+1914,fr,métapsammite,term,preferred,
+1914,ru,метапсаммит,term,preferred,
+1917,en,Metonic cycle,term,preferred,
+1917,es,ciclo metónico,term,preferred,
+1917,fr,cycle métonique,term,preferred,Cycle métonique
+1917,ru,метонов цикл,term,preferred,
+1930,en,minor intrusion,term,preferred,
+1930,es,intrusión menor,term,preferred,
+1930,fr,intrusion mineure,term,preferred,
+1930,ru,малая интрузия,term,preferred,
+1934,en,misfit glacier,term,preferred,
+1934,es,glaciar empobrecido,term,preferred,
+1934,fr,glacier affaibli,term,preferred,
+1940,en,mobile belt,term,preferred,
+1940,es,cinturón móvil,term,preferred,
+1940,fr,ceinture mobile,term,preferred,
+1940,ru,мобильная зона,term,preferred,
+1941,en,modal period,term,preferred,Modal period
+1941,es,período modal,term,preferred,
+1941,fr,période modale,term,preferred,Période modale
+1941,ru,модальный период,term,preferred,
+1950,en,monodirectional swell,term,preferred,Monodirectional swell
+1950,es,oleaje monodireccional,term,preferred,
+1950,fr,houle monodirectionnelle,term,preferred,Houle monodirectionnelle
+1956,en,moraines,term,preferred,
+1956,es,morrenas,term,preferred,
+1956,fr,moraines,term,preferred,
+1956,ru,морена,term,preferred,
+1961,en,moss bank,term,preferred,moss bank|moss turf bank
+1961,en,moss turf bank,term,unknown,moss bank|moss turf bank
+1961,es,banco de musgo,term,preferred,
+1961,fr,banc de tourbe mousseuse,term,preferred,
+1961,ru,пятна мхов,term,preferred,пятна мхов|отложения торфяных мхов
+1961,ru,отложения торфяных мхов,term,unknown,пятна мхов|отложения торфяных мхов
+1963,en,moss peat,term,preferred,
+1963,es,turba de musgo,term,preferred,
+1963,ru,торфяной мох,term,preferred,
+1971,en,mountain glacier,term,preferred,
+1971,es,glaciar de montaña,term,preferred,
+1971,fr,glacier de montagne,term,preferred,
+1971,ru,горный ледник,term,preferred,
+1975,en,mud flow,term,preferred,
+1975,es,corriente de fango,term,preferred,
+1975,fr,coulée de boue,term,preferred,
+1975,ru,грязевой поток,term,preferred,
+1976,en,mudstone,term,preferred,
+1976,es,esquisto de barro,term,preferred,
+1976,ru,аргиллит,term,preferred,
+1978,en,multi-beam swath bathymetric survey,term,preferred,
+1978,fr,étude bathymétrique avec sondeur multifaisceaux,term,preferred,
+1979,en,multi-year ice,term,preferred,
+1979,es,hielo plurianual,term,preferred,
+1979,fr,glace pluriannuelle,term,preferred,
+1979,ru,многолетний лед,term,preferred,
+1980,en,multibeam echo sounder,term,preferred,
+1980,es,ecosonda multihaz,term,preferred,
+1980,fr,échosondeur multifaisceau,term,preferred,
+1980,ru,многолучевой эхолот,term,preferred,
+1981,en,multibeam sonar,term,preferred,
+1981,es,sonar multihaz,term,preferred,
+1981,fr,sonar multifaisceaux,term,preferred,
+1981,ru,многолучевой гидролокатор,term,preferred,
+1982,en,multichannel seismic reflection,term,preferred,
+1982,es,reflejo sísmico multicanal,term,preferred,
+1982,fr,réflexion sismique à canaux multiples,term,preferred,
+1982,ru,многоканальное сейсмическое отражение,term,preferred,
+1983,en,multidirectional swell,term,preferred,Multidirectional swell
+1983,es,oleaje multidireccional,term,preferred,
+1983,fr,houle multidirectionnelle,term,preferred,Houle multidirectionnelle
+1997,en,narrowband sea,term,preferred,Narrowband sea
+1997,es,mar de banda estrecha,term,preferred,
+1997,fr,houle bande étroite,term,preferred,Houle bande étroite
+1998,en,narrowness parameter,term,preferred,Narrowness parameter
+1998,es,parámetro de estrechez,term,preferred,
+1998,fr,indice d'étroitesse du spectre,term,preferred,Indice détroitesse du spectre
+1998,ru,параметры степени сужения,term,preferred,
+2002,en,national hydrographic offices,term,preferred,national hydrographic offices [IHO]
+2002,es,servicios hidrográficos nacionales,term,preferred,servicios (u oficinas) hidrográfico(a)s nacionales
+2002,fr,services hydrographiques nationaux,term,preferred,
+2002,ru,национальные гидрографические службы,term,preferred,Национальные Гидрографические службы [IHO]
+2003,en,National Oceanic and Atmospheric Administration,term,preferred,National Oceanic and Atmospheric Administration (NOAA)
+2003,es,Organismo Nacional del Océano y la Atmósfera,term,preferred,Organismo Nacional del Océano y la Atmósfera (NOAA)
+2003,fr,National Oceanic and Atmospheric Administration,term,preferred,National Oceanic and Atmospheric Administration (NOAA)
+2003,ru,национальное управление океанических и атмосферных исследований,term,preferred,Национальное управление океанических и атмосферных исследований (NOAA)
+2013,en,nautical mile,term,preferred,
+2013,es,milla náutica o milla marina,term,preferred,milla náutica (Protocolo) o milla marina
+2013,fr,mille nautique,term,preferred,
+2013,ru,морская миля,term,preferred,
+2015,en,neap tides,term,preferred,Neap tides
+2015,es,mareas muertas,term,preferred,
+2015,fr,Marées de Mortes-Eaux,term,preferred,
+2045,en,nondispersive waves,term,preferred,Nondispersive waves
+2045,es,olas no dispersivas,term,preferred,
+2045,fr,houle non dispersive,term,preferred,Houle non dispersive
+2045,ru,недисперсные волны,term,preferred,
+2060,en,nunatak,term,preferred,
+2060,es,nunatak,term,preferred,
+2060,fr,nunatak,term,preferred,
+2060,ru,нунатак,term,preferred,Нунатак
+2067,en,ocean swell,term,preferred,Ocean swell
+2067,es,oleaje del océano,term,preferred,
+2067,fr,houle océanique,term,preferred,Houle océanique
+2067,ru,океанские волны,term,preferred,
+2080,en,oil pollution,term,preferred,
+2080,es,contaminación por petróleo,term,preferred,
+2080,fr,marée noire,term,preferred,"marée noire, pollution pétrolière"
+2080,fr,pollution pétrolière,term,unknown,"marée noire, pollution pétrolière"
+2080,ru,нефтяное загрязнение,term,preferred,
+2085,en,old ice,term,preferred,
+2085,es,hielo antiguo,term,preferred,
+2085,fr,glace ancienne,term,preferred,
+2085,ru,старый лед,term,preferred,
+2087,en,olivine,term,preferred,
+2087,es,olivino,term,preferred,
+2087,fr,olivine,term,preferred,
+2088,en,one-dimensional spectrum,term,preferred,One-dimensional spectrum
+2088,es,espectro unidimensional,term,preferred,
+2088,fr,spectre unidimensionnel,term,preferred,Spectre unidimensionnel
+2088,ru,одноразмерный спектр,term,preferred,
+2093,en,open water,term,preferred,
+2093,es,aguas libres,term,preferred,Aguas libres
+2093,fr,eau libre,term,preferred,
+2093,ru,открытое водное пространство,term,preferred,
+2103,en,orbital velocity,term,preferred,Orbital velocity
+2103,es,velocidad orbital,term,preferred,
+2103,fr,vitesse orbitale,term,preferred,Vitesse orbitale
+2103,ru,орбитальная скорость,term,preferred,
+2110,en,orthogneiss,term,preferred,
+2110,es,ortogneis,term,preferred,
+2110,fr,orthogneiss,term,preferred,
+2110,ru,ортогнейс,term,preferred,
+2117,en,outcrop,term,preferred,
+2117,es,afloramiento,term,preferred,
+2117,fr,affleurement,term,preferred,
+2117,ru,обнажения горных пород,term,preferred,"обнажения горных пород, выступ"
+2120,en,outlet glacier,term,preferred,
+2120,es,glaciar efluente,term,preferred,
+2120,fr,glacier émissaire,term,preferred,
+2120,ru,выводной ледник,term,preferred,
+2134,en,palaeoclimatic rock,term,preferred,
+2134,es,roca paleoclimática,term,preferred,
+2134,fr,roche paléoclimatique,term,preferred,
+2134,ru,палеоклиматические породы,term,preferred,
+2135,en,palaeoenvironment,term,preferred,
+2135,es,paleoambiente,term,preferred,
+2135,fr,paléoenvironnement,term,preferred,
+2143,en,paragneiss,term,preferred,
+2143,es,paragneis,term,preferred,
+2143,fr,paragneiss,term,preferred,
+2143,ru,парагнейс,term,preferred,
+2146,en,parent rock,term,preferred,
+2146,es,roca madre,term,preferred,
+2146,fr,roche-mère,term,preferred,
+2146,ru,почвообразующая порода,term,preferred,
+2154,en,particle movement,term,preferred,Particle movement
+2154,es,movimiento de partícula,term,preferred,
+2154,fr,mouvement des particules,term,preferred,Mouvement des particules
+2154,ru,движение частицы,term,preferred,
+2166,en,patterned soil,term,preferred,
+2166,es,suelo estructurado,term,preferred,
+2166,fr,sol structuré,term,preferred,
+2166,ru,структурные почвы,term,preferred,
+2169,en,peak direction,term,preferred,Peak direction
+2169,fr,direction pic,term,preferred,Direction pic
+2169,ru,направление пика,term,preferred,
+2170,en,peak frequency,term,preferred,Peak frequency
+2170,fr,fréquence pic,term,preferred,Fréquence pic
+2170,ru,частота пика,term,preferred,
+2171,en,peak period,term,preferred,Peak period
+2171,es,período máximo,term,preferred,
+2171,fr,période pic,term,preferred,Période pic
+2171,ru,пиковый период,term,preferred,
+2172,en,peak wave length,term,preferred,Peak wave length
+2172,fr,longueur pic,term,preferred,Longueur pic
+2172,ru,пиковая длина волны,term,preferred,
+2173,en,peakedness factor,term,preferred,Peakedness factor
+2173,es,factor de picos,term,preferred,
+2173,fr,facteur de finesse du pic du spectre,term,preferred,Facteur de finesse du pic du spectre
+2173,ru,пиковый показатель,term,preferred,
+2177,en,peat,term,preferred,
+2177,es,turba,term,preferred,
+2177,fr,tourbe,term,preferred,
+2178,en,peaty soil,term,preferred,
+2178,es,suelo turboso,term,preferred,
+2178,fr,sol tourbeux,term,preferred,
+2178,ru,торфяная почва,term,preferred,
+2179,en,pebble-cobble beach,term,preferred,
+2179,es,playa de guijarros,term,preferred,playa de guijarros|playa de pedregullo
+2179,es,playa de pedregullo,term,unknown,playa de guijarros|playa de pedregullo
+2179,fr,plage à galets,term,preferred,
+2179,ru,галечный пляж,term,preferred,
+2180,en,pebbly sandstone,term,preferred,
+2180,es,arenisca gravillosa,term,preferred,
+2180,fr,grès caillouteux,term,preferred,
+2180,ru,галечниковый песчаник,term,preferred,
+2183,en,pegmatite,term,preferred,
+2183,es,pegmatita,term,preferred,
+2183,fr,pegmatite,term,preferred,
+2183,ru,пегматит,term,preferred,
+2189,en,period of maximum wave,term,preferred,Period of maximum wave
+2189,es,período de ola máxima,term,preferred,
+2189,fr,période de la vague maximale,term,preferred,Période de la vague maximale
+2189,ru,период максимальной волны,term,preferred,
+2190,en,permafrost,term,preferred,
+2190,es,gelisuelo,term,preferred,
+2190,fr,pergélisol,term,preferred,
+2190,ru,вечная мерзлота,term,preferred,
+2192,en,permanent ice,term,preferred,
+2192,es,hielo permanente,term,preferred,hielo permanente|hielo perenne
+2192,es,hielo perenne,term,unknown,hielo permanente|hielo perenne
+2192,ru,постоянный ледовый покров,term,preferred,
+2195,en,peridotite,term,preferred,peroditite
+2195,es,peridotita,term,preferred,peroditita
+2195,fr,péridotite,term,preferred,
+2195,ru,перидотит,term,preferred,
+2201,en,phase velocity,term,preferred,Phase velocity
+2201,es,velocidad de fase,term,preferred,
+2201,fr,vitesse de phase,term,preferred,Vitesse de phase
+2201,ru,фазовая скорость,term,preferred,
+2209,en,phyllitic shale,term,preferred,
+2209,es,esquiste filítico,term,preferred,
+2209,fr,schiste argileux phyllitique,term,preferred,
+2209,ru,филлитовидные сланцы,term,preferred,
+2218,en,pillow lava,term,preferred,
+2218,es,lava almohadillada,term,preferred,lava almohadillada|lava en almohadilla
+2218,es,lava en almohadilla,term,unknown,lava almohadillada|lava en almohadilla
+2218,fr,lave en coussins,term,preferred,lave en coussins/lave en coussin
+2218,fr,lave en coussin,term,unknown,lave en coussins/lave en coussin
+2222,en,piston coring bottom sediment,term,preferred,
+2222,es,perforación de los fondos sedimentarios,term,preferred,
+2222,fr,carottage des fonds sédimentaires,term,preferred,
+2225,en,plagioclase feldspar,term,preferred,
+2225,es,feldespato plagioclasa,term,preferred,
+2225,fr,feldspath plagioclase,term,preferred,
+2225,ru,плагиоклазовый полевой шпат,term,preferred,
+2234,en,plunging waves,term,preferred,Plunging waves
+2234,es,ola que arbola,term,preferred,
+2234,fr,déferlement plongeant,term,preferred,Déferlement plongeant
+2234,ru,резко падающие волны,term,preferred,
+2247,en,polar stratospheric cloud,term,preferred,polar stratospheric cloud (PSC)
+2247,es,nube estratosférica polar,term,preferred,
+2247,fr,nuage stratosphérique polaire,term,preferred,
+2247,ru,стратосферные полярные облака,term,preferred,
+2257,en,polygonal ground,term,preferred,
+2257,es,suelo poligonal,term,preferred,
+2257,fr,sol polygonal,term,preferred,
+2257,ru,полигональный грунт,term,preferred,
+2260,en,polynya,term,preferred,
+2260,es,polinia,term,preferred,
+2260,fr,polynie,term,preferred,
+2260,ru,полынья,term,preferred,
+2265,en,pond,term,preferred,
+2265,es,charca,term,preferred,charca|estanque
+2265,es,estanque,term,unknown,charca|estanque
+2265,fr,étang,term,preferred,
+2265,ru,пруд,term,preferred,"пруд, водоем"
+2265,ru,водоем,term,unknown,"пруд, водоем"
+2287,en,pressure ice,term,preferred,
+2287,es,hielo de presión,term,preferred,
+2287,fr,glace de pression,term,preferred,
+2287,ru,сжатый лед,term,preferred,
+2288,en,pressure ridge,term,preferred,pressure rigde
+2288,es,lomo de presión,term,preferred,
+2288,fr,ride de pression,term,preferred,Ride de pression
+2299,en,probability density function,term,preferred,Probability density function
+2299,es,función de densidad de probabilidad,term,preferred,
+2299,fr,fonction de densité de probabilité,term,preferred,Fonction de densité de probabilité
+2299,ru,плотность распределения вероятностей,term,preferred,
+2300,en,probability distribution function,term,preferred,Probability distribution function
+2300,es,función de distribución de probabilidad,term,preferred,
+2300,fr,fonction de distribution de probabilité,term,preferred,Fonction de distribution de probabilité
+2300,ru,функция распределения вероятностей,term,preferred,
+2314,en,proxy climatic record,term,preferred,
+2314,fr,relevé climatique substitutif,term,preferred,
+2314,ru,прокси климатические данные,term,preferred,
+2321,en,pyrite,term,preferred,
+2321,es,pirita,term,preferred,
+2321,fr,pyrite,term,preferred,
+2321,ru,пирит,term,preferred,
+2322,en,pyroxene gneiss,term,preferred,pyroxee gneiss
+2322,fr,gneiss à pyroxène,term,preferred,
+2323,en,pyroxenite,term,preferred,
+2323,es,piroxenita,term,preferred,
+2323,fr,pyroxénite,term,preferred,
+2323,ru,пироксенит,term,preferred,
+2327,en,quartz-rich bed,term,preferred,
+2327,es,lecho cuarzoso,term,preferred,
+2327,fr,lit riche en quartz,term,preferred,
+2330,en,radiative flux,term,preferred,
+2330,es,flujo radiativo,term,preferred,flujo radiativo|flujo radiante
+2330,es,flujo radiante,term,unknown,flujo radiativo|flujo radiante
+2330,fr,flux radiatif,term,preferred,
+2331,en,radio direction finding apparatus,term,preferred,
+2331,es,aparato radiogoniométrico,term,preferred,Aparato radiogoniométrico
+2331,fr,radiogoniomètre,term,preferred,
+2331,ru,радиопеленгатор,term,preferred,
+2332,en,radio echo-sounding,term,preferred,
+2332,fr,écho-sondage radio,term,preferred,
+2332,ru,радиоэхозондирование,term,preferred,
+2335,en,radiocarbon dating,term,preferred,
+2335,es,datación por radiocarbono,term,preferred,
+2335,fr,datation au carbone 14,term,preferred,
+2335,ru,радиоуглеродное датирование,term,preferred,
+2339,en,raised beach,term,preferred,
+2339,fr,plage surélevée,term,preferred,
+2344,en,random error,term,preferred,Random error
+2344,es,error por azar o estocástico,term,preferred,Error por azar o estocástico
+2344,fr,erreur aléatoire,term,preferred,
+2344,ru,случайная ошибка,term,preferred,
+2346,en,random waves,term,preferred,Random waves
+2346,es,olas aleatorias,term,preferred,
+2346,fr,houle aléatoire,term,preferred,Houle aléatoire
+2346,ru,случайные волны,term,preferred,
+2350,en,raster format,term,preferred,
+2350,es,formato raster,term,preferred,
+2350,fr,format de trames,term,preferred,
+2350,ru,растровый формат,term,preferred,
+2351,en,raster nautical chart,term,preferred,raster nautical chart (RNC)
+2351,es,carta náutica de gráficas con trama,term,preferred,carta náutica de gráficas con trama (RNC)
+2351,fr,cartes de navigation raster,term,preferred,cartes de navigation raster (RNC)
+2351,ru,растровые навигационные карты,term,preferred,
+2353,en,rate of energy dissipation,term,preferred,Rate of energy dissipation
+2353,es,índice de disipación de energía,term,preferred,
+2353,fr,taux de dissipation énergétique,term,preferred,Taux de dissipation énergétique
+2353,ru,коэффициент рассеивания энергии,term,preferred,
+2365,en,recessional moraine,term,preferred,
+2365,es,morrena recesional,term,preferred,
+2365,fr,moraines de récession,term,preferred,
+2365,ru,стадиальные моренные гряды,term,preferred,
+2377,en,reflectance,term,preferred,Reflectance
+2377,es,reflectancia,term,preferred,Reflectancia
+2377,fr,réflectance,term,preferred,
+2377,ru,отражающая способность,term,preferred,
+2378,en,reflection,term,preferred,Reflection
+2378,es,reflejo,term,preferred,
+2378,fr,réflexion,term,preferred,Réflexion
+2378,ru,отражение,term,preferred,
+2388,en,regular waves,term,preferred,Regular waves
+2388,es,olas regulares,term,preferred,
+2388,fr,houle régulière,term,preferred,Houle régulière
+2388,ru,регулярные волны,term,preferred,Регулярные волны
+2403,en,research station,term,preferred,
+2403,es,estación de investigaciones,term,preferred,
+2403,fr,station de recherche,term,preferred,
+2403,ru,научно-исследовательская станция,term,preferred,
+2413,en,retreat moraine,term,preferred,
+2413,es,morrena de retroceso,term,preferred,
+2413,fr,moraine de retraite,term,preferred,
+2420,en,ridge,term,preferred,
+2420,es,cerro,term,preferred,cerro / cresta
+2420,es,cresta,term,unknown,cerro / cresta
+2420,fr,ride,term,preferred,ride|crête
+2420,fr,crête,term,unknown,ride|crête
+2422,en,rip current,term,preferred,Rip current
+2422,es,corriente de resaca,term,preferred,
+2422,ru,сильное обратное течение,term,preferred,
+2425,en,rock cairn,term,preferred,
+2425,es,pilar rocoso,term,preferred,
+2425,ru,пирамида из камней,term,preferred,
+2428,en,rock exposure,term,preferred,
+2428,es,afloramiento,term,preferred,
+2428,fr,affleurement,term,preferred,
+2428,ru,обнажение пород,term,preferred,
+2429,en,rock phosphate,term,preferred,
+2429,es,fosforita,term,preferred,
+2429,fr,phosphate naturel,term,preferred,
+2429,ru,фосфатные породы,term,preferred,
+2430,en,rock pool,term,preferred,
+2430,es,charca rocosa,term,preferred,charca rocosa|laguna rocosa
+2430,es,laguna rocosa,term,unknown,charca rocosa|laguna rocosa
+2431,en,rock river,term,preferred,
+2431,fr,coulée pierreuse,term,preferred,
+2431,ru,каменная река,term,preferred,
+2434,en,rocky escarpment,term,preferred,
+2434,es,talud rocoso,term,preferred,
+2434,fr,escarpement rocheux,term,preferred,
+2434,ru,скалистый откос,term,preferred,
+2435,en,rocky spur,term,preferred,
+2435,es,espolón rocoso,term,preferred,
+2435,fr,saillie rocheuse,term,preferred,
+2471,en,sandstone,term,preferred,
+2471,es,arenisca,term,preferred,
+2471,fr,grès,term,preferred,
+2471,ru,песчаник,term,preferred,
+2472,en,sandwave,term,preferred,Sandwave
+2472,es,onda de arena,term,preferred,
+2472,fr,dune sous-marine,term,preferred,Dune sous-marine
+2472,ru,песчаная волна,term,preferred,
+2475,en,sapphirine,term,preferred,
+2475,es,zafirina,term,preferred,
+2475,fr,sapphirine,term,preferred,
+2475,ru,сапфирин,term,preferred,
+2478,en,saros,term,preferred,Saros
+2478,es,saros,term,preferred,
+2478,fr,saros,term,preferred,Saros
+2478,ru,сарос,term,preferred,
+2479,en,sastrugi,term,preferred,
+2479,es,sastrugi,term,preferred,sastrugi (= cresta de nieve formada por el viento)
+2479,fr,sastruga,term,preferred,
+2479,ru,заструги,term,preferred,
+2480,en,satellite reception facility,term,preferred,Satellite reception facility
+2480,fr,installation de réception par satellite,term,preferred,Installation de réception par satellite
+2480,ru,станция для приема сигналов со спутников,term,preferred,
+2489,en,scarp,term,preferred,
+2489,es,escarpa,term,preferred,
+2489,fr,escarpement,term,preferred,
+2489,ru,уступ,term,preferred,
+2495,en,schist,term,preferred,
+2495,es,esquisto,term,preferred,
+2495,fr,schiste,term,preferred,
+2495,ru,сланец,term,preferred,
+2513,en,scree,term,preferred,
+2513,es,pedregal,term,preferred,
+2513,fr,éboulis,term,preferred,
+2518,en,sea breeze,term,preferred,Sea breeze
+2518,es,brisa marina,term,preferred,
+2518,fr,brise de mer,term,preferred,Brise de mer
+2518,ru,морской ветер,term,preferred,
+2519,en,sea cliff,term,preferred,
+2519,es,acantilado marino,term,preferred,
+2519,fr,falaise,term,preferred,
+2519,ru,морской утес,term,preferred,
+2520,en,sea ice,term,preferred,
+2520,es,hielo marino,term,preferred,
+2520,fr,glace de mer,term,preferred,
+2520,ru,морской лёд,term,preferred,
+2521,en,sea ice apron,term,preferred,sea ice apron|sea-ice apron
+2521,en,sea-ice apron,term,unknown,sea ice apron|sea-ice apron
+2521,es,placa de hielo marino,term,preferred,
+2521,fr,nappe de glace marine,term,preferred,
+2522,en,sea ice cover,term,preferred,sea ice cover|sea-ice cover
+2522,en,sea-ice cover,term,unknown,sea ice cover|sea-ice cover
+2522,es,cobertura de hielo marino,term,preferred,
+2522,fr,couche de glace marine,term,preferred,
+2526,en,sea state,term,preferred,Sea state
+2526,es,estado del mar,term,preferred,
+2526,fr,etat de mer,term,preferred,Etat de mer
+2528,en,seabed,term,preferred,
+2528,es,fondos marinos,term,preferred,
+2528,fr,fond marin,term,preferred,
+2528,ru,морское дно,term,preferred,
+2529,en,seabed mining,term,preferred,
+2529,es,minería en los fondos marinos,term,preferred,
+2529,ru,разработка полезных ископаемых морского дна,term,preferred,
+2535,en,seamount,term,preferred,
+2535,es,monte submarino,term,preferred,
+2535,fr,mont sous-marin,term,preferred,
+2535,ru,подводные горы,term,preferred,
+2542,en,sediment survey,term,preferred,Sediment survey
+2542,es,estudio de sedimentos,term,preferred,Estudio de sedimentos
+2542,fr,étude de sédiments,term,preferred,Étude de sédiments
+2542,ru,съемка отложений,term,preferred,
+2543,en,sedimentary breccia,term,preferred,
+2543,es,brecha sedimentaria,term,preferred,
+2543,fr,brèche sédimentaire,term,preferred,
+2543,ru,осадочные брекчии,term,preferred,
+2544,en,sedimentary record,term,preferred,
+2544,es,registros sedimentarios,term,preferred,
+2544,fr,profil sédimentaire,term,preferred,
+2544,ru,осадочные данные,term,preferred,
+2545,en,sedimentary sequence,term,preferred,
+2545,es,secuencia sedimentaria,term,preferred,
+2545,fr,séquence sédimentaire,term,preferred,
+2545,ru,осадочная последовательность,term,preferred,
+2549,en,seiche,term,preferred,Seiche
+2549,es,seiche,term,preferred,
+2549,fr,seiche,term,preferred,Seiche
+2549,ru,сейши,term,preferred,
+2550,en,seiche celerity,term,preferred,Seiche celerity
+2550,es,celeridad del seiche,term,preferred,
+2550,fr,vitesse de seiche,term,preferred,Vitesse de seiche
+2550,ru,быстрота сейш,term,preferred,
+2551,en,seiche period,term,preferred,Seiche period
+2551,es,período de seiche,term,preferred,
+2551,fr,période de seiche,term,preferred,Période de seiche
+2551,ru,период сейш,term,preferred,
+2558,en,semidiurnal,term,preferred,Semidiurnal
+2558,es,semidiurno,term,preferred,
+2558,fr,semidiurne,term,preferred,Semidiurne
+2558,ru,полусуточный,term,preferred,
+2569,en,shale,term,preferred,
+2569,es,pizarra,term,preferred,pizarra|esquisto
+2569,es,esquisto,term,unknown,pizarra|esquisto
+2569,fr,schiste,term,preferred,
+2569,ru,сланцы,term,preferred,
+2570,en,shallow-water constituent,term,preferred,Shallow-water constituent
+2570,es,elemento de agua poco profunda,term,preferred,
+2570,fr,composante de haut-fond,term,preferred,Composante de haut-fond
+2571,en,shallow-water wave,term,preferred,Shallow-water wave
+2571,es,ola de agua poco profunda,term,preferred,
+2571,fr,vagues de haut-fond,term,preferred,Vagues de haut-fond
+2571,ru,мелководная волна,term,preferred,
+2575,en,shelf break,term,preferred,
+2575,es,ruptura del talud continental,term,preferred,
+2575,fr,rebord du plateau,term,preferred,
+2575,ru,бровка шельфа,term,preferred,
+2576,en,shelf ice,term,preferred,
+2576,es,hielo de barrera,term,preferred,
+2576,fr,glace de barrière,term,preferred,
+2576,ru,шельфовый ледник,term,preferred,
+2579,en,shingle,term,preferred,shingle (beach)
+2579,es,playa de guijarros,term,preferred,playa de guijarros (de costa rocosa)
+2579,fr,galet,term,preferred,
+2584,en,ship routing,term,preferred,
+2584,es,organización del tráfico marítimo,term,preferred,Organización del tráfico marítimo
+2590,en,shipping routes,term,preferred,
+2590,es,rutas de navegación,term,preferred,Rutas de navegación
+2590,fr,itinéraires maritimes,term,preferred,
+2591,en,shoaling coefficient,term,preferred,Shoaling coefficient
+2591,es,coeficiente de asomeramiento,term,preferred,
+2591,fr,coefficient de profondeur,term,preferred,Coefficient de profondeur
+2592,en,shoaling effect,term,preferred,Shoaling effect
+2592,es,efecto de asomeramiento,term,preferred,
+2592,fr,effet de haut-fond,term,preferred,Effet de haut-fond
+2597,en,shoreline,term,preferred,Shoreline
+2597,es,línea de la costa,term,preferred,Línea de la costa|línea costera
+2597,es,línea costera,term,unknown,Línea de la costa|línea costera
+2597,fr,rivage,term,preferred,
+2608,en,significant wave height,term,preferred,Significant wave height
+2608,es,altura significativa de ola,term,preferred,
+2608,fr,hauteur significative de vague,term,preferred,Hauteur significative de vague
+2608,ru,существенная высота волны,term,preferred,
+2609,en,significant wave period,term,preferred,Significant wave period
+2609,es,período de ola significativo,term,preferred,
+2609,fr,période significative des vagues,term,preferred,Période significative des vagues
+2611,en,sill,term,preferred,
+2611,es,capa intrusiva,term,preferred,
+2611,fr,sill,term,preferred,
+2611,ru,интрузия,term,preferred,
+2612,en,sillimanite,term,preferred,
+2612,es,silimanita,term,preferred,
+2612,fr,sillimanite,term,preferred,
+2612,ru,силлиманит,term,preferred,
+2613,en,siltstone,term,preferred,
+2613,fr,siltite,term,preferred,
+2613,ru,алевролит,term,preferred,
+2617,en,single beam sonar,term,preferred,
+2617,es,sonar monohaz,term,preferred,
+2617,fr,sonar monofaisceau,term,preferred,
+2617,ru,однолучевой эхолокатор,term,preferred,
+2619,en,sink of greenhouse gases,term,preferred,
+2619,fr,puits de gaz à effet de serre,term,preferred,
+2619,ru,поглотитель парниковых газов,term,preferred,"""поглотитель"" парниковых газов"
+2635,en,slush ice,term,preferred,
+2635,es,hielo pastoso,term,preferred,Hielo pastoso
+2635,fr,glace visqueuse,term,preferred,
+2635,ru,снеговой лёд,term,preferred,
+2639,en,snow cover,term,preferred,
+2639,es,manto de nieve,term,preferred,
+2639,fr,couche de neige,term,preferred,
+2639,ru,снежный покров,term,preferred,
+2643,en,snow patch,term,preferred,
+2643,ru,снежник,term,preferred,
+2645,en,snow radar,term,preferred,
+2645,es,radar de nieve,term,preferred,
+2645,fr,radar de neige,term,preferred,
+2645,ru,снежный радар,term,preferred,
+2650,en,snowdrift,term,preferred,
+2650,es,ventisquero,term,preferred,
+2650,fr,congère,term,preferred,
+2650,ru,снежный занос,term,preferred,
+2651,en,snowfield,term,preferred,
+2651,es,campo nevado,term,preferred,
+2651,fr,champ de neige,term,preferred,
+2652,en,snowpit,term,preferred,
+2652,es,calicata en la nieve,term,preferred,
+2652,fr,fosse de neige,term,preferred,
+2652,ru,снежный шурф,term,preferred,
+2658,en,soil development,term,preferred,
+2658,es,pedogénesis,term,preferred,"pedogénesis, formación del suelo"
+2658,es,formación del suelo,term,unknown,"pedogénesis, formación del suelo"
+2658,fr,développement du sol,term,preferred,
+2661,en,soil pit,term,preferred,
+2661,es,calicata,term,preferred,
+2661,fr,fosse pédologique,term,preferred,
+2661,ru,почвенный шурф,term,preferred,
+2662,en,soil science,term,preferred,
+2662,es,edafología,term,preferred,
+2662,fr,pédologie,term,preferred,
+2662,ru,почвенная наука,term,preferred,
+2664,en,solar forcing,term,preferred,
+2664,es,forzamiento solar,term,preferred,
+2664,fr,forçage solaire,term,preferred,
+2665,en,solifluction,term,preferred,
+2665,es,solifluxión,term,preferred,
+2665,fr,solifuxion,term,preferred,
+2666,en,solitary wave,term,preferred,Solitary wave
+2666,es,ola solitaria,term,preferred,
+2666,fr,soliton,term,preferred,Soliton
+2666,ru,единичная волна,term,preferred,
+2671,en,sorted polygons,term,preferred,
+2671,es,polígonos clasificados,term,preferred,
+2671,fr,polygones classifiés,term,preferred,
+2671,ru,сортированные полигоны,term,preferred,
+2673,en,sounding profile,term,preferred,
+2673,es,perfil de sondeo,term,preferred,"perfil sonoro, perfil de sondeo"
+2673,fr,profil bathymétrique,term,preferred,
+2673,ru,промерный профиль,term,preferred,
+2698,en,Southern Oscillation Index,term,preferred,Southern Oscillation Index (SOI)
+2698,es,Indice de la Oscilación Sur,term,preferred,Indice de la Oscilación Sur (IOS)
+2698,fr,Indice de l'oscillation Sud,term,preferred,Indice de l'oscillation Sud (IOS)
+2698,ru,индекс Южной осцилляции,term,preferred,индекс Южной осцилляции (SOI)
+2718,en,spectral density function,term,preferred,Spectral density function
+2718,es,función de densidad espectral,term,preferred,
+2718,fr,fonction de densité spectrale,term,preferred,Fonction de densité spectrale
+2718,ru,функция спектральной плотности,term,preferred,
+2719,en,spectral moment,term,preferred,Spectral moment
+2719,es,momento espectral,term,preferred,
+2719,fr,moment de densité spectrale,term,preferred,Moment de densité spectrale
+2719,ru,спектральный момент,term,preferred,
+2720,en,spectral wave period,term,preferred,Spectral wave period
+2720,es,período de ola espectral,term,preferred,
+2720,fr,période spectrale,term,preferred,Période spectrale
+2720,ru,спектральный период волны,term,preferred,
+2721,en,spectral width parameters,term,preferred,Spectral width parameters
+2721,es,parámetros de ancho espectral,term,preferred,
+2721,fr,paramètres de largeur spectrale,term,preferred,Paramètres de largeur spectrale
+2726,en,spilling waves,term,preferred,Spilling waves
+2726,fr,déferlement glissant,term,preferred,Déferlement glissant
+2726,ru,разбрызгивающиеся волны,term,preferred,
+2730,en,spring high water,term,preferred,Spring high water
+2730,es,pleamar de sizigia,term,preferred,
+2730,fr,Marée haute moyenne de Vives Eaux,term,preferred,
+2730,ru,сизигийная полная вода,term,preferred,
+2731,en,spring low water,term,preferred,Spring low water
+2731,es,bajamar de sizigia,term,preferred,
+2731,fr,Marée basse moyenne de Vives-Eaux,term,preferred,
+2731,ru,сизигийная малая вода,term,preferred,
+2732,en,spring range,term,preferred,Spring range
+2732,es,amplitud media de las mareas de sizigia,term,preferred,
+2732,ru,величина сизигийного прилива,term,preferred,
+2733,en,spring tides,term,preferred,Spring tides
+2733,es,mareas de sizigia,term,preferred,
+2733,fr,Marées de Vives-Eaux,term,preferred,
+2742,en,stand of tide,term,preferred,Stand of tide
+2742,es,marea parada,term,preferred,
+2742,fr,etale de la marée,term,preferred,Etale de la marée
+2742,ru,стояние прилива,term,preferred,
+2743,en,standard deviation,term,preferred,Standard deviation
+2743,es,desviación estándar,term,preferred,Desviación estándar
+2743,fr,écart-type,term,preferred,
+2743,ru,стандартное отклонение,term,preferred,
+2744,en,standard error,term,preferred,Standard error
+2744,es,error estándar,term,preferred,Error estándar
+2744,fr,erreur-type,term,preferred,
+2744,ru,стандартная ошибка,term,preferred,
+2746,en,standard parallel,term,preferred,
+2746,es,paralelo de referencia,term,preferred,
+2746,fr,parallèle de référence,term,preferred,
+2746,ru,стандартная параллель,term,preferred,
+2751,en,standing wave,term,preferred,Standing wave|stationary wave
+2751,en,stationary wave,term,unknown,Standing wave|stationary wave
+2751,es,ola estacionaria,term,preferred,
+2751,fr,vagues stationnaires,term,preferred,Vagues stationnaires
+2751,ru,стоячая волна,term,preferred,
+2775,en,still water level,term,preferred,Still water level
+2775,es,nivel del mar en reposo,term,preferred,
+2775,fr,niveau de repos,term,preferred,Niveau de repos
+2775,ru,уровень стоячей воды,term,preferred,
+2778,en,stone field,term,preferred,
+2778,es,campo de piedras,term,preferred,
+2778,fr,champ de pierres,term,preferred,
+2778,ru,каменная россыпь,term,preferred,
+2779,en,stone stripe,term,preferred,
+2779,es,franjas de piedra,term,preferred,
+2779,fr,bande de pierre,term,preferred,
+2779,ru,каменная полоса из крупных обломков пород,term,preferred,
+2781,en,storm surge,term,preferred,Storm surge
+2781,es,marejada ciclónica,term,preferred,
+2781,fr,surcôte de tempête,term,preferred,Surcôte de tempête
+2782,en,storm tide,term,preferred,Storm tide
+2782,es,marea de temporal,term,preferred,
+2782,fr,niveau de tempête,term,preferred,Niveau de tempête
+2782,ru,штормовой прилив,term,preferred,
+2786,en,strategic environmental assessment,term,preferred,strategic environmental assessment (SEA)
+2786,es,evaluación ambiental estratégica,term,preferred,
+2786,fr,évaluation environnementale stratégique,term,preferred,évaluation environnementale stratégique (ÉES)
+2786,ru,стратегическая оценка окружающей среды,term,preferred,стратегическая оценка окружающей среды (СЕА)
+2791,en,stream function theory,term,preferred,Stream function theory
+2791,es,teoría de función de corriente,term,preferred,
+2791,fr,théorie des fonctions de courant,term,preferred,Théorie des fonctions de courant?
+2791,ru,теория функции потока,term,preferred,
+2801,en,sub-fossil,term,preferred,
+2801,es,subfosilizado,term,preferred,
+2801,fr,subfossile,term,preferred,
+2815,en,supracrustal,term,preferred,
+2815,es,supracrustal,term,preferred,
+2815,fr,supracrustal,term,preferred,
+2815,ru,супракрустальные,term,preferred,
+2817,en,surface air temperature,term,preferred,
+2817,es,temperatura del aire en la superficie,term,preferred,
+2817,fr,température de l'air en surface,term,preferred,
+2817,ru,температура нижнего слоя атмосферы,term,preferred,
+2818,en,surface elevation,term,preferred,Surface elevation
+2818,es,elevación de superficie,term,preferred,
+2818,fr,elévation de surface,term,preferred,Elévation de surface
+2819,en,surface observations,term,preferred,
+2819,es,observaciones de superficie,term,preferred,
+2819,fr,observations en surface,term,preferred,
+2821,en,surface traverse,term,preferred,
+2821,es,travesía de superficie,term,preferred,
+2821,fr,traversée de surface,term,preferred,
+2822,en,surface weather observations,term,preferred,
+2822,es,observaciones meteorológicas de superficie,term,preferred,
+2822,fr,observations des conditions de surface,term,preferred,
+2822,ru,наблюдения за погодой на поверхности,term,preferred,
+2823,en,surficial clasts,term,preferred,
+2823,es,clastos superficiales,term,preferred,
+2823,fr,clastes superficiels,term,preferred,
+2823,ru,поверхностные обломки пород,term,preferred,
+2824,en,surging waves,term,preferred,Surging waves
+2824,es,olas que surgen,term,preferred,olas que surgen (sobre la playa)
+2824,fr,déferlement frontal,term,preferred,Déferlement frontal
+2824,ru,пульсирующие волны,term,preferred,
+2826,en,survey,term,preferred,Survey
+2826,es,encuesta,term,preferred,Encuesta
+2826,fr,visite,term,preferred,
+2826,ru,исследование,term,preferred,
+2827,en,survey lines,term,preferred,
+2827,es,líneas de levantamiento,term,preferred,
+2827,fr,lignes de levé,term,preferred,
+2835,en,swell,term,preferred,Swell
+2835,es,oleaje,term,preferred,
+2835,fr,houle,term,preferred,Houle
+2842,en,synodic month,term,preferred,Synodic month
+2842,es,mes sinódico,term,preferred,
+2842,fr,mois synodique,term,preferred,Mois synodique
+2843,en,Synthetic Aperture Radar,term,preferred,Synthetic Aperture Radar (SAR)
+2843,es,radar de apertura sintética,term,preferred,Radar de apertura sintética (SAR)
+2843,fr,radar à synthèse d'ouverture,term,preferred,Radar à synthèse d'ouverture (RSO)
+2853,en,talus,term,preferred,
+2853,es,talud detrítico,term,preferred,
+2853,fr,talus,term,preferred,
+2857,en,tarn,term,preferred,
+2857,es,lago pequeño de montaña,term,preferred,
+2857,ru,ледниковое озеро,term,preferred,
+2870,en,temperature range,term,preferred,
+2870,es,variación de la temperatura,term,preferred,
+2870,fr,plage de température,term,preferred,
+2870,ru,температурный диапазон,term,preferred,
+2871,en,tephrochronology,term,preferred,tephrachronology
+2871,es,tefrocronología,term,preferred,tefracronología
+2871,fr,téphrochronologie,term,preferred,Téphrochronologie
+2871,ru,тефрохронология,term,preferred,
+2875,en,terrestrial aids to navigation,term,preferred,
+2875,es,ayudas terrestres a la navegación,term,preferred,
+2875,fr,aides terrestres à la navigation,term,preferred,
+2875,ru,наземные средства для навигации,term,preferred,
+2876,en,terrestrial hyperbolic system,term,preferred,
+2876,es,sistema terrestre hiperbólico,term,preferred,Sistema terrestre hiperbólico
+2876,fr,système hyperbolique terrestre,term,preferred,
+2876,ru,наземные гиперболические системы,term,preferred,раземные гиперболические системы
+2878,en,territorial claims,term,preferred,
+2878,es,reclamaciones territoriales,term,preferred,reclamaciones territoriales (Tratado); reivindicaciones territoriales
+2878,es,reivindicaciones territoriales,term,unknown,reclamaciones territoriales (Tratado); reivindicaciones territoriales
+2878,fr,revendications territoriales,term,preferred,
+2878,ru,территориальные претензии,term,preferred,
+2888,en,thick ice,term,preferred,
+2888,es,hielo grueso,term,preferred,
+2888,fr,glace épaisse,term,preferred,
+2888,ru,толстый слой льда,term,preferred,
+2891,en,thin ice,term,preferred,
+2891,es,hielo fino,term,preferred,hielo fino|hielo delgado
+2891,es,hielo delgado,term,unknown,hielo fino|hielo delgado
+2891,fr,glace fine,term,preferred,
+2891,ru,тонкий слой льда,term,preferred,
+2895,en,thrust fault,term,preferred,
+2895,es,falla inversa,term,preferred,falla inversa|falla de compresión
+2895,es,falla de compresión,term,unknown,falla inversa|falla de compresión
+2895,fr,chevauchement,term,preferred,Chevauchement
+2895,ru,надвиги,term,preferred,
+2897,en,tidal currents,term,preferred,Tidal currents
+2897,fr,courants de marée,term,preferred,Courants de marée
+2897,ru,приливное течение,term,preferred,
+2898,en,tidal gauge,term,preferred,Tidal gauge
+2898,es,mareógrafo,term,preferred,
+2898,fr,marégraphe,term,preferred,Marégraphe
+2898,ru,самописец уровня моря,term,preferred,
+2900,en,tidal river,term,preferred,Tidal river
+2900,es,río de mareas,term,preferred,
+2900,fr,fleuve á marée,term,preferred,Fleuve á marée
+2900,ru,приливная река,term,preferred,
+2902,en,tide,term,preferred,"Tide (low tide, high tide)"
+2902,es,marea,term,preferred,"Marea (pleamar, bajamar)"
+2902,fr,marée,term,preferred,"marée (basse, haute)"
+2902,ru,прилив,term,preferred,"прилив (низкий прилив, высокий прилив)"
+2903,en,tide periodicity,term,preferred,Tide periodicity
+2903,es,periodicidad de las mareas,term,preferred,
+2903,fr,périodicité des marées,term,preferred,Périodicité des marées
+2903,ru,периодичность прилива,term,preferred,
+2904,en,tidewater glacier,term,preferred,
+2904,es,glaciar de marea,term,preferred,glaciar de marea|de mareas
+2904,es,de mareas,term,unknown,glaciar de marea|de mareas
+2904,fr,glacier de marée,term,preferred,
+2904,ru,приливной ледник,term,preferred,
+2905,en,tidewater ice cliff,term,preferred,
+2905,fr,falaise de glace de marée,term,preferred,falaise de glace (de marée)
+2913,en,tonalite,term,preferred,
+2913,es,tonalita,term,preferred,
+2913,fr,tonalite,term,preferred,
+2913,ru,тоналит,term,preferred,
+2934,en,trace gases,term,preferred,
+2934,fr,gaz traces,term,preferred,
+2934,ru,газовые примеси,term,preferred,
+2935,en,trachyte,term,preferred,
+2935,es,traquita,term,preferred,
+2935,fr,trachyte,term,preferred,
+2935,ru,трахит,term,preferred,
+2937,en,track line,term,preferred,
+2937,es,línea de derrota,term,preferred,
+2937,fr,ligne de suivi,term,preferred,
+2937,ru,линия пути,term,preferred,
+2951,en,trondhjemite,term,preferred,
+2951,es,trondhjemita,term,preferred,
+2951,fr,trondhjémite,term,preferred,
+2951,ru,трондьемит,term,preferred,
+2958,en,true scale of latitude,term,preferred,
+2958,es,escala de latitud verdadera,term,preferred,
+2958,fr,échelle de latitude réelle,term,preferred,
+2958,ru,действительный масштаб широт,term,preferred,
+2961,en,tsunamis,term,preferred,Tsunamis
+2961,es,tsunamis,term,preferred,
+2961,fr,tsunamis,term,preferred,Tsunamis
+2961,ru,цунами,term,preferred,
+2962,en,tuff,term,preferred,
+2962,es,toba,term,preferred,
+2962,fr,tuf,term,preferred,
+2962,ru,туф,term,preferred,
+2963,en,tuffaceous sandstone,term,preferred,tuffaceaous sandstone
+2963,es,arenisca tobácea,term,preferred,
+2963,ru,туфовый песчаник,term,preferred,
+2970,en,type locality,term,preferred,
+2970,es,localidad tipo,term,preferred,
+2970,fr,localité type,term,preferred,
+2970,ru,типичное местоположение,term,preferred,типичное местоположения
+2971,en,ultramafic,term,preferred,"ultramafic (inclusion, sequence)"
+2971,es,ultramáfica,term,preferred,"(inclusión, secuencia) ultramáfica"
+2971,fr,ultramafique,term,preferred,"ultramafique (inclusion, séquence)"
+2971,ru,ультрамафический,term,preferred,"ультрамафический (включение, последовательность)"
+2977,en,underlying data layer,term,preferred,
+2977,es,capa de datos básicos,term,preferred,
+2977,fr,couche de données de base,term,preferred,
+2977,ru,базовый слой хранения данных,term,preferred,
+2994,en,upwelling,term,preferred,
+2994,es,afloramiento de aguas,term,preferred,
+2994,fr,remontée deaux froides,term,preferred,
+2997,en,UV light,term,preferred,
+2997,es,rayos ultravioletas,term,preferred,
+2997,fr,rayons ultraviolets,term,preferred,
+2997,ru,УФ свет,term,preferred,
+3003,en,valley floor,term,preferred,
+3003,es,fondo del valle,term,preferred,
+3003,fr,fond de la vallée,term,preferred,
+3003,ru,дно долины,term,preferred,
+3004,en,valley slope,term,preferred,
+3004,es,ladera del valle,term,preferred,
+3004,fr,pente de la vallée,term,preferred,
+3004,ru,склон долины,term,preferred,
+3006,en,vegetation cover,term,preferred,
+3006,es,cubierta vegetal,term,preferred,
+3006,fr,couverture végétale,term,preferred,
+3006,ru,растительный покров,term,preferred,
+3011,en,ventifacts,term,preferred,
+3011,es,ventifactos,term,preferred,
+3011,fr,ventifact,term,preferred,
+3011,ru,ветрогранники,term,preferred,
+3015,en,vertical datum,term,preferred,
+3015,es,datum vertical,term,preferred,
+3015,fr,datum vertical,term,preferred,
+3015,ru,вертикальный нуль поста,term,preferred,
+3016,en,vertical seismic profiling,term,preferred,vertical seismic profiling (VSP)
+3016,es,perfilaje sísmico vertical,term,preferred,
+3016,fr,profil sismique vertical,term,preferred,profil sismique vertical (PSV)
+3016,ru,вертикальное сейсмическое профилирование,term,preferred,вертикальное сейсмическое профилирование (VSP; ВСП)
+3030,en,volcanic bombs,term,preferred,
+3030,es,bombas volcánicas,term,preferred,
+3030,fr,bombes volcaniques,term,preferred,
+3030,ru,вулканические бомбы,term,preferred,
+3031,en,volcanic plug,term,preferred,Volcanic plug
+3031,es,enclave volcánico,term,preferred,
+3031,fr,culot volcanique,term,preferred,Culot volcanique
+3031,ru,вулканическая игла,term,preferred,
+3032,en,volcanic tuff,term,preferred,
+3032,es,toba volcánica,term,preferred,
+3032,fr,tuf volcanique,term,preferred,
+3032,ru,вулканический туф,term,preferred,
+3033,en,volcaniclastic rock,term,preferred,
+3033,es,roca volcaniclástica,term,preferred,
+3034,en,volcanics,term,preferred,
+3034,es,rocas volcánicas,term,preferred,
+3034,fr,roches volcaniques,term,preferred,
+3047,en,waste disposal site,term,preferred,
+3047,es,vertedero de residuos,term,preferred,
+3047,fr,site d'élimination des déchets,term,preferred,site délimination des déchets
+3047,ru,место удаления отходов,term,preferred,
+3056,en,water column,term,preferred,
+3056,es,columna de agua,term,preferred,
+3056,fr,colonne d'eau,term,preferred,
+3056,ru,водная колонна,term,preferred,
+3063,en,wave,term,preferred,Wave
+3063,es,ola,term,preferred,
+3063,fr,vague,term,preferred,Vague
+3063,ru,волна,term,preferred,
+3064,en,wave age,term,preferred,Wave age
+3064,es,edad de la ola,term,preferred,
+3064,fr,age de vague,term,preferred,Age de vague
+3064,ru,возраст волны,term,preferred,
+3065,en,wave climate,term,preferred,Wave climate
+3065,es,clima de olas,term,preferred,
+3065,fr,climat des vagues,term,preferred,
+3065,ru,волновой климат,term,preferred,"""волновой климат"""
+3066,en,wave direction,term,preferred,Wave direction
+3066,es,dirección de ola,term,preferred,
+3066,fr,direction des vagues,term,preferred,Direction des vagues
+3066,ru,волновое направление,term,preferred,
+3067,en,wave energy,term,preferred,Wave energy
+3067,es,energía del oleaje,term,preferred,
+3067,fr,energie des vagues,term,preferred,Energie des vagues
+3067,ru,волновая энергия,term,preferred,
+3068,en,wave envelope,term,preferred,Wave envelope
+3068,es,envolvente de una onda,term,preferred,
+3068,fr,enveloppe des vagues,term,preferred,Enveloppe des vagues
+3068,ru,волновой пакет,term,preferred,
+3069,en,wave generation,term,preferred,Wave generation
+3069,es,generación de olas,term,preferred,
+3069,fr,génération de vagues,term,preferred,Génération de vagues
+3069,ru,генерация волн,term,preferred,
+3070,en,wave group,term,preferred,Wave group
+3070,es,grupo de olas,term,preferred,
+3070,fr,groupe de vagues,term,preferred,Groupe de vagues
+3070,ru,группа волн,term,preferred,
+3071,en,wave height,term,preferred,Wave height
+3071,es,altura de ola,term,preferred,
+3071,fr,hauteur de vague,term,preferred,Hauteur de vague
+3071,ru,высота волны,term,preferred,
+3072,en,wave period,term,preferred,Wave period
+3072,es,período de ola,term,preferred,
+3072,fr,période de vague,term,preferred,Période de vague
+3072,ru,период волны,term,preferred,
+3073,en,wave train,term,preferred,Wave train
+3073,es,tren de olas,term,preferred,
+3073,fr,train de vagues,term,preferred,Train de vagues
+3073,ru,серия волн,term,preferred,
+3074,en,wave-current interaction,term,preferred,Wave-current interaction
+3074,es,interacción ola-corriente,term,preferred,
+3074,fr,interaction courant-vagues,term,preferred,Interaction courant-vagues
+3075,en,wavelength,term,preferred,Wavelength
+3075,es,longitud de onda,term,preferred,
+3075,fr,longueur d'onde,term,preferred,Longueur donde
+3075,ru,длина волны,term,preferred,
+3076,en,weakly nonlinear sea,term,preferred,Weakly nonlinear sea
+3076,es,mar ligeramente no lineal,term,preferred,
+3076,fr,houle approximé linéaire,term,preferred,Houle approximé linéaire
+3083,en,welded tuff,term,preferred,
+3083,fr,tuf soudé,term,preferred,
+3083,ru,сваренный туф,term,preferred,
+3089,en,wetland,term,preferred,Wetland
+3089,es,humedal,term,preferred,Humedal
+3089,fr,marécage,term,preferred,
+3089,ru,заболоченная местность,term,preferred,
+3095,en,whitecapping,term,preferred,Whitecapping
+3095,es,borreguillos,term,preferred,
+3095,ru,забурунивание,term,preferred,
+3102,en,wind,term,preferred,Wind
+3102,es,viento,term,preferred,
+3102,fr,vent,term,preferred,Vent
+3102,ru,ветер,term,preferred,
+3103,en,wind current,term,preferred,Wind current
+3103,es,corriente de viento,term,preferred,"corriente de viento, corriente eólica"
+3103,es,corriente eólica,term,unknown,"corriente de viento, corriente eólica"
+3103,fr,courant dû au vent,term,preferred,Courant dû au vent
+3103,ru,ветровое течение,term,preferred,
+3104,en,wind direction,term,preferred,Wind direction
+3104,es,dirección del viento,term,preferred,
+3104,fr,direction du vent,term,preferred,Direction du vent
+3104,ru,направление ветра,term,preferred,
+3106,en,wind energy transfer,term,preferred,Wind energy transfer
+3106,es,transferencia de energía eólica,term,preferred,
+3106,fr,transfert d'énergie du vent aux vagues,term,preferred,Transfert dénergie du vent aux vagues
+3106,ru,перемещение энергии ветра,term,preferred,
+3108,en,wind sea,term,preferred,Wind sea
+3108,es,mar de viento,term,preferred,
+3108,fr,mer de vent,term,preferred,Mer de vent
+3108,ru,ветровые волны,term,preferred,
+3109,en,wind speed,term,preferred,Wind speed
+3109,es,velocidad del viento,term,preferred,
+3109,fr,vitesse du vent,term,preferred,Vitesse du vent
+3109,ru,скорость ветра,term,preferred,
+3110,en,wind waves,term,preferred,Wind waves
+3110,es,ola de viento,term,preferred,
+3110,fr,vagues dues au vent,term,preferred,Vagues dues au vent
+3110,ru,ветровые волны,term,preferred,
+3145,en,World Meteorological Organization,term,preferred,World Meteorological Organization (WMO)
+3145,es,Organización Meteorológica Mundial,term,preferred,Organización Meteorológica Mundial (OMM)
+3145,fr,organisation météorologique mondiale,term,preferred,Organisation météorologique mondiale (OMM)
+3145,ru,всемирная метеорологическая организация,term,preferred,Всемирная метеорологическая организация (ВМО)
+3153,en,xenolith,term,preferred,
+3153,es,xenolita,term,preferred,
+3153,fr,xénolithe,term,preferred,
+3153,ru,ксенолит,term,preferred,
+3162,en,zero crossing point,term,preferred,Zero crossing point
+3162,es,punto de cruce cero,term,preferred,
+3162,ru,точка перехода через нуль,term,preferred,
+3163,en,zero downcrossing significant wave height,term,preferred,Zero downcrossing significant wave height
+3163,es,altura significativa de ola en el cruce por cero descendente,term,preferred,
+3163,fr,hauteur significative des vagues définies par passage au niveau moyen par valeurs décroissantes,term,preferred,Hauteur significative des vagues définies par passage au niveau moyen par valeurs décroissantes
+3164,en,zero upcrossing significant wave height,term,preferred,Zero upcrossing significant wave height
+3164,es,altura significativa de ola en el cruce por cero ascendente,term,preferred,
+3164,fr,hauteur significative des vagues définies par passage au niveau moyen par valeurs croissantes,term,preferred,Hauteur significative des vagues définies par passage au niveau moyen par valeurs croissantes
+3167,en,zircon,term,preferred,
+3167,fr,zircon,term,preferred,
+3167,ru,циркон,term,preferred,
+3172,en,ground ice,term,preferred,
+3172,es,hielo de suelo,term,preferred,

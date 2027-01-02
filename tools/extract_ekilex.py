@@ -7,26 +7,29 @@ extract_ekilex.py - publish the Estonian termbases of Sõnaveeb near our field (
     python3 tools/fetch_ekilex.py gmt
     python3 tools/fetch_ekilex.py plan
     python3 tools/fetch_ekilex.py lim
+    python3 tools/fetch_ekilex.py mtkl
     python3 tools/extract_ekilex.py
 
 Writes the terms and the definitions, keyed by Ekilex concept number. A definition quoted from another author is
 left out; its source is named instead. FIX holds the names corrected by hand; `original` keeps the source's form.
 """
 import csv
+import html
 import json
 from collections import Counter
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 DATASETS = {"geoinf": "geoinformaatika-et", "kas": "kaugseire-et", "gmt": "geomorfoloogia-et",
-            "plan": "planeerimine-et", "lim": "limnoloogia-et"}
+            "plan": "planeerimine-et", "lim": "limnoloogia-et", "mtkl": "meteoroloogia-et"}
 LANGUAGE = {"est": "et", "eng": "en", "rus": "ru", "deu": "de", "fra": "fr", "spa": "es"}
 # Ekilex's marks: proposal, preferred, avoid, former, tolerated, questionable.
 STATUS = {"ettepanek": "proposed", "eelistatud": "preferred", "väldi": "deprecated", "endine": "superseded",
           "mööndav": "admitted", "küsitav": "unknown", None: "unknown"}
 # Geoinformatics: the termbase's own committee (GIS) and the textbook by its three members. Remote sensing: its experts.
-# Spatial planning: its working group (Plan). Limnology: its author, Toomas Kõiv (LIM-TERM).
-OWN = {"Plan", "LIM-TERM", "GIS", "Roosaare jt, 2019", "kaugseire ekspert", "kosmosetehnoloogia ekspert", "Ekspert. TÜ Tartu ob..."}
+# Spatial planning: its working group (Plan). Limnology: its author, Toomas Kõiv (LIM-TERM). Meteorology: the
+# committee of the Estonian Meteorological Society (EMS).
+OWN = {"EMS toimkond", "Plan", "LIM-TERM", "GIS", "Roosaare jt, 2019", "kaugseire ekspert", "kosmosetehnoloogia ekspert", "Ekspert. TÜ Tartu ob..."}
 # Misspellings, and capitals that are not part of the name.
 FIX = {
     "Analytical Hierarechy Process": "analytical hierarchy process",
@@ -44,6 +47,19 @@ FIX = {
     "cadastral unit intended puropse": "cadastral unit intended purpose",
     "katastriüksuse sihtotsarve": "katastriüksuse sihtotstarve",
     "Kuurortlinn": "kuurortlinn",
+    "atmspheric electricity": "atmospheric electricity",
+    "aerodynamicfally smooth surface": "aerodynamically smooth surface",
+    "capasity of the wind": "capacity of the wind",
+    "Chappius bands": "Chappuis bands",
+    "litosphere": "lithosphere",
+    "snow blidness": "snow blindness",
+    "Stefan-Boltzman constant": "Stefan-Boltzmann constant",
+    "West-Indian hurrican": "West Indian hurricane",
+    "light period of (the) day": "light period of the day",
+    "friction (boundary) layer": "friction layer",
+    "(police) station": "station",
+    "период (временного ряда)": "период временного ряда",
+    "слой Еs": "слой Es",  # Cyrillic Е
     "Ruumiline visioon": "ruumiline visioon",
     "Planeeringu seletuskiri": "planeeringu seletuskiri",
     "crescentric gouge": "crescentic gouge",
@@ -74,7 +90,7 @@ def extract(dataset, used):
                  for group in details["lexemeLangGroups"] for lexeme in group["lexemes"]}
         for word in concept["meaningWords"]:
             original = word["wordValue"]
-            text = " ".join(FIX.get(original, original).replace("\u0301", "").split())  # Russian stress marks
+            text = " ".join(html.unescape(FIX.get(original, original)).replace("\u0301", "").replace("`", "'").split())  # Russian stress marks
             if text == "трансект":  # filed as German
                 word["lang"] = "rus"
             used.add(original)
@@ -86,6 +102,7 @@ def extract(dataset, used):
             for definition in group["definitions"]:
                 sources = sorted({s["sourceName"] for s in definition["sourceLinks"] or []})
                 language, text = LANGUAGE[definition["lang"]], definition["value"]
+                text = text.replace("ō", "õ") if language == "et" else text
                 if text.startswith("andmetabelite ühendamisel"):  # Estonian text filed as English
                     language = "et"
                 definitions.append({"key": key, "language": language, "text": text if set(sources) <= OWN else "",

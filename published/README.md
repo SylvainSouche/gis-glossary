@@ -26,6 +26,9 @@ scripts rather than editing them by hand. Each folder has an `ATTRIBUTION.md`.
 | `geomorfoloogia-et/` | Estonian geomorphology termbase of Sõnaveeb, 136 concepts with English names, definitions in both languages; CC BY 4.0 | `tools/extract_ekilex.py` |
 | `planeerimine-et/` | Estonian spatial planning termbase of Sõnaveeb, 238 concepts with English names, definitions in Estonian; CC BY 4.0 | `tools/extract_ekilex.py` |
 | `limnoloogia-et/` | Estonian dictionary of limnology of Sõnaveeb, 2,569 concepts in six languages, the author's definitions in Estonian; CC BY 4.0 | `tools/extract_ekilex.py` |
+| `ats-lexicon/` | ATS Lexicon of the Antarctic Treaty Secretariat, 565 chosen concepts in English, Spanish, French and Russian; CC BY 4.0 | `tools/extract_ats.py` |
+| `oceans-vocabulary/` | Vocabulaire des océans, 225 concepts in seven Romance languages and English, with French definitions; Licence Ouverte 2.0 | `tools/extract_oceans.py` |
+| `meteoroloogia-et/` | Estonian termbase of meteorology and climatology of Sõnaveeb, 4,937 concepts in Estonian, English and Russian, the committee's definitions; CC BY 4.0 | `tools/extract_ekilex.py` |
 | `termframe-karst/` | TermFrame karst terms, 138 concepts chosen by hand, in English, Slovenian and Croatian; CC BY 4.0 | `tools/extract_termframe.py` |
 | `kaugseire-et/` | Estonian remote sensing termbase of Sõnaveeb, 46 concepts with English names and 35 definitions; CC BY 4.0 | `tools/extract_ekilex.py` |
 | `osm-tagging-schema/` | OpenStreetMap preset names, field labels and value labels keyed by tag, 33 languages, pinned commit; ISC | `tools/extract_osm_schema.py` |

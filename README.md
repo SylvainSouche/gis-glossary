@@ -28,8 +28,8 @@ Tiers 4 and 5 are loaded but **not tested**: the search test covers tiers 1 to 3
 
 ## Where it stands
 
-- **Sources:** 85 sources audited ([registry](registry/sources.csv)); fourteen loaded into the
-  public glossary build, which links them into about 50,200 concepts by
+- **Sources:** 86 sources audited ([registry](registry/sources.csv)); 36 loaded into the
+  public glossary build, which links them into about 57,900 concepts by
   English term, by Icelandic term for the Icelandic dictionaries, and by code where a source
   has one ([data model](docs/data-model.md)).
 - **Search test:** an [acceptance test](tests/acceptance/README.md) asks whether an English
@@ -58,6 +58,18 @@ has an `ATTRIBUTION.md`.
 | OpenStreetMap tagging schema (iD presets and fields) | all but Maltese | ISC |
 | GEMET, European Environment Agency | all but Nynorsk, Japanese and Korean | CC BY 4.0 |
 | AGROVOC, FAO (terms shared with another source) | all but Icelandic; thin in the Baltic languages, Maltese, Irish and Croatian | CC BY 3.0 IGO |
+| Glossary of the Mapping Sciences, Arabic translation by M. A. Tarabzouni (ASPRS) | ar, en | none stated; term pairs only |
+| Terms defined in EU acts on geodata and space | mt, ga, en | EU legal text, reuse with acknowledgement |
+| Terminologia Oberta: physical geography, meteorology, TERMCAT | ca, es, en, fr, it, de | CC BY 3.0 |
+| New terms for landslides and avalanches, Bondevik & Rüther | nn, nb, en | CC BY 4.0 |
+| Bilingual glossary for cartography, Cybergeo | en, fr | CC BY 4.0 |
+| Glossaire de cartographie, Comité français de cartographie | fr | CC BY-SA 4.0 |
+| Multilingual dictionary of geoinformatics, UL FGG and ZRC SAZU | sl, en, de | CC BY 4.0 |
+| GeoERA Keyword Thesaurus, EuroGeoSurveys | 22 languages | CC BY 4.0 |
+| TermFrame karst terms, CLARIN.SI | en, sl, hr | CC BY 4.0 |
+| Sõnaveeb termbases: geoinformatics, remote sensing, geomorphology, spatial planning, limnology, meteorology, Institute of the Estonian Language | et, en; some de, fr, es, ru | CC BY 4.0 |
+| ATS Lexicon, Secretariat of the Antarctic Treaty | en, es, fr, ru | CC BY 4.0 |
+| Vocabulaire des océans, DGLFLF and Realiter | fr, en, it, ca, es, pt, ro | Licence Ouverte 2.0 |
 | IATE, European Union (GIS and sister fields) | EU languages | reuse allowed, with acknowledgement |
 | CORINE Land Cover nomenclature, NIBIO | nb, en | NLOD 1.0 (dataset legend) |
 | **ISO/TC 211 Multi-Lingual Glossary of Terms** | en and 6 others | **permission asked of ISO/TC 211; data held pending their answer, see [published/iso-mlgt/](published/iso-mlgt/README.md)** |

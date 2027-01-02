@@ -3036,7 +3036,7 @@ key,language,text,type,status,original
 458741,et,veeloom,term,unknown,
 458741,en,aquatic animal,term,unknown,
 458741,de,Wassertier,term,unknown,
-458741,fr,&nbsp;animal aquatique&nbsp;,term,unknown,
+458741,fr,animal aquatique,term,unknown,&nbsp;animal aquatique&nbsp;
 458741,es,animal acuático,term,unknown,
 458741,ru,водное животное,term,unknown,
 458742,et,karstiallikas,term,unknown,
@@ -10698,7 +10698,7 @@ key,language,text,type,status,original
 549088,et,tehislodu,term,unknown,
 549088,en,constructed wetland,term,preferred,
 549088,en,created wetland,term,unknown,
-549088,de,&nbsp;künstliches Feuchtgebiet,term,unknown,
+549088,de,künstliches Feuchtgebiet,term,unknown,&nbsp;künstliches Feuchtgebiet
 549088,fr,zone humide artificielle,term,unknown,
 549088,es,humedal artificial,term,preferred,
 549088,ru,искусственное водно-болотноеугодье,term,unknown,

@@ -36,9 +36,11 @@ Run from any directory.
 | `extract_geoera.py KEYWORD.ttl` | Publishes the labels and declared matches of the GeoERA Keyword Thesaurus |
 | `fetch_ekilex.py DATASET` | Downloads a termbase of Ekilex (Sõnaveeb) into `cache/ekilex/`; needs a free API key |
 | `extract_termframe.py FILE` | Publishes the karst terms chosen by hand from TermFrame, in English, Slovenian and Croatian |
-| `extract_ekilex.py` | Publishes the Estonian geoinformatics, remote sensing, geomorphology, spatial planning and limnology termbases downloaded by `fetch_ekilex.py`, with corrections |
-| `keywords.py` | Splits text into comparable words for keyword search, script by script; tested by `tests/unit/test_keywords.py` |
-| `chinese.py` | Tells Simplified from Traditional Chinese and compares across the two, with the OpenCC tables in `opencc/` |
+| `extract_ekilex.py` | Publishes the Estonian geoinformatics, remote sensing, geomorphology, spatial planning, limnology and meteorology termbases downloaded by `fetch_ekilex.py`, with corrections |
+| `fetch_ats.py` | Downloads the ATS Lexicon of the Antarctic Treaty Secretariat into `cache/ats/` |
+| `extract_ats.py` | Publishes the polar, earth science and sea terms chosen from the ATS Lexicon, without the names found wrong |
+| `extract_oceans.py` | Publishes the Vocabulaire des océans, without the names found wrong and the definitions of other authors |
+| `chinese.py` | Tells Simplified from Traditional Chinese and compares across the two, with the OpenCC tables in `opencc/`; tested by `tests/unit/test_chinese.py` |
 | `extract_inspire_reg.py pdf\|cellar` | Official INSPIRE names keyed by technical name: Bokmål and Icelandic from EEA Supplement PDFs, EU languages from the Cellar API (run on Actions) |
 | `extract_osm_schema.py [COMMIT]` | Publishes OpenStreetMap tagging-schema names keyed by tag from a pinned commit of id-tagging-schema (about 3 MB compressed) |
 | `extract_int1.py [EDITION ...]` | Extracts symbol rows (codes and words only) of national INT 1 editions, no, da, es, from restricted copies; output kept out of git; needs pdfplumber |

@@ -47,6 +47,9 @@ excluded).
 | Estonian geomorphology termbase, Sõnaveeb (2027-01-01) | 476 | CC BY 4.0 | cleared; the compiler worded the definitions from various sources he does not name | credit Tiit Hang, Eesti Keele Instituut, Sõnaveeb and the termbase, state changes |
 | Estonian spatial planning termbase, Sõnaveeb (2027-01-01) | 444 | CC BY 4.0 | cleared; definitions quoted from laws and other authors are left out | credit Eesti Keele Instituut, Sõnaveeb and the termbase, state changes |
 | Estonian dictionary of limnology, Sõnaveeb (2027-01-02) | 14,475 | CC BY 4.0 | cleared; definitions quoted from other works are left out | credit Toomas Kõiv, Eesti Keele Instituut, Sõnaveeb and the dictionary, state changes |
+| ATS Lexicon, Antarctic Treaty Secretariat (2027-01-02) | 2,146 | CC BY 4.0 | cleared; stated for all Secretariat publications, not on the lexicon itself | credit the Secretariat of the Antarctic Treaty, state changes |
+| Vocabulaire des océans, DGLFLF and Realiter (2027-01-02) | 2,892 | Licence Ouverte 2.0 | cleared; stated for the whole FranceTerme site, the file says only "© DGLFLF" | credit the DGLFLF and Realiter, with the date |
+| Estonian termbase of meteorology and climatology, Sõnaveeb (2027-01-02) | 12,197 | CC BY 4.0 | cleared; definitions quoted from other works are left out | credit the committee of the Estonian Meteorological Society, Eesti Keele Instituut, Sõnaveeb and the termbase, state changes |
 | TermFrame, karst terms (2027-01-01) | 445 | CC BY 4.0 | cleared; definitions are quotations and not published | credit Vintar et al. 2021, hdl:11356/1463, state changes |
 | AGROVOC (FAO) (2026-12-16) | 85,390 | CC BY 3.0 IGO | cleared | credit the FAO |
 | CORINE Land Cover nomenclature (NIBIO) | not yet exported | NLOD 1.0 | cleared | credit NIBIO |

@@ -1094,7 +1094,17 @@ EKILEX = [
     ("planeerimine-et", "Ruumilise keskkonna planeerimise terminibaas. Eesti Keele Instituut, Sõnaveeb 2026",
      "https://sonaveeb.ee/ds/plan", "spatial planning"),
     ("limnoloogia-et", "Limnoloogia sõnastik. Eesti Keele Instituut, Sõnaveeb 2026", "https://sonaveeb.ee/ds/lim",
-     "limnology")]
+     "limnology"),
+    ("ats-lexicon", "ATS Lexicon. Secretariat of the Antarctic Treaty", "https://vocabularyserver.com/ats/lexicon/en/",
+     "polar regions"),
+    ("oceans-vocabulary", "Vocabulaire des océans. DGLFLF and Realiter, 2026",
+     "https://www.culture.fr/franceterme/Nos-publications/Vocabulaire-des-oceans", "oceans"),
+    ("meteoroloogia-et", "Meteoroloogia ja klimatoloogia terminibaas. Eesti Keele Instituut, Sõnaveeb 2026",
+     "https://sonaveeb.ee/ds/mtkl", "meteorology")]
+# Licence and date of those that do not come from Sõnaveeb.
+EKILEX_CREDIT = {
+    "ats-lexicon": ("CC BY 4.0; credit the Secretariat of the Antarctic Treaty and state changes", "2027-01-02"),
+    "oceans-vocabulary": ("Licence Ouverte 2.0; credit the DGLFLF and Realiter, with the date", "2027-01-02")}
 # Ekilex concepts whose English name means something else in the glossary, found by reading all 452 candidate links of the first four
 # termbases, and for limnology the 277 that fewer than two other languages confirmed
 # (2027-01-01): a table is not furniture, a spline no cord clamp, sill and drift and range are terms of kriging.
@@ -1104,7 +1114,16 @@ EKILEX_OTHER = {
     464253, 464254, 464255, 464261, 464283, 464291, 464317, 464355, 464361, 464365, 464374, 464378,
     525112, 580846, 583655, 634286, 656374, 1201748,
     458508, 458537, 458587, 458657, 458753, 458784, 458786, 459392, 459447, 459537, 634554, 635284, 641613, 643065,
-    646031, 1127919, 1130460, 1138191}
+    646031, 1127919, 1130460, 1138191,
+    # ATS Lexicon: the igneous dyke and sill, the ice hummock, the ice stream
+    1010, 1498, 1547, 2611,
+    # Meteorology: the season spring, a shower of rain, a degree, buoyancy, a col and a ridge of pressure, a break in
+    # clouds, winds that flow together
+    511279, 511357, 511477, 512196, 512918, 513102, 513713, 517072, 517383, 519751, 520486, 522590, 523784, 524219,
+    524229, 524286, 656592, 1200106,
+    # Vocabulaire des océans: a fascine fence, venting of cargo tanks, dumping at sea, a closed fishing area, a fishery
+    # survey, a fish stock, the minimum size of a catch, fishing gear
+    "A-46", "C-42", "C-43", "D-23", "D-27", "D-28", "D-34", "D-40"}
 # Left in the published file: social mobility, crime and poverty, which are not about space; an entry without an
 # Estonian name; and translations that do not fit (veekogude maa, land under water, as "adjacent land areas").
 EKILEX_SKIP = {
@@ -1113,10 +1132,46 @@ EKILEX_SKIP = {
     # Limnology: verbs, adjectives and names that link to another sense (buoyancy, a diver's jacket) and add little.
     458494, 458732, 458774, 458911, 458925, 459237, 459448, 459475, 459509, 459612, 584275, 617104, 631508, 631669,
     636500, 636517, 640369, 641906, 644559, 1121680, 1123216, 1123808, 1125153, 1125285, 1126196, 1126580, 1127143,
-    1130433, 1130565, 1130729, 1130736, 1140945, 1145791, 1146946, 1149066, 1149686, 1151642, 1152727, 1155167}
+    1130433, 1130565, 1130729, 1130736, 1140945, 1145791, 1146946, 1149066, 1149686, 1151642, 1152727, 1155167,
+    # Meteorology: words of everyday use (cover, rate, scale) that link to another sense
+    510397, 510705, 510804, 511135, 511604, 511607, 511613, 511704, 511769, 512303, 512504, 512568, 512618, 512619,
+    512868, 512882, 512885, 513100, 513127, 513190, 513230, 513247, 513339, 513346, 513389, 513394, 513628, 513674,
+    513685, 513706, 513777, 513786, 513788, 513828, 513872, 513899, 513900, 513907, 513948, 513956, 513967, 514071,
+    514084, 514160, 514308, 514599, 514667, 514814, 514824, 514825, 514835, 514838, 514845, 514850, 514924, 514927,
+    514957, 514960, 515032, 515033, 515117, 515170, 515200, 515230, 515436, 515447, 515518, 515614, 515626, 515694,
+    516201, 516267, 516293, 516462, 516463, 516509, 516567, 516724, 516750, 516787, 516800, 516805, 516806, 516818,
+    516831, 516842, 516922, 516926, 516933, 516934, 516966, 517054, 517157, 517299, 517554, 517585, 517588, 517631,
+    517833, 517837, 517963, 517971, 518232, 518357, 518415, 518440, 518452, 518581, 518661, 518675, 518742, 518754,
+    518998, 519214, 519339, 519340, 519353, 519354, 519418, 519428, 519429, 519448, 519458, 519592, 519647, 519648,
+    519725, 519952, 520047, 520051, 520066, 520067, 520132, 520227, 520229, 520302, 520365, 520369, 520405, 520406,
+    520891, 520892, 520893, 520927, 520936, 520937, 520938, 520953, 520970, 520999, 521006, 521048, 521049, 521064,
+    521065, 521066, 521075, 521078, 521099, 521126, 521158, 521165, 521166, 521167, 521171, 521173, 521216, 521247,
+    521255, 521256, 521273, 521293, 521301, 521382, 521538, 521569, 521741, 521750, 521762, 521825, 521828, 521830,
+    522215, 522400, 522585, 522703, 522767, 522810, 522983, 523167, 523171, 523175, 523177, 523198, 523556, 523610,
+    523719, 523723, 523801, 523849, 523855, 523866, 523867, 523880, 523912, 523989, 524144, 524267, 524274, 524279,
+    524281, 524307, 524386, 524387, 524510, 524560, 524645, 524882, 1123288, 1187689}
 # Same concept under another English name or spelling, or a better one among several with that name,
 # or the source and key of an entry to join.
 EKILEX_SAME = {
+    "A-19": "barrier beach", "A-25": "shoreline", "B-25": "crustacean", "B-39": "prairie of algae", "B-41": "sea grass bed",
+    "C-17": "sea level rise", "D-05": "electrofishing", "D-09": "coastal fishing", "D-10": "open sea fishing",
+    "E-19": "thermal sea power",
+    # Meteorology: plural or spelling only
+    509895: "convective cloud", 509963: "lightray", 511389: "low pressure area", 511685: "Automatic Weather Stations",
+    512823: "cloud symbol", 512923: "cold air pool", 513852: "dewgauge", 513860: "depression of the dew point",
+    514130: "dry adiabatic lapse rate", 514578: "E region", 516115: "high cloud", 516860: "low cloud",
+    517037: "ionospheric tide", 518471: "middle cloud", 518713: "Monte Carlo method", 518730: "moving average",
+    518869: "near-infrared radiation", 518926: "balancemeter", 518988: "noctilucent cloud", 519723: "pH",
+    520645: "radiation belt", 521313: "anti-trades", 521531: "saturation adiabatic lapse rate", 522242: "snowgauge",
+    522971: "subtropical high pressure belt", 523057: "super-adiabatic lapse rate", 523731: "tipping-bucket raingauge",
+    523825: "trade-winds front", 523919: "treeline",
+    # ATS Lexicon, whose term numbers stay below 3,300
+    917: "ozone layer depletion", 1023: ("ngii-glossary", "echo sounder"), 1043: "electronic navigational chart",
+    1363: "great circle", 1375: "ground truth", 1455: "highest astronomical tide", 1509: "hydrographic surveying",
+    1708: "katabatic wind", 1956: ("snorre", "7037"), 2015: "neap tide", 2166: "patterned ground",
+    2330: "radiation flux", 2472: "sandwaves", 2479: "sastruga", 2529: "sea bed mining", 2619: "greenhouse gas sink",
+    2733: "spring tide", 2897: "tidal current", 2898: "tide gauge", 2961: "tsunami", 2997: "ultraviolet radiation",
+    3030: "volcanic bomb", 3034: "volcanic rock", 3110: "wind wave",
     1130028: ("termcat", "geografia-fisica/545"),
     458416: "karst water", 458422: "groundwater table", 458464: "flood deposit", 458516: "traffic on water",
     458583: "diffuse source", 458618: "natural water", 458676: "retarding basin", 458690: "groundwater resource",
@@ -1146,30 +1201,31 @@ EKILEX_SAME = {
 
 
 def load_ekilex(db, source, name, address, subject):
-    """Load an Estonian termbase of Sõnaveeb and link each concept to one of ours, or start one.
+    """Load a termbase of Sõnaveeb, the ATS Lexicon or the Vocabulaire des océans, and link each concept to one of ours, or start one.
 
     Among concepts with the same English name, the one whose names agree in most other languages comes first.
     Where chosen.csv lists the concepts worth adding, another one that matches nothing stays in the published file.
     """
     db.execute("INSERT INTO source VALUES (?,?,?,?,?)", (
-        source, name, address, "CC BY 4.0; credit Eesti Keele Instituut, Sõnaveeb and the termbase, and state changes",
-        "2027-01-01"))
+        source, name, address, *EKILEX_CREDIT.get(source, (
+            "CC BY 4.0; credit Eesti Keele Instituut, Sõnaveeb and the termbase, and state changes", "2027-01-01"))))
+    number = lambda key: int(key) if key.isdigit() else key
     known, by_english, size = defaultdict(lambda: defaultdict(set)), defaultdict(set), defaultdict(int)
     for concept, language, text, normalized in db.execute(
             "SELECT ce.concept_id, t.language, t.text, t.normalized FROM term t"
             " JOIN concept_entry ce ON ce.entry_id = t.entry_id"
-            " WHERE t.term_type = 'term' AND t.language IN ('en', 'et', 'de', 'fr', 'es', 'ru')"):
+            " WHERE t.term_type = 'term' AND t.language IN ('en', 'et', 'de', 'fr', 'es', 'ru', 'it', 'ca', 'pt', 'ro')"):
         size[concept] += language in ("en", "et")
         if language == "en":
             by_english[normalized].add(concept)
         else:
             known[concept][language].add(text)
     chosen = ROOT / "published" / source / "chosen.csv"
-    chosen = {int(row["key"]) for row in read(chosen)} if chosen.exists() else None
+    chosen = {number(row["key"]) for row in read(chosen)} if chosen.exists() else None
     entries = defaultdict(list)
     for row in read(ROOT / "published" / source / "terms.csv"):
-        if int(row["key"]) not in EKILEX_SKIP:
-            entries[int(row["key"])].append(row)
+        if number(row["key"]) not in EKILEX_SKIP and row["language"] != "gl":  # Galician stays in the published file
+            entries[number(row["key"])].append(row)
     shared = Counter(name for rows in entries.values()
                      for name in {normalize(r["text"]) for r in rows if r["language"] == "en"})
     entry_of, attached, own, unlinked = {}, 0, 0, 0
@@ -1214,10 +1270,11 @@ def load_ekilex(db, source, name, address, subject):
             continue
         db.execute("INSERT INTO concept_entry (concept_id, entry_id, method) VALUES (?,?,'english-exact')",
                    (concept, entry))
+    definitions = ROOT / "published" / source / "definitions.csv"
     db.executemany("INSERT INTO note (entry_id, kind, language, text, address) VALUES (?,'definition',?,?,?)",
-                   [(entry_of[int(r["key"])], r["language"], r["text"], address)
-                    for r in read(ROOT / "published" / source / "definitions.csv")
-                    if r["text"] and int(r["key"]) in entry_of])
+                   [(entry_of[number(r["key"])], r["language"], r["text"], address)
+                    for r in (read(definitions) if definitions.exists() else ())
+                    if r["text"] and number(r["key"]) in entry_of])
     return attached, own, unlinked
 
 
@@ -1394,7 +1451,8 @@ def mark_homonyms(db):
             " JOIN entry e ON e.id = ce.entry_id JOIN term t ON t.entry_id = e.id"
             " WHERE t.language != 'en' AND t.term_type != 'search'"
             " AND e.source_id NOT IN ('geoera-keywords', 'geoinformaatika-et', 'kaugseire-et',"
-            " 'geomorfoloogia-et', 'planeerimine-et', 'limnoloogia-et', 'termframe-karst')"):
+            " 'geomorfoloogia-et', 'planeerimine-et', 'limnoloogia-et', 'meteoroloogia-et', 'ats-lexicon',"
+            " 'oceans-vocabulary', 'termframe-karst')"):
         concepts[concept][(source, entry)][language].add(text)
     marked = set()
     for concept, entries in concepts.items():
