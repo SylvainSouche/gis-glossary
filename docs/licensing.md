@@ -46,6 +46,7 @@ excluded).
 | Estonian remote sensing termbase, Sõnaveeb (2027-01-01) | 110 | CC BY 4.0 | cleared; definitions quoted from other works not published | credit Eesti Keele Instituut, Sõnaveeb and the termbase, state changes |
 | Estonian geomorphology termbase, Sõnaveeb (2027-01-01) | 476 | CC BY 4.0 | cleared; the compiler worded the definitions from various sources he does not name | credit Tiit Hang, Eesti Keele Instituut, Sõnaveeb and the termbase, state changes |
 | Estonian spatial planning termbase, Sõnaveeb (2027-01-01) | 444 | CC BY 4.0 | cleared; definitions quoted from laws and other authors are left out | credit Eesti Keele Instituut, Sõnaveeb and the termbase, state changes |
+| Estonian dictionary of limnology, Sõnaveeb (2027-01-02) | 14,475 | CC BY 4.0 | cleared; definitions quoted from other works are left out | credit Toomas Kõiv, Eesti Keele Instituut, Sõnaveeb and the dictionary, state changes |
 | TermFrame, karst terms (2027-01-01) | 445 | CC BY 4.0 | cleared; definitions are quotations and not published | credit Vintar et al. 2021, hdl:11356/1463, state changes |
 | AGROVOC (FAO) (2026-12-16) | 85,390 | CC BY 3.0 IGO | cleared | credit the FAO |
 | CORINE Land Cover nomenclature (NIBIO) | not yet exported | NLOD 1.0 | cleared | credit NIBIO |

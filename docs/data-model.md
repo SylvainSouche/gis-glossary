@@ -70,6 +70,7 @@ Counts from the build of 2026-11-12.
 | Estonian remote sensing termbase, Sõnaveeb¹² | CC BY 4.0 | 46 | 45 | English name, read one by one |
 | Estonian geomorphology termbase, Sõnaveeb¹² | CC BY 4.0 | 136 | 136 | English name, read one by one |
 | Estonian spatial planning termbase, Sõnaveeb¹² | CC BY 4.0 | 238 | 208 | English name, read one by one |
+| Estonian dictionary of limnology, Sõnaveeb¹⁴ | CC BY 4.0 | 2,569 | 1,627 | English name, confirmed by two other languages or read |
 | TermFrame, karst terms¹³ | CC BY 4.0 | 138 | 138 | English name, read one by one |
 | CORINE Land Cover nomenclature (NIBIO) | NLOD 1.0 (dataset legend) | 64 | 63 | English; keyed by CLC code |
 | ISLEX (is → da nb nn sv fo fi) | CC BY-SA 4.0 | 80,489 | 910 | Icelandic |
@@ -140,6 +141,12 @@ several (`EKILEX_SAME`). Definitions quoted from other authors are not published
 ¹³ Added 2027-01-01 (`dec-add-termframe-karst`). TermFrame takes its terms from publications, and some concepts mix several
 things (*cone*, *hum*, *tower*), so only 138 of 1,086 are loaded, chosen by hand in `tools/extract_termframe.py`. 30 joined
 one of our concepts, most of them TERMCAT's, and 108 started their own.
+
+¹⁴ Added 2027-01-02 (`dec-add-limnoloogia-et`), in six languages. 1,112 concepts joined one of ours and 515 started
+their own. 871 candidate links were confirmed by the names in two or more other languages and sampled; the 277 others
+were read. The concepts that start their own were chosen by reading the unmatched names (`chosen.csv`): water, ice,
+shores and landforms, not biology, chemistry or general words. 942 stay in the published file. Definitions quoted from
+other works are not published.
 
 ### The 34 languages
 

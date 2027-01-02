@@ -6,6 +6,7 @@ extract_ekilex.py - publish the Estonian termbases of Sõnaveeb near our field (
     python3 tools/fetch_ekilex.py kas
     python3 tools/fetch_ekilex.py gmt
     python3 tools/fetch_ekilex.py plan
+    python3 tools/fetch_ekilex.py lim
     python3 tools/extract_ekilex.py
 
 Writes the terms and the definitions, keyed by Ekilex concept number. A definition quoted from another author is
@@ -18,14 +19,14 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 DATASETS = {"geoinf": "geoinformaatika-et", "kas": "kaugseire-et", "gmt": "geomorfoloogia-et",
-            "plan": "planeerimine-et"}
-LANGUAGE = {"est": "et", "eng": "en", "rus": "ru", "deu": "de"}
+            "plan": "planeerimine-et", "lim": "limnoloogia-et"}
+LANGUAGE = {"est": "et", "eng": "en", "rus": "ru", "deu": "de", "fra": "fr", "spa": "es"}
 # Ekilex's marks: proposal, preferred, avoid, former, tolerated, questionable.
 STATUS = {"ettepanek": "proposed", "eelistatud": "preferred", "väldi": "deprecated", "endine": "superseded",
           "mööndav": "admitted", "küsitav": "unknown", None: "unknown"}
 # Geoinformatics: the termbase's own committee (GIS) and the textbook by its three members. Remote sensing: its experts.
-# Spatial planning: its working group (Plan).
-OWN = {"Plan", "GIS", "Roosaare jt, 2019", "kaugseire ekspert", "kosmosetehnoloogia ekspert", "Ekspert. TÜ Tartu ob..."}
+# Spatial planning: its working group (Plan). Limnology: its author, Toomas Kõiv (LIM-TERM).
+OWN = {"Plan", "LIM-TERM", "GIS", "Roosaare jt, 2019", "kaugseire ekspert", "kosmosetehnoloogia ekspert", "Ekspert. TÜ Tartu ob..."}
 # Misspellings, and capitals that are not part of the name.
 FIX = {
     "Analytical Hierarechy Process": "analytical hierarchy process",
@@ -34,6 +35,11 @@ FIX = {
     "koropleetkaaart": "koropleetkaart",
     "dimensional synthesis (of measurements)": "dimensional synthesis",
     "radiometrical resolution": "radiometric resolution",
+    "shoreline lenght": "shoreline length",
+    "maximum lenght": "maximum length",
+    "water desinfection": "water disinfection",
+    "sonde а tourbe": "sonde à tourbe",  # Cyrillic а
+    "рrimitive water": "primitive water",  # Cyrillic р
     "Spatial planning": "spatial planning",
     "cadastral unit intended puropse": "cadastral unit intended purpose",
     "katastriüksuse sihtotsarve": "katastriüksuse sihtotstarve",
@@ -68,7 +74,9 @@ def extract(dataset, used):
                  for group in details["lexemeLangGroups"] for lexeme in group["lexemes"]}
         for word in concept["meaningWords"]:
             original = word["wordValue"]
-            text = " ".join(FIX.get(original, original).split())
+            text = " ".join(FIX.get(original, original).replace("\u0301", "").split())  # Russian stress marks
+            if text == "трансект":  # filed as German
+                word["lang"] = "rus"
             used.add(original)
             short = text.isupper() or "l" in (word["wordTypeCodes"] or []) and not text.islower()  # sonar is a word
             terms.append({"key": key, "language": LANGUAGE[word["lang"]], "text": text,
@@ -84,7 +92,7 @@ def extract(dataset, used):
                                     "source": " | ".join(sources)})
     out = ROOT / "published" / DATASETS[dataset]
     out.mkdir(exist_ok=True)
-    terms.sort(key=lambda r: (r["key"], ["et", "en", "de", "ru"].index(r["language"])))
+    terms.sort(key=lambda r: (r["key"], ["et", "en", "de", "fr", "es", "ru"].index(r["language"])))
     write(out / "terms.csv", terms)
     write(out / "definitions.csv", definitions)
     print(out.name, len({r["key"] for r in terms}), "concepts;", dict(Counter(r["language"] for r in terms)), "terms;",

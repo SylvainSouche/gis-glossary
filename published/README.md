@@ -25,6 +25,7 @@ scripts rather than editing them by hand. Each folder has an `ATTRIBUTION.md`.
 | `geoinformaatika-et/` | Estonian geoinformatics termbase of Sõnaveeb, 500 concepts with English names and 443 definitions; CC BY 4.0 | `tools/extract_ekilex.py` |
 | `geomorfoloogia-et/` | Estonian geomorphology termbase of Sõnaveeb, 136 concepts with English names, definitions in both languages; CC BY 4.0 | `tools/extract_ekilex.py` |
 | `planeerimine-et/` | Estonian spatial planning termbase of Sõnaveeb, 238 concepts with English names, definitions in Estonian; CC BY 4.0 | `tools/extract_ekilex.py` |
+| `limnoloogia-et/` | Estonian dictionary of limnology of Sõnaveeb, 2,569 concepts in six languages, the author's definitions in Estonian; CC BY 4.0 | `tools/extract_ekilex.py` |
 | `termframe-karst/` | TermFrame karst terms, 138 concepts chosen by hand, in English, Slovenian and Croatian; CC BY 4.0 | `tools/extract_termframe.py` |
 | `kaugseire-et/` | Estonian remote sensing termbase of Sõnaveeb, 46 concepts with English names and 35 definitions; CC BY 4.0 | `tools/extract_ekilex.py` |
 | `osm-tagging-schema/` | OpenStreetMap preset names, field labels and value labels keyed by tag, 33 languages, pinned commit; ISC | `tools/extract_osm_schema.py` |

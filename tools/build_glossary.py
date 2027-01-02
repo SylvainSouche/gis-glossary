@@ -1092,22 +1092,42 @@ EKILEX = [
     ("geomorfoloogia-et", "Geomorfoloogia terminibaas. Eesti Keele Instituut, Sõnaveeb 2026", "https://sonaveeb.ee/ds/gmt",
      "geomorphology"),
     ("planeerimine-et", "Ruumilise keskkonna planeerimise terminibaas. Eesti Keele Instituut, Sõnaveeb 2026",
-     "https://sonaveeb.ee/ds/plan", "spatial planning")]
-# Ekilex concepts whose English name means something else in the glossary, found by reading all 452 candidate links
+     "https://sonaveeb.ee/ds/plan", "spatial planning"),
+    ("limnoloogia-et", "Limnoloogia sõnastik. Eesti Keele Instituut, Sõnaveeb 2026", "https://sonaveeb.ee/ds/lim",
+     "limnology")]
+# Ekilex concepts whose English name means something else in the glossary, found by reading all 452 candidate links of the first four
+# termbases, and for limnology the 277 that fewer than two other languages confirmed
 # (2027-01-01): a table is not furniture, a spline no cord clamp, sill and drift and range are terms of kriging.
 EKILEX_OTHER = {
     1143758, 1143866, 1144044, 1144053, 1144164, 1144185, 1144205, 1144217, 1144365, 1144411, 1144457, 1144484,
     1144508, 1144727, 1144755, 1144786, 1144819, 1144832, 1144837, 1144891, 1144899, 1144982, 1158210, 1185926,
     464253, 464254, 464255, 464261, 464283, 464291, 464317, 464355, 464361, 464365, 464374, 464378,
-    525112, 580846, 583655, 634286, 656374, 1201748}
+    525112, 580846, 583655, 634286, 656374, 1201748,
+    458508, 458537, 458587, 458657, 458753, 458784, 458786, 459392, 459447, 459537, 634554, 635284, 641613, 643065,
+    646031, 1127919, 1130460, 1138191}
 # Left in the published file: social mobility, crime and poverty, which are not about space; an entry without an
 # Estonian name; and translations that do not fit (veekogude maa, land under water, as "adjacent land areas").
 EKILEX_SKIP = {
     525146, 580844, 580845, 583631, 583632, 583634, 583639, 583641, 583644, 583647, 583649, 583667, 583668, 583669, 583670,
-    583671, 583672, 616012, 616015, 616016, 616017, 616018, 616020, 616026, 616027, 616604, 616605, 634284, 1127304}
+    583671, 583672, 616012, 616015, 616016, 616017, 616018, 616020, 616026, 616027, 616604, 616605, 634284, 1127304,
+    # Limnology: verbs, adjectives and names that link to another sense (buoyancy, a diver's jacket) and add little.
+    458494, 458732, 458774, 458911, 458925, 459237, 459448, 459475, 459509, 459612, 584275, 617104, 631508, 631669,
+    636500, 636517, 640369, 641906, 644559, 1121680, 1123216, 1123808, 1125153, 1125285, 1126196, 1126580, 1127143,
+    1130433, 1130565, 1130729, 1130736, 1140945, 1145791, 1146946, 1149066, 1149686, 1151642, 1152727, 1155167}
 # Same concept under another English name or spelling, or a better one among several with that name,
 # or the source and key of an entry to join.
 EKILEX_SAME = {
+    1130028: ("termcat", "geografia-fisica/545"),
+    458416: "karst water", 458422: "groundwater table", 458464: "flood deposit", 458516: "traffic on water",
+    458583: "diffuse source", 458618: "natural water", 458676: "retarding basin", 458690: "groundwater resource",
+    458693: "whirl", 458752: "vertical erosion", 458936: "salt water intrusion", 458975: ("ngii-glossary",
+    "echo sounder"), 459130: ("termcat", "geografia-fisica/1514"), 459450: "biogenic sediment",
+    459461: "current velocity", 459531: ("termcat", "geografia-fisica/334"), 549615: "oil spill",
+    550674: "floodplain valley", 580057: "commercial fishery", 615322: "degree day", 616005: "stemflow",
+    616477: "atmospheric humidity", 631503: "water withdrawal", 631709: "subsurface water",
+    631832: "deluvial cover", 636234: "interstadial", 639982: "condition of groundwater", 642095: "erosion control",
+    646407: "raw sewage", 657997: "piezometric levels", 1138626: ("geomorfoloogia-et", "464361"),
+    1146659: "nutrient balance",
     583638: "urban sprawl", 634272: "foot path", 634279: "motorway", 634283: "primary road", 634289: "road",
     1152603: "rural settlement", 1201788: "ecosystem services",
     464257: "glacial stria", 464271: "beach cusp", 464276: ('termcat', 'geografia-fisica/545'), 464299: ("termframe-karst", "A2.0046"),
@@ -1126,23 +1146,26 @@ EKILEX_SAME = {
 
 
 def load_ekilex(db, source, name, address, subject):
-    """Load an Estonian termbase of Sõnaveeb (et, en) and link each concept to one of ours, or start one.
+    """Load an Estonian termbase of Sõnaveeb and link each concept to one of ours, or start one.
 
-    Among concepts with the same English name, one whose Estonian name agrees comes first.
+    Among concepts with the same English name, the one whose names agree in most other languages comes first.
+    Where chosen.csv lists the concepts worth adding, another one that matches nothing stays in the published file.
     """
     db.execute("INSERT INTO source VALUES (?,?,?,?,?)", (
         source, name, address, "CC BY 4.0; credit Eesti Keele Instituut, Sõnaveeb and the termbase, and state changes",
         "2027-01-01"))
-    estonian, by_english, size = defaultdict(set), defaultdict(set), defaultdict(int)
+    known, by_english, size = defaultdict(lambda: defaultdict(set)), defaultdict(set), defaultdict(int)
     for concept, language, text, normalized in db.execute(
             "SELECT ce.concept_id, t.language, t.text, t.normalized FROM term t"
             " JOIN concept_entry ce ON ce.entry_id = t.entry_id"
-            " WHERE t.term_type = 'term' AND t.language IN ('en', 'et')"):
-        size[concept] += 1
+            " WHERE t.term_type = 'term' AND t.language IN ('en', 'et', 'de', 'fr', 'es', 'ru')"):
+        size[concept] += language in ("en", "et")
         if language == "en":
             by_english[normalized].add(concept)
         else:
-            estonian[concept].add(text)
+            known[concept][language].add(text)
+    chosen = ROOT / "published" / source / "chosen.csv"
+    chosen = {int(row["key"]) for row in read(chosen)} if chosen.exists() else None
     entries = defaultdict(list)
     for row in read(ROOT / "published" / source / "terms.csv"):
         if int(row["key"]) not in EKILEX_SKIP:
@@ -1151,11 +1174,10 @@ def load_ekilex(db, source, name, address, subject):
                      for name in {normalize(r["text"]) for r in rows if r["language"] == "en"})
     entry_of, attached, own, unlinked = {}, 0, 0, 0
     for key, rows in entries.items():
-        entry = entry_of[key] = db.execute("INSERT INTO entry (source_id, source_key, subject) VALUES (?,?,?)",
-                                           (source, str(key), subject)).lastrowid
-        db.executemany("INSERT INTO term (entry_id, language, text, normalized, term_type, status) VALUES (?,?,?,?,?,?)",
-                       [(entry, r["language"], r["text"], normalize(r["text"]), r["type"], r["status"]) for r in rows])
-        names = [r["text"] for r in rows if r["language"] == "et"]
+        names = defaultdict(set)
+        for row in rows:
+            if row["language"] != "en":
+                names[row["language"]].add(row["text"])
         english = [r["text"] for r in rows if r["language"] == "en" and r["type"] == "term"]
         same = EKILEX_SAME.get(key)
         if isinstance(same, tuple):
@@ -1163,7 +1185,8 @@ def load_ekilex(db, source, name, address, subject):
                                  " WHERE e.source_id = ? AND e.source_key = ?", same).fetchall()
         else:
             choices = [] if key in EKILEX_OTHER else [
-                (not (estonian[concept] and alike(names, estonian[concept])), position, -size[concept], concept)
+                (-sum(alike(names[l], known[concept][l]) for l in names if known[concept].get(l)), position,
+                 -size[concept], concept)
                 for position, text in enumerate([same] if same else english)
                 for concept in by_english[normalize(text)]]
         if same and not choices:
@@ -1171,6 +1194,13 @@ def load_ekilex(db, source, name, address, subject):
             if MLGT.exists() and any(INT1.glob("int1_*.csv")):
                 raise SystemExit(f"{source} {key}: no concept named {same}")
             print(f"{source} {key}: no concept named {same} in this build; starting one")
+        if chosen is not None and not choices and key not in chosen:
+            unlinked += 1
+            continue
+        entry = entry_of[key] = db.execute("INSERT INTO entry (source_id, source_key, subject) VALUES (?,?,?)",
+                                           (source, str(key), subject)).lastrowid
+        db.executemany("INSERT INTO term (entry_id, language, text, normalized, term_type, status) VALUES (?,?,?,?,?,?)",
+                       [(entry, r["language"], r["text"], normalize(r["text"]), r["type"], r["status"]) for r in rows])
         if choices:
             concept = min(choices)[-1]
             attached += 1
@@ -1364,7 +1394,7 @@ def mark_homonyms(db):
             " JOIN entry e ON e.id = ce.entry_id JOIN term t ON t.entry_id = e.id"
             " WHERE t.language != 'en' AND t.term_type != 'search'"
             " AND e.source_id NOT IN ('geoera-keywords', 'geoinformaatika-et', 'kaugseire-et',"
-            " 'geomorfoloogia-et', 'planeerimine-et', 'termframe-karst')"):
+            " 'geomorfoloogia-et', 'planeerimine-et', 'limnoloogia-et', 'termframe-karst')"):
         concepts[concept][(source, entry)][language].add(text)
     marked = set()
     for concept, entries in concepts.items():
